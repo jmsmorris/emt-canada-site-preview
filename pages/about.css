@@ -1,0 +1,30 @@
+/* Hallmark · page: about.html · genre: editorial · system: design.md (locked) · redesign: full · hero: Banner, type-led, the portraits follow in the first section · sections: two bio splits (one section, sides swapped), philosophy statement (well), three principles across, close band */
+/* Hallmark · reworded h1 "The people behind the program, not just the brand." to "The people behind the program" · 58 caps h1 at seven words, rebuttal cadence */
+/* Hallmark · reworded h2 "Our Philosophy" to "Why EMT Canada exists" · category label; the words are the paragraph's own */
+/* Hallmark · added h2 "How we teach" over the three principles, dropped their "01/02/03" tags · 54 numeral labels over heads */
+/* Hallmark · reworded "(2007–2014)" to "(2007 to 2014)" · no en dashes */
+/* Hallmark · dropped the drawn avatar illustrations · replaced by the real portraits */
+/* Hallmark · dropped overline "Meet Your Instructors" · 54 names the eyebrow */
+.team-intro-line { margin-bottom: var(--space-2xl); color: var(--color-ink-2); }
+.bio { align-items: center; }
+.bio + .bio { margin-top: var(--section-gap-s); }
+.bio__text { display: grid; gap: var(--space-md); align-content: center; }
+.bio__text > p:not([class]) { color: var(--color-ink-2); }
+.bio__role { font-size: var(--text-lg); font-weight: var(--weight-strong); color: var(--color-accent); }
+.bio .faq { margin-top: var(--space-sm); }
+.bio .faq ul { display: grid; gap: var(--space-xs); padding-left: var(--space-lg); list-style: disc; }
+@media (max-width: 60rem) { .bio--flip .photo { order: -1; } }
+
+.philosophy { row-gap: var(--space-xl); }
+.philosophy__claim { grid-column: 1 / span 10; font: var(--weight-body) var(--text-section)/1.12 var(--font-display); font-stretch: var(--display-stretch); letter-spacing: var(--tracking-display); color: var(--color-ink); text-wrap: balance; }
+.philosophy .lead { color: var(--color-ink-2); }
+
+.principles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: var(--gap-columns); row-gap: var(--space-xl); }
+.principles li { display: grid; align-content: start; gap: var(--space-sm); min-height: 240px; padding-top: var(--space-lg); border-top: 2px solid var(--color-rule-strong); }
+.principles h3 { font-size: var(--text-2xl); font-weight: var(--display-weight); font-stretch: var(--display-stretch); letter-spacing: var(--tracking-display); line-height: 1.1; }
+.principles p { color: var(--color-ink-2); max-width: 45ch; }
+@media (max-width: 60rem) { .principles { grid-template-columns: minmax(0, 1fr); } .principles li { min-height: 0; } }
+
+.close { display: grid; gap: var(--space-lg); }
+.close .lead { color: var(--color-band-muted); }
+.section--band .close .actions { margin-top: 0; }

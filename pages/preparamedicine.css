@@ -1,0 +1,54 @@
+/* Hallmark · page: preparamedicine.html · genre: editorial · redesign: full · hero: Banner, text beside the photograph · tokens only */
+/* Hallmark · waive 77 · "More likely to fail" carries the page's figures and "What people say" two named participant reviews · both are real material at full width; adding a photograph would break the photo balance and inventing mass would pad the owner's words */
+
+/* Hero: text beside the photograph, centred on each other */
+.hero-banner .prep-hero__text { align-self: center; }
+.hero-banner h1 { max-width: 18ch; font-size: var(--text-display-s); text-wrap: balance; }
+
+/* The reality: the argument beside the two figures */
+.prep-reality { display: grid; gap: var(--space-lg); align-content: start; }
+.prep-reality p { max-width: 52ch; color: var(--color-ink-2); }
+.prep-reality__close { margin-top: var(--space-lg); font: var(--display-weight) var(--text-title)/1.2 var(--font-display); font-stretch: var(--display-stretch); letter-spacing: var(--tracking-display); }
+
+/* Who it is for: three across under one rule */
+.prep-who__head .lead { max-width: 62ch; }
+.prep-who { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: var(--gap-columns); row-gap: var(--space-xl); }
+.prep-who li { display: grid; gap: var(--space-sm); align-content: start; padding-top: var(--space-lg); border-top: 2px solid var(--color-rule-strong); }
+.prep-who h3 { font-size: var(--text-xl); }
+.prep-who p { max-width: 45ch; color: var(--color-ink-2); }
+.prep-who__link { margin-top: var(--space-xl); }
+@media (max-width: 60rem) { .prep-who { grid-template-columns: minmax(0, 1fr); } }
+
+/* Program facts: long answers set in the body weight */
+.prep-facts dd { font-weight: var(--weight-body); max-width: 65ch; }
+.prep-facts dt { font-weight: var(--weight-strong); color: var(--color-ink); }
+.prep-facts > div:last-child { border-bottom: 1px solid var(--color-rule); }
+.prep-certs { display: grid; gap: var(--space-2xs); margin-top: var(--space-md); padding-left: var(--space-lg); list-style: disc; font-weight: var(--weight-strong); }
+.prep-notice { margin-top: var(--space-xl); max-width: 70ch; padding: var(--space-md) var(--space-lg); border: 1px solid var(--color-rule-strong); background: var(--color-paper-2); border-radius: var(--radius-card); }
+
+/* Simulation: photograph beside the text */
+.prep-sim { align-items: center; }
+.prep-photo { aspect-ratio: 3 / 2; }
+
+/* Getting prepared: head and text, then the three rows */
+.prep-prepared__head { margin-bottom: 0; }
+.prep-rows { margin-top: var(--space-xl); border-top: 2px solid var(--color-rule-strong); }
+.prep-rows li { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); column-gap: var(--gap-columns); row-gap: var(--space-xs); padding-block: var(--space-lg); border-bottom: 1px solid var(--color-rule); }
+.prep-rows p { max-width: 60ch; color: var(--color-ink-2); }
+.prep-rows li > div { display: grid; gap: var(--space-sm); }
+@media (max-width: 60rem) { .prep-rows li { grid-template-columns: minmax(0, 1fr); } }
+
+/* Reviews: two quotes side by side */
+.prep-reviews blockquote { margin: 0; display: grid; gap: var(--space-md); align-content: start; padding-top: var(--space-lg); border-top: 2px solid var(--color-rule-strong); }
+.prep-reviews p { max-width: 52ch; font-size: var(--text-lg); line-height: 1.5; }
+.prep-reviews footer { font-weight: var(--weight-strong); color: var(--color-ink-2); }
+
+/* Register and questions */
+.prep-register { display: grid; gap: var(--space-lg); align-content: start; }
+.prep-register p { max-width: 52ch; color: var(--color-ink-2); }
+.prep-register .actions { margin-top: var(--space-xs); }
+.prep-faq__title { margin-bottom: var(--space-md); }
+@media (max-width: 40rem) {
+  .prep-facts > div { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-xs); }
+  .prep-reviews p { font-size: var(--text-md); }
+}

@@ -1,0 +1,23 @@
+/* Hallmark · page: become-a-provider.html · genre: editorial · system: design.md (locked) · redesign: full · hero: Banner with its lead photograph (cpr-aed-class, 21:9) · sections: facts split, rows beside a square photo, four asks across (well), apply band */
+/* Hallmark · dropped overlines "Grow Our Network", "Who We're Looking For", "The Partnership", "Ready to Apply?" · 54 names the eyebrow; each heading already says it */
+/* Hallmark · reworded h2 "You bring the expertise. We bring the infrastructure." (7 words) to h2 "What EMT Canada provides" (the old card tag) with the old h2 kept as its lead · 58 caps h2 at six words */
+/* Hallmark · moved "We're looking for paramedics, nurses ... behind them." from the hero to the "Is this you?" lead, its dash a comma · 58 one hero sentence, no dashes */
+/* Hallmark · dropped the drawn instructor illustration (inline SVG) · F-gates refuse drawn illustrations; replaced by the real manikin-practice photograph */
+.fit-head { align-self: start; }
+.facts--long dt { color: var(--color-ink); font-weight: var(--weight-strong); font-size: var(--text-lg); line-height: 1.3; }
+.facts--long dd { font-weight: var(--weight-body); color: var(--color-ink-2); }
+.facts--long > div { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-xs); padding-block: var(--space-lg); }
+.facts--long > div:first-child { border-top: 2px solid var(--color-rule-strong); }
+
+.provides { align-self: center; }
+.rows { border-top: 2px solid var(--color-rule-strong); }
+.rows li { padding-block: var(--space-md); border-bottom: 1px solid var(--color-rule); font-size: var(--text-lg); line-height: 1.35; }
+
+.asks { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: var(--gap-columns); row-gap: var(--space-xl); }
+.asks li { min-height: 200px; padding-top: var(--space-lg); border-top: 2px solid var(--color-rule-strong); font: var(--display-weight) var(--text-title)/1.3 var(--font-display); font-stretch: var(--display-stretch); letter-spacing: var(--tracking-display); }
+@media (max-width: 60rem) { .asks { grid-template-columns: repeat(2, minmax(0, 1fr)); } .asks li { min-height: 0; } }
+@media (max-width: 40rem) { .asks { grid-template-columns: minmax(0, 1fr); } }
+
+.apply { display: grid; gap: var(--space-lg); }
+.apply .lead { color: var(--color-band-muted); }
+.section--band .apply .actions { margin-top: 0; }

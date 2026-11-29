@@ -1,0 +1,13 @@
+/* Hallmark · page: advanced-courses.html · genre: editorial · system: design.md (locked) · hero: Banner, lead photo in a 7/5 split (the photo is 1024px wide) · page additions, tokens only */
+.photo--landscape > img { object-position: 50% 50%; }
+.split .grid { align-items: center; }
+.split__text { display: grid; gap: var(--space-lg); align-content: center; }
+.split__text .actions { margin-top: var(--space-xs); }
+.band-intro { display: grid; gap: var(--space-lg); align-content: start; }
+.band-intro p { color: var(--color-band-muted); }
+.wild-head { align-items: start; }
+.wild-head .prose { gap: var(--space-lg); }
+.wild-for { margin-top: var(--space-2xl); margin-bottom: var(--space-md); }
+.help { align-items: start; }
+.help__body { display: grid; gap: var(--space-md); }
+.help__body .actions { margin-top: var(--space-md); }

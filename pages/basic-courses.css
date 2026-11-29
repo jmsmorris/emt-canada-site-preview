@@ -1,0 +1,50 @@
+/* Hallmark · page: basic-courses.html · genre: editorial · system: design.md (locked) · redesign: full · hero: Banner, the lead photograph inside it · sections: index rows, delivery split with timeline table, photo split, text split with facts, CPR table, providers band, FAQ rows */
+/* Hallmark · reworded "Most Popular" heading tag to "Our most popular option." lead-in · tag inside a heading */
+
+/* Delivery choice: two columns under one rule */
+.delivery { row-gap: var(--space-xl); border-top: 2px solid var(--color-rule-strong); padding-top: var(--space-xl); }
+.delivery h3 { font-size: var(--text-title); margin-bottom: var(--space-sm); }
+.delivery p { max-width: 52ch; color: var(--color-ink-2); }
+.delivery strong { color: var(--color-ink); }
+
+/* Lead photograph inside the banner */
+.hero-banner__photo { margin-top: var(--space-2xl); }
+
+/* Timeline table under the two delivery columns */
+.delivery td .textlink { white-space: nowrap; }
+.delivery__caption { caption-side: top; padding-bottom: var(--space-sm); text-align: left; font-weight: var(--weight-strong); }
+
+/* Course blocks: text, timeline rows, action */
+.course { align-items: center; }
+#intermediate .head { align-self: start; align-content: start; }
+.course__text { display: grid; gap: var(--space-lg); align-content: start; }
+.course__text > p { max-width: 60ch; }
+.course__text .facts { margin-top: var(--space-xs); }
+
+/* CPR table, then the action and the help line */
+.cpr__after { margin-top: var(--space-xl); }
+.cpr__after p { color: var(--color-ink-2); }
+
+/* Affiliate providers on the band: three across */
+.providers__head { max-width: 60rem; }
+.providers { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: var(--gap-columns); row-gap: var(--space-xl); }
+.providers li { display: grid; gap: var(--space-sm); align-content: start; padding-top: var(--space-lg); border-top: 1px solid var(--color-band-rule); }
+.providers h3 { font-size: var(--text-title); }
+.providers p { color: var(--color-band-muted); }
+.providers__addr { font-weight: var(--weight-strong); }
+.providers .providers__addr, .providers__contact { color: var(--color-band-ink); }
+.providers__contact { margin-top: var(--space-xs); }
+.providers__note { margin-top: var(--space-2xl); color: var(--color-band-muted); }
+.on-dark .textlink:hover { text-decoration-thickness: 2px; }
+.on-dark .textlink:focus-visible { outline: 2px solid var(--color-band-focus); outline-offset: 2px; }
+.faq summary:active { color: var(--color-accent-2); }
+
+/* FAQ: head on four columns, questions on eight */
+.faq__head { grid-column: 1 / span 4; align-self: start; align-content: start; }
+.faq__rows { grid-column: 5 / -1; }
+
+@media (max-width: 60rem) {
+  .providers { grid-template-columns: minmax(0, 1fr); }
+  .hero-banner__photo .photo--pano { aspect-ratio: 4 / 3; }
+  .faq__head, .faq__rows { grid-column: 1 / -1; }
+}

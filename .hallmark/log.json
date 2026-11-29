@@ -1,0 +1,44 @@
+[
+ {
+  "mode": "redesign",
+  "depth": "full",
+  "scope": "site",
+  "shape": "Marquee Hero",
+  "theme": "brand",
+  "axes": "light/grotesk-heavy/warm",
+  "hero": "Poster (/), Banner (inner)",
+  "nav": "floating pill",
+  "footer": "statement",
+  "imagery": "photographs, the client own 9 (emtcanada.ca), natural",
+  "photos": [
+   "cpr-manikins-row",
+   "cpr-aed-class",
+   "cpr-aed-closeup",
+   "manikin-practice",
+   "spinal-board",
+   "trauma-scenario",
+   "blood-pressure",
+   "bp-cuff",
+   "anna-rose",
+   "jeff-frenette"
+  ],
+  "entry": "draw e49101",
+  "fingerprint": "poster/index-rows/split-figures/names-well/people-split/ink-band",
+  "sections": [
+   "hero poster",
+   "index",
+   "split figures",
+   "names",
+   "people",
+   "band facts",
+   "footer statement"
+  ],
+  "signature": "real EMT Canada CPR class full-bleed under the promise",
+  "waived": [
+   "59",
+   "77"
+  ],
+  "prompt": "Ontario paramedic-led first aid training network: courses and providers",
+  "date": "2026-11-29"
+ }
+]

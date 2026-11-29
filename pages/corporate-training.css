@@ -1,0 +1,33 @@
+/* Hallmark · page: corporate-training.html · genre: editorial · system: design.md (locked) · hero: Banner, lead photo in a 6/5 split (the photo is 850px wide) · page additions, tokens only */
+.photo--landscape > img { object-position: 50% 50%; }
+.split .grid { align-items: center; }
+.split__text { display: grid; gap: var(--space-lg); align-content: center; }
+
+/* The three promises, three across */
+.promises { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: var(--gap-columns); row-gap: var(--space-xl); border-top: 2px solid var(--color-rule-strong); }
+.promises li { display: grid; align-content: start; gap: var(--space-md); padding-top: var(--space-lg); }
+.promises h3 { font-size: var(--text-xl); font-stretch: var(--display-stretch); }
+.promises p { color: var(--color-ink-2); }
+@media (max-width: 60rem) { .promises { grid-template-columns: minmax(0, 1fr); } .promises li + li { border-top: 1px solid var(--color-rule); } }
+
+/* Certification band */
+.tracking .head .lead { color: var(--color-band-muted); }
+
+/* Childcare */
+#childcare .grid { align-items: start; }
+#childcare .prose { gap: var(--space-lg); }
+
+/* Mining and industrial */
+.provide { margin-top: var(--space-2xl); }
+.provide h3 { margin-bottom: var(--space-md); }
+.ruled { border-top: 2px solid var(--color-rule-strong); }
+.ruled li { padding-block: var(--space-sm); border-bottom: 1px solid var(--color-rule); }
+.industrial { margin-top: var(--space-3xl); padding-top: var(--space-2xl); border-top: 1px solid var(--color-rule); scroll-margin-top: var(--space-xl); }
+.industrial .prose { gap: var(--space-md); }
+
+/* Form */
+.form-intro { align-content: start; }
+.form .actions { margin-top: var(--space-xs); }
+.tracking .head { margin-bottom: 0; align-content: start; }
+.tracking .facts dd { font-weight: var(--weight-body); color: var(--color-band-ink); }
+.tracking .facts dt { font-weight: var(--weight-strong); }
