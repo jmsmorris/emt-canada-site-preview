@@ -22,6 +22,11 @@ Key facts:
 - [Child care first aid requirements in Ontario](https://www.emtcanada.ca/childcare-first-aid-requirements-ontario)
 - [Preparing for paramedic school in Ontario](https://www.emtcanada.ca/prepare-for-paramedic-school-ontario)
 
+## Tools
+- [Shift coverage planner](https://www.emtcanada.ca/coverage-planner): checks each shift against the WSIB first aid rule and exports certificate reminders
+- [CPR rhythm trainer](https://www.emtcanada.ca/cpr-rhythm-trainer): tap along to the adult rate of 100 to 120 compressions a minute
+- [Nearest provider finder](https://www.emtcanada.ca/contact#providers)
+
 ## Organization
 - [About the team](https://www.emtcanada.ca/about): Jeff Frenette (Lead Instructor and Head of Program Development) and Anna Rose (Director)
 - [Contact and local providers](https://www.emtcanada.ca/contact)

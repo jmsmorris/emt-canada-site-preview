@@ -6,6 +6,7 @@
 /* Hallmark · finish-review: subagent · 7 findings · 4 resolved 2 partial 1 unresolved (hero photo provenance: owner to confirm) · gap: inner pages open on type, the class photo leads only on /, provider and basic */
 /* Hallmark · waive 49b · Sources links (WSIB, Lifesaving Society, Ontario e-Laws) and Next steps links on guide pages · each is a full source title or course name, wraps to two lines at 320px at most, and shortening it would misname the source */
 /* Hallmark · waive 78 · the five guides are Long Document pages whose h2s are inline article heads at --text-3xl · the guide pages only; every other page sets h2 at --text-section */
+/* Hallmark · waive 39b · the CPR rhythm trainer tap pad is a practice surface you press like a manikin chest, not a marketing control · it is 320px so palms and thumbs can keep a rhythm on a phone */
 /* Hallmark · waive 59 · inner-page Banner hero followed by its lead photograph · the photo is the hero's second half, so the 64px seam is inside the hero */
 /* Hallmark · swapped Counter hero for Poster · no course dates or booking times exist to set in the hero; the course index follows it instead */
 /* Hallmark · dropped https://www.facebook.com/, https://www.instagram.com/, https://www.youtube.com/, http://www.x.com/, http://www.linkedin.com/, https://www.tiktok.com/ · they pointed at platform homepages, not EMT Canada profiles */
@@ -284,3 +285,68 @@ html:not(.js) .finder__live, html:not(.js) [data-finder-empty] { display: none; 
 
 @media (max-width: 40rem) { table.plain th { white-space: normal; } table.plain th, table.plain td { padding-right: var(--space-sm); font-size: var(--text-sm); } }
 @media (max-width: 60rem) { .grid > .span-4, .grid > .start-5, .grid > .span-8, .grid > .start-9 { grid-column: 1 / -1; } }
+
+/* ---------- Coverage planner ---------- */
+.planner__inputs { display: grid; gap: var(--space-2xl); align-content: start; }
+.planner__group { display: grid; gap: var(--space-md); margin: 0; padding: 0; border: 0; min-width: 0; }
+.planner__group > legend { padding: 0; margin-bottom: var(--space-xs); font: var(--display-weight) var(--text-2xl)/1.1 var(--font-display); font-stretch: var(--display-stretch); letter-spacing: var(--tracking-display); }
+.planner__rows { display: grid; gap: var(--space-md); }
+.planner__row { display: grid; gap: var(--space-sm) var(--space-md); align-items: end; padding: var(--space-md); background: var(--color-paper); border-radius: var(--radius-card); }
+.planner__row--shift { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) auto; }
+.planner__row--aider { grid-template-columns: minmax(0, 1.4fr) minmax(0, 1.2fr) minmax(0, 1fr) auto; }
+.planner__chips { grid-column: 1 / -1; }
+.planner__chips label { min-height: 36px; padding: var(--space-2xs) var(--space-sm); font-size: var(--text-sm); }
+.planner__chips input:checked + label { background: var(--color-accent); border-color: var(--color-accent); color: var(--color-accent-ink); }
+.planner__remove { min-height: 48px; padding: 0 var(--space-sm); border: 0; background: transparent; color: var(--color-ink-2); font: var(--weight-strong) var(--text-sm)/1 var(--font-body); text-decoration: underline; text-underline-offset: 0.2em; cursor: pointer; }
+.planner__remove:hover { color: var(--color-accent); }
+.planner__remove:active { color: var(--color-accent-2); }
+.planner__remove:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.planner__import { padding-top: var(--space-sm); }
+.planner__import summary { min-height: 44px; display: flex; align-items: center; font-weight: var(--weight-strong); cursor: pointer; }
+.planner__import summary:hover { color: var(--color-accent); }
+.planner__import summary:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.planner__import > :not(summary) { margin-top: var(--space-md); }
+.planner__result { display: grid; gap: var(--space-lg); align-content: start; }
+.planner__title { font-size: var(--text-3xl); }
+.plan-cards { display: grid; gap: var(--space-md); }
+.plan-card { display: grid; gap: var(--space-2xs); padding: var(--space-lg); background: var(--color-paper); border-radius: var(--radius-card); border-left: 0; box-shadow: inset 0 4px 0 var(--color-rule); }
+.plan-card.is-ok { box-shadow: inset 0 4px 0 var(--color-success); }
+.plan-card.is-warn { box-shadow: inset 0 4px 0 var(--color-accent); }
+.plan-card.is-gap { box-shadow: inset 0 4px 0 var(--color-error); }
+.plan-card h3 { font-size: var(--text-xl); }
+.plan-card__need, .plan-card__who { font-size: var(--text-sm); color: var(--color-ink-2); }
+.plan-card__status { font-weight: var(--weight-strong); }
+.plan-card.is-gap .plan-card__status { color: var(--color-error); }
+@media (max-width: 40rem) { .planner__row--shift, .planner__row--aider { grid-template-columns: minmax(0, 1fr); } .planner__remove { justify-self: start; min-height: 44px; padding: 0; } }
+@media print {
+  .site-header, .site-footer, .hero-banner .byline, .planner__inputs, .planner__actions, [data-plan-help], .skip { display: none !important; }
+  .section, .hero-banner { padding-block: var(--space-lg); background: none; }
+  .planner__result { grid-column: 1 / -1; }
+}
+
+/* ---------- CPR rhythm trainer ---------- */
+.cpr { display: grid; gap: var(--space-lg); justify-items: center; text-align: center; }
+.cpr__pad { display: grid; place-items: center; width: min(320px, 80vw); aspect-ratio: 1; border: 0; border-radius: 50%; background: var(--color-accent); color: var(--color-accent-ink); font: var(--display-weight) var(--text-2xl)/1.1 var(--font-display); font-stretch: var(--display-stretch); cursor: pointer; touch-action: manipulation; user-select: none; -webkit-user-select: none; transition: transform var(--dur-micro) var(--ease-out), background-color var(--dur-short) var(--ease-out); }
+.cpr__pad:hover { background: var(--color-accent-2); }
+.cpr__pad:active, .cpr__pad.is-hit { transform: scale(0.96); }
+.cpr__pad:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 6px; }
+.cpr.is-pulse .cpr__pad { animation: cpr-pulse 180ms var(--ease-out); }
+@keyframes cpr-pulse { from { transform: scale(0.97); } to { transform: scale(1); } }
+.cpr__rate { font: var(--display-weight) var(--text-display)/1 var(--font-display); font-stretch: var(--display-stretch); font-variant-numeric: tabular-nums; color: var(--color-ink); }
+.cpr__rate small { display: block; margin-top: var(--space-xs); font: var(--weight-body) var(--text-sm)/1.3 var(--font-body); color: var(--color-muted); }
+.cpr__status { min-height: 2lh; max-width: 32ch; font-size: var(--text-lead); font-weight: var(--weight-strong); }
+.cpr[data-state="good"] .cpr__status { color: var(--color-success); }
+.cpr[data-state="slow"] .cpr__status, .cpr[data-state="fast"] .cpr__status { color: var(--color-accent); }
+.cpr__count { font-variant-numeric: tabular-nums; color: var(--color-ink-2); }
+@media (prefers-reduced-motion: reduce) { .cpr.is-pulse .cpr__pad { animation: none; } .cpr__pad:active, .cpr__pad.is-hit { transform: none; } }
+
+/* ---------- Nearest provider ---------- */
+.near__form { display: flex; flex-wrap: wrap; gap: var(--space-sm); align-items: end; }
+.near__form .field { flex: 1 1 16rem; }
+.near__list { display: grid; gap: var(--space-md); margin-top: var(--space-lg); }
+.near__list li { display: grid; gap: var(--space-2xs); padding: var(--space-lg); background: var(--color-paper); border-radius: var(--radius-card); }
+.near__list li.is-nearest { box-shadow: inset 0 4px 0 var(--color-accent); }
+.near__list h3 { font-size: var(--text-xl); }
+.near__dist, .near__area { font-size: var(--text-sm); color: var(--color-ink-2); }
+.near { margin-bottom: var(--space-2xl); }
+.cpr-src { margin-top: var(--space-xl); }

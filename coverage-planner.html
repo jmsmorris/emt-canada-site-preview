@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>First Aid Shift Coverage Planner for Ontario Workplaces | EMT Canada</title>
+<meta name="description" content="Check whether every shift meets Ontario WSIB first aid rules, spot certificates that expire soon, and download calendar reminders for your team.">
+<link rel="canonical" href="https://www.emtcanada.ca/coverage-planner">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="EMT Canada">
+<meta property="og:title" content="First Aid Shift Coverage Planner for Ontario Workplaces | EMT Canada">
+<meta property="og:description" content="Check whether every shift meets Ontario WSIB first aid rules, spot certificates that expire soon, and download calendar reminders for your team.">
+<meta property="og:url" content="https://www.emtcanada.ca/coverage-planner">
+<meta property="og:image" content="https://www.emtcanada.ca/emt-canada-logo.png">
+<link rel="icon" type="image/png" href="emt-canada-logo.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"EducationalOrganization","name":"EMT Canada (Emergency Medical Training Canada Inc.)","alternateName":"EMT Canada","url":"https://www.emtcanada.ca/","logo":"https://www.emtcanada.ca/emt-canada-logo.png","description":"Ontario-wide network of WSIB-approved First Aid, CPR/AED, and Pre-Paramedicine training delivered by working paramedics, nurses, and physicians.","address":{"@type":"PostalAddress","streetAddress":"116 Reiner Cres","addressLocality":"Wellesley","addressRegion":"ON","postalCode":"N0B 2T0","addressCountry":"CA"},"telephone":"+1-705-363-0819","areaServed":{"@type":"State","name":"Ontario"}}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "WebApplication", "name": "First aid shift coverage planner", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "url": "https://www.emtcanada.ca/coverage-planner", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CAD"}, "provider": {"@type": "Organization", "name": "EMT Canada"}}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@87.5..100,400;87.5..100,600;87.5..100,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container">
+    <div class="pill">
+      <a class="brand" href="index.html" aria-label="EMT Canada home"><img src="images/emt-canada-logo.png" width="405" height="180" alt="EMT Canada, Emergency Medical Training"></a>
+      <button class="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" onclick="this.setAttribute('aria-expanded', document.querySelector('nav.primary').classList.toggle('open'));"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menu</button>
+      <nav class="primary" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="basic-courses.html">First Aid &amp; CPR</a>
+        <a href="advanced-courses.html">Advanced Courses</a>
+        <a href="preparamedicine.html">Preparamedicine</a>
+        <a href="corporate-training.html">Corporate Training</a>
+        <a href="become-a-provider.html">Teach Our Courses</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="nav-cta">Contact Us</a>
+      </nav>
+    </div>
+  </div>
+</header>
+<main id="main">
+<section class="hero-banner" aria-labelledby="hero-title">
+  <div class="container grid">
+    <h1 class="span-7" id="hero-title">Is every shift covered?</h1>
+    <div class="start-8">
+      <p class="lead">List your shifts and your first aiders. See which shifts break the WSIB rule, and whose certificates run out soon.</p>
+      <p class="byline">Nothing you enter leaves your browser, and nothing is saved.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--well section--s" aria-labelledby="planner-title">
+  <div class="container" data-planner>
+    <h2 class="visually-hidden" id="planner-title">Shift coverage planner</h2>
+    <noscript><p class="lead">This planner needs JavaScript. The rule it checks: with 5 or fewer people on a shift, at least one needs a valid Basic First Aid certificate; with 6 or more, at least one needs Intermediate First Aid. See <a class="textlink" href="wsib-first-aid-requirements-ontario.html">WSIB first aid requirements</a>.</p></noscript>
+    <div class="grid" data-planner-live hidden>
+      <div class="span-6 planner__inputs">
+        <fieldset class="planner__group">
+          <legend>1. Your shifts</legend>
+          <p class="muted small">Count everyone working at the busiest point of each shift.</p>
+          <div class="planner__rows" data-shifts></div>
+          <button class="btn btn--quiet" type="button" data-add-shift>Add a shift</button>
+        </fieldset>
+        <fieldset class="planner__group">
+          <legend>2. Your first aiders</legend>
+          <p class="muted small">Add each certified person, then tick the shifts they work.</p>
+          <div class="planner__rows" data-aiders></div>
+          <button class="btn btn--quiet" type="button" data-add-aider>Add a first aider</button>
+          <details class="planner__import">
+            <summary>Paste a list from a spreadsheet</summary>
+            <div class="field"><label for="import-text">One person per line: Name, Basic or Intermediate, YYYY-MM (expiry)</label>
+            <textarea id="import-text" rows="4" data-import-text placeholder="Sam Lee, Intermediate, 2027-05"></textarea></div>
+            <button class="btn btn--quiet" type="button" data-import>Add these people</button>
+            <p class="form__help" data-import-help aria-live="polite"></p>
+          </details>
+        </fieldset>
+      </div>
+      <div class="start-8 planner__result">
+        <h2 class="planner__title">Your coverage</h2>
+        <p class="tool-out" data-plan-summary aria-live="polite"></p>
+        <div class="plan-cards" data-plan-out></div>
+        <div class="actions planner__actions">
+          <button class="btn" type="button" data-plan-quote>Get a quote for the gaps</button>
+          <button class="btn btn--quiet" type="button" data-plan-ics>Download calendar reminders</button>
+          <button class="btn btn--quiet" type="button" data-plan-print>Print this plan</button>
+        </div>
+        <p class="form__help" data-plan-help aria-live="polite"></p>
+      </div>
+    </div>
+    <template id="tpl-shift">
+      <div class="planner__row planner__row--shift">
+        <div class="field"><label data-for="shift-name">Shift</label><input data-id="shift-name" name="shift-name" type="text" autocomplete="off"></div>
+        <div class="field"><label data-for="shift-people">People on shift</label><input data-id="shift-people" name="shift-people" type="number" min="1" max="999" inputmode="numeric"></div>
+        <button class="planner__remove" type="button" data-remove aria-label="Remove this shift">Remove</button>
+      </div>
+    </template>
+    <template id="tpl-aider">
+      <div class="planner__row planner__row--aider">
+        <div class="field"><label data-for="aider-name">Name</label><input data-id="aider-name" name="aider-name" type="text" autocomplete="off"></div>
+        <div class="field"><label data-for="aider-kind">Certificate</label><select data-id="aider-kind" name="aider-kind"><option value="intermediate">Intermediate (Standard)</option><option value="basic">Basic (Emergency)</option></select></div>
+        <div class="field"><label data-for="aider-expiry">Expires</label><input data-id="aider-expiry" name="aider-expiry" type="month"></div>
+        <button class="planner__remove" type="button" data-remove aria-label="Remove this first aider">Remove</button>
+        <fieldset class="choices planner__chips"><legend class="small">Works on</legend><div class="choices__opts" data-aider-shifts></div></fieldset>
+      </div>
+    </template>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="rule-title">
+  <div class="container grid">
+    <div class="head span-5">
+      <h2 id="rule-title">The rule this checks</h2>
+      <p class="lead">From WSIB&rsquo;s First Aid Program and Regulation 1101.</p>
+    </div>
+    <div class="start-7 article">
+      <ul>
+        <li>5 or fewer people on a shift: at least one needs a valid Basic First Aid certificate.</li>
+        <li>6 or more: at least one needs a valid Intermediate First Aid certificate. Intermediate also meets the Basic rule.</li>
+        <li>Someone certified must be on site at all times, so plan cover for breaks, sick days and holidays.</li>
+        <li>WSIB suggests a first aider should be able to reach anyone hurt within two minutes, which may mean more than one on a large or spread-out site.</li>
+      </ul>
+      <p><a class="textlink" href="wsib-first-aid-requirements-ontario.html">Read the full WSIB guide</a></p>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <p class="statement">Paramedic-led first aid training for all of Ontario.</p>
+    <div class="footer-cols">
+      <div>
+        <h2>Courses</h2>
+        <ul>
+          <li><a href="basic-courses.html">Basic First Aid &amp; CPR</a></li>
+          <li><a href="basic-courses.html#intermediate">Intermediate First Aid</a></li>
+          <li><a href="advanced-courses.html">Advanced &amp; Wilderness</a></li>
+          <li><a href="preparamedicine.html">Preparamedicine</a></li>
+          <li><a href="course-finder.html">Course finder</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Guides and tools</h2>
+        <ul>
+          <li><a href="wsib-first-aid-requirements-ontario.html">WSIB requirements 2026</a></li>
+          <li><a href="basic-vs-intermediate-first-aid.html">Basic or Intermediate?</a></li>
+          <li><a href="first-aid-certificate-expiry-ontario.html">When certificates expire</a></li>
+          <li><a href="childcare-first-aid-requirements-ontario.html">Childcare first aid rules</a></li>
+          <li><a href="prepare-for-paramedic-school-ontario.html">Paramedic school prep</a></li>
+          <li><a href="coverage-planner.html">Shift coverage planner</a></li>
+          <li><a href="cpr-rhythm-trainer.html">CPR rhythm trainer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Company</h2>
+        <ul>
+          <li><a href="about.html">Meet the Team</a></li>
+          <li><a href="corporate-training.html">Corporate Training</a></li>
+          <li><a href="become-a-provider.html">Teach Our Courses</a></li>
+          <li><a href="contact.html#policies">Policies</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Contact</h2>
+        <ul>
+          <li><a href="tel:7053630819">(705) 363-0819</a></li>
+          <li><a href="mailto:info@emtcanada.ca">info@emtcanada.ca</a></li>
+          <li><a href="contact.html">Find a local provider</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+        <address>116 Reiner Cres.<br>Wellesley, Ontario N0B 2T0</address>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <p>&copy; 2026 Emergency Medical Training Canada Inc.</p>
+      <p>Demo rebuild</p>
+    </div>
+  </div>
+</footer>
+<script src="site.js" defer></script>
+</body>
+</html>
