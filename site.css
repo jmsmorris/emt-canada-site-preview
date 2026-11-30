@@ -4,6 +4,8 @@
 /* Hallmark · pre-emit critique: P3 H3 E3 S3 R3 V3 · weakest: proof, the figures sit beside a classroom photograph instead of standing as a bare row */
 /* Hallmark · hero-review: fix · 5 findings · 4 resolved 1 partial (375 crop) */
 /* Hallmark · finish-review: subagent · 7 findings · 4 resolved 2 partial 1 unresolved (hero photo provenance: owner to confirm) · gap: inner pages open on type, the class photo leads only on /, provider and basic */
+/* Hallmark · waive 49b · Sources links (WSIB, Lifesaving Society, Ontario e-Laws) and Next steps links on guide pages · each is a full source title or course name, wraps to two lines at 320px at most, and shortening it would misname the source */
+/* Hallmark · waive 78 · the five guides are Long Document pages whose h2s are inline article heads at --text-3xl · the guide pages only; every other page sets h2 at --text-section */
 /* Hallmark · waive 59 · inner-page Banner hero followed by its lead photograph · the photo is the hero's second half, so the 64px seam is inside the hero */
 /* Hallmark · swapped Counter hero for Poster · no course dates or booking times exist to set in the hero; the course index follows it instead */
 /* Hallmark · dropped https://www.facebook.com/, https://www.instagram.com/, https://www.youtube.com/, http://www.x.com/, http://www.linkedin.com/, https://www.tiktok.com/ · they pointed at platform homepages, not EMT Canada profiles */
@@ -95,6 +97,7 @@ nav.primary a.nav-cta:hover { background: var(--color-paper-2); color: var(--col
 .span-5 { grid-column: span 5; } .span-6 { grid-column: span 6; } .span-7 { grid-column: span 7; } .span-12 { grid-column: 1 / -1; }
 .start-7 { grid-column: 7 / span 6; } .start-8 { grid-column: 8 / span 5; }
 @media (max-width: 60rem) { .grid > * { grid-column: 1 / -1; } }
+.grid > * { min-width: 0; }
 
 /* ---------- Photographs ---------- */
 .photo { position: relative; margin: 0; border-radius: var(--radius-card); overflow: hidden; background: var(--color-paper-3); }
@@ -205,6 +208,7 @@ table.plain td:first-child { font-weight: var(--weight-strong); }
 .form { display: grid; gap: var(--space-lg); }
 .field { display: grid; gap: var(--space-xs); }
 .field label { font-size: var(--text-sm); font-weight: var(--weight-strong); }
+.field input, .field select { height: 48px; }
 .field input, .field select, .field textarea { min-height: 48px; padding: var(--space-sm) var(--space-md); border: 1px solid var(--color-muted); border-radius: var(--radius-input); background: var(--color-paper); color: var(--color-ink); outline: 2px solid transparent; outline-offset: -3px; }
 .field textarea { min-height: 140px; resize: vertical; }
 .field input:hover, .field select:hover, .field textarea:hover { border-color: var(--color-ink-2); }
@@ -222,3 +226,61 @@ table.plain td:first-child { font-weight: var(--weight-strong); }
 .team-intro .lead { color: var(--color-ink-2); }
 .section--band .actions { margin-top: var(--space-lg); }
 @media (max-width: 40rem) { .people { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-xl); } }
+
+/* ---------- Tools: course finder, expiry, readiness ---------- */
+.choices { display: grid; gap: var(--space-md); margin: 0; padding: 0; border: 0; min-width: 0; }
+.choices + .choices { margin-top: var(--space-xl); }
+.choices legend { margin-bottom: var(--space-sm); padding: 0; font: var(--weight-strong) var(--text-lg)/1.3 var(--font-body); }
+.choices__opts { display: flex; flex-wrap: wrap; gap: var(--space-xs); }
+.choices input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.choices label { display: inline-flex; align-items: center; min-height: 44px; padding: var(--space-xs) var(--space-md); border: 1px solid var(--color-rule-strong); border-radius: var(--radius-pill); background: var(--color-paper); color: var(--color-ink); font-size: var(--text-md); cursor: pointer; transition: background-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out); }
+.choices label:hover { background: var(--color-paper-2); }
+.choices label:active { background: var(--color-paper-3); }
+.choices input:checked + label { background: var(--color-ink); border-color: var(--color-ink); color: var(--color-paper); }
+.choices input:focus-visible + label { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.choices input:disabled + label { opacity: 0.55; cursor: not-allowed; }
+.finder__results { display: grid; gap: var(--space-lg); }
+.result { display: grid; gap: var(--space-sm); padding: var(--space-xl); border-top: 4px solid var(--color-accent); background: var(--color-paper); border-radius: 0 0 var(--radius-card) var(--radius-card); }
+.section--well .result { background: var(--color-paper); }
+.result h3 { font-size: var(--text-2xl); font-weight: var(--display-weight); font-stretch: var(--display-stretch); }
+.result .actions { margin-top: var(--space-sm); }
+.result__note { padding-top: var(--space-sm); border-top: 1px solid var(--color-rule); color: var(--color-ink-2); }
+.js .finder__intro-nojs { display: none; }
+html:not(.js) .finder__live, html:not(.js) [data-finder-empty] { display: none; }
+.tool-out { min-height: 3lh; padding: var(--space-lg); background: var(--color-paper); border-radius: var(--radius-card); font-size: var(--text-lg); line-height: 1.45; }
+.checklist { display: grid; gap: 0; border-top: 2px solid var(--color-rule-strong); }
+.checklist > div { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: var(--space-lg); padding-block: var(--space-md); border-bottom: 1px solid var(--color-rule); }
+.checklist .choices__opts { flex-wrap: nowrap; }
+@media (max-width: 40rem) { .checklist > div { grid-template-columns: minmax(0, 1fr); gap: var(--space-sm); } }
+
+/* ---------- Guides ---------- */
+.answer { padding: var(--space-xl); background: var(--color-paper-2); border-radius: var(--radius-card); font-size: var(--text-lead); line-height: 1.5; }
+.answer p { max-width: 60ch; }
+.answer p + p { margin-top: var(--space-sm); }
+.answer strong { font-weight: var(--weight-strong); }
+.article { display: grid; gap: var(--space-lg); }
+.article h2 { font-size: var(--text-3xl); margin-top: var(--space-xl); }
+.article h3 { margin-top: var(--space-md); }
+.article p, .article li { max-width: 58ch; }
+.article ul, .article ol { display: grid; gap: var(--space-xs); padding-left: var(--space-lg); }
+.article ul { list-style: disc; }
+.article ol { list-style: decimal; }
+.article a:not(.btn) { text-decoration: underline; text-underline-offset: 0.2em; }
+.byline { font-size: var(--text-sm); color: var(--color-muted); }
+.aside { display: grid; gap: var(--space-lg); align-content: start; }
+.aside h2 { font: var(--weight-strong) var(--text-sm)/1.3 var(--font-body); color: var(--color-muted); letter-spacing: 0; }
+.aside ul { display: grid; gap: var(--space-2xs); }
+.aside a:not(.btn) { color: var(--color-ink); }
+.sources { font-size: var(--text-sm); color: var(--color-ink-2); }
+.sources li { overflow-wrap: anywhere; }
+@media (max-width: 60rem) { .aside { position: static; } }
+.footer-cols address { margin-top: var(--space-sm); }
+.glance { border-top: 1px solid var(--color-rule); }
+.glance .facts dd { font-weight: var(--weight-body); }
+.glance .facts dt { color: var(--color-ink); font-weight: var(--weight-strong); }
+.span-4 { grid-column: span 4; } .start-5 { grid-column-start: 5; } .span-8 { grid-column-end: span 8; }
+.start-9 { grid-column: 9 / span 4; }
+.article .sources { padding-left: var(--space-lg); list-style: decimal; }
+
+@media (max-width: 40rem) { table.plain th { white-space: normal; } table.plain th, table.plain td { padding-right: var(--space-sm); font-size: var(--text-sm); } }
+@media (max-width: 60rem) { .grid > .span-4, .grid > .start-5, .grid > .span-8, .grid > .start-9 { grid-column: 1 / -1; } }

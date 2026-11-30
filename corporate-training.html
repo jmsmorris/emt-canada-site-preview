@@ -67,6 +67,19 @@
   </div>
 </section>
 
+<section class="section section--s glance" aria-labelledby="glance-title">
+  <div class="container grid">
+    <h2 class="span-4" id="glance-title">At a glance</h2>
+    <dl class="facts start-5 span-8">
+        <div><dt>Courses</dt><dd>Basic and Intermediate First Aid, CPR &amp; AED, and childcare programs with CPR Level C</dd></div>
+        <div><dt>Format</dt><dd>Blended (theory online, skills in person) or fully in person; private or public classes</dd></div>
+        <div><dt>Industries</dt><dd>Childcare and early childhood education, mining and natural resources, industrial sites</dd></div>
+        <div><dt>Included</dt><dd>Digital certification tracking and the Lifetime Skills Guarantee</dd></div>
+        <div><dt>Quote</dt><dd><a class="textlink" href="#contact">Request a group quote</a></dd></div>
+    </dl>
+  </div>
+</section>
+
 <section class="section section--well" aria-labelledby="promise-title">
   <div class="container">
     <div class="head">
@@ -172,15 +185,28 @@
     <div class="span-5 split__text form-intro">
       <h2 id="contact-title">Tell us about your team</h2>
       <p class="lead">Ready to get started, or just have a few questions? Fill in the form and we’ll be in touch shortly.</p>
+      <p>Tell us how many people, where, and which course, and we’ll come back with options for private or public classes. Not sure which course? <a class="textlink" href="course-finder.html">Use the course finder</a>.</p>
     </div>
     <form class="form start-7" onsubmit="event.preventDefault();alert('This is a demo — the live site connects this to email.');">
       <div class="form__row">
-        <div class="field"><label for="fn">First name *</label><input id="fn" type="text" required></div>
-        <div class="field"><label for="ln">Last name</label><input id="ln" type="text"></div>
+        <div class="field"><label for="fn">First name *</label><input id="fn" type="text" autocomplete="given-name" required></div>
+        <div class="field"><label for="ln">Last name</label><input id="ln" type="text" autocomplete="family-name"></div>
       </div>
-      <div class="field"><label for="em">Email *</label><input id="em" type="email" required></div>
-      <div class="field"><label for="msg">Write a message</label><textarea id="msg" rows="4"></textarea></div>
-      <div class="actions"><button class="btn" type="submit">Submit</button></div>
+      <div class="form__row">
+        <div class="field"><label for="em">Email *</label><input id="em" type="email" autocomplete="email" required></div>
+        <div class="field"><label for="q-phone">Phone</label><input id="q-phone" name="phone" type="tel" autocomplete="tel"></div>
+      </div>
+      <div class="form__row">
+        <div class="field"><label for="q-org">Organization</label><input id="q-org" name="organization" type="text" autocomplete="organization"></div>
+        <div class="field"><label for="q-city">Where you need training</label><input id="q-city" name="city" type="text" autocomplete="address-level2" placeholder="City or town"></div>
+      </div>
+      <div class="form__row">
+        <div class="field"><label for="q-size">People to train</label><select id="q-size" name="team_size"><option value="">Choose a range</option><option>1 to 5</option><option>6 to 15</option><option>16 to 50</option><option>More than 50</option></select></div>
+        <div class="field"><label for="q-course">Course</label><select id="q-course" name="course"><option value="">Not sure yet</option><option>Basic First Aid</option><option>Intermediate First Aid</option><option>Intermediate First Aid recertification</option><option>CPR &amp; AED only</option><option>Childcare (Intermediate with CPR Level C)</option><option>Wilderness First Aid</option></select></div>
+      </div>
+      <div class="field"><label for="q-when">Preferred timing</label><select id="q-when" name="timing"><option value="">Flexible</option><option>Within a month</option><option>In 1 to 3 months</option><option>Later this year</option></select></div>
+      <div class="field"><label for="msg">Anything else we should know?</label><textarea id="msg" rows="4"></textarea></div>
+      <div class="actions"><button class="btn" type="submit">Request a group quote</button></div>
     </form>
   </div>
 </section>
@@ -197,6 +223,17 @@
           <li><a href="basic-courses.html#intermediate">Intermediate First Aid</a></li>
           <li><a href="advanced-courses.html">Advanced &amp; Wilderness</a></li>
           <li><a href="preparamedicine.html">Preparamedicine</a></li>
+          <li><a href="course-finder.html">Course finder</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Guides</h2>
+        <ul>
+          <li><a href="wsib-first-aid-requirements-ontario.html">WSIB requirements 2026</a></li>
+          <li><a href="basic-vs-intermediate-first-aid.html">Basic or Intermediate?</a></li>
+          <li><a href="first-aid-certificate-expiry-ontario.html">When certificates expire</a></li>
+          <li><a href="childcare-first-aid-requirements-ontario.html">Childcare first aid rules</a></li>
+          <li><a href="prepare-for-paramedic-school-ontario.html">Paramedic school prep</a></li>
         </ul>
       </div>
       <div>
@@ -216,10 +253,7 @@
           <li><a href="contact.html">Find a local provider</a></li>
           <li><a href="contact.html">Contact Us</a></li>
         </ul>
-      </div>
-      <div>
-        <h2>Head office</h2>
-        <address>116 Reiner Cres.<br>Wellesley, Ontario<br>N0B 2T0</address>
+        <address>116 Reiner Cres.<br>Wellesley, Ontario N0B 2T0</address>
       </div>
     </div>
     <div class="footer-legal">
@@ -228,5 +262,6 @@
     </div>
   </div>
 </footer>
+<script src="site.js" defer></script>
 </body>
 </html>

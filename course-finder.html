@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>First Aid Course Finder for Ontario | EMT Canada</title>
+<meta name="description" content="Answer two questions to find the right first aid course for your Ontario workplace, child care centre, school or paramedic plans, based on WSIB rules.">
+<link rel="canonical" href="https://www.emtcanada.ca/course-finder">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="EMT Canada">
+<meta property="og:title" content="First Aid Course Finder for Ontario | EMT Canada">
+<meta property="og:description" content="Answer two questions to find the right first aid course for your Ontario workplace, child care centre, school or paramedic plans, based on WSIB rules.">
+<meta property="og:url" content="https://www.emtcanada.ca/course-finder">
+<meta property="og:image" content="https://www.emtcanada.ca/emt-canada-logo.png">
+<link rel="icon" type="image/png" href="emt-canada-logo.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"EducationalOrganization","name":"EMT Canada (Emergency Medical Training Canada Inc.)","alternateName":"EMT Canada","url":"https://www.emtcanada.ca/","logo":"https://www.emtcanada.ca/emt-canada-logo.png","description":"Ontario-wide network of WSIB-approved First Aid, CPR/AED, and Pre-Paramedicine training delivered by working paramedics, nurses, and physicians.","address":{"@type":"PostalAddress","streetAddress":"116 Reiner Cres","addressLocality":"Wellesley","addressRegion":"ON","postalCode":"N0B 2T0","addressCountry":"CA"},"telephone":"+1-705-363-0819","areaServed":{"@type":"State","name":"Ontario"}}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@87.5..100,400;87.5..100,600;87.5..100,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container">
+    <div class="pill">
+      <a class="brand" href="index.html" aria-label="EMT Canada home"><img src="images/emt-canada-logo.png" width="405" height="180" alt="EMT Canada, Emergency Medical Training"></a>
+      <button class="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" onclick="this.setAttribute('aria-expanded', document.querySelector('nav.primary').classList.toggle('open'));"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menu</button>
+      <nav class="primary" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="basic-courses.html">First Aid &amp; CPR</a>
+        <a href="advanced-courses.html">Advanced Courses</a>
+        <a href="preparamedicine.html">Preparamedicine</a>
+        <a href="corporate-training.html">Corporate Training</a>
+        <a href="become-a-provider.html">Teach Our Courses</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="nav-cta">Contact Us</a>
+      </nav>
+    </div>
+  </div>
+</header>
+<main id="main">
+<section class="hero-banner" aria-labelledby="hero-title">
+  <div class="container grid">
+    <h1 class="span-7" id="hero-title">Find the right first aid course</h1>
+    <div class="start-8">
+      <p class="lead">Two or three questions, one answer, based on Ontario&rsquo;s WSIB and child care rules.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--well section--s" id="finder" aria-labelledby="finder-title">
+  <div class="container">
+    <h2 class="visually-hidden" id="finder-title">Course finder</h2>
+  <div class="grid" data-finder>
+    <form class="span-6" action="#finder-results" onsubmit="return false;" aria-label="Course finder">
+      <fieldset class="choices">
+        <legend>What do you need first aid for?</legend>
+        <div class="choices__opts">
+          <input type="radio" name="need" id="need-work" value="work"><label for="need-work">My job in Ontario requires it</label>
+          <input type="radio" name="need" id="need-childcare" value="childcare"><label for="need-childcare">I work in child care or early years</label>
+          <input type="radio" name="need" id="need-home" value="home"><label for="need-home">School, home or volunteering</label>
+          <input type="radio" name="need" id="need-healthcare" value="healthcare"><label for="need-healthcare">I&rsquo;m a healthcare provider</label>
+          <input type="radio" name="need" id="need-paramedic" value="paramedic"><label for="need-paramedic">I&rsquo;m heading to paramedic, nursing or medical school</label>
+          <input type="radio" name="need" id="need-remote" value="remote"><label for="need-remote">I work or travel far from help</label>
+          <input type="radio" name="need" id="need-team" value="team"><label for="need-team">I&rsquo;m booking for a team</label>
+          <input type="radio" name="need" id="need-teach" value="teach"><label for="need-teach">I want to teach first aid</label>
+        </div>
+      </fieldset>
+      <fieldset class="choices" data-step data-when="work">
+        <legend>How many people work on your busiest shift?</legend>
+        <div class="choices__opts">
+          <input type="radio" name="shift" id="shift-small" value="small"><label for="shift-small">5 or fewer</label>
+          <input type="radio" name="shift" id="shift-large" value="large"><label for="shift-large">6 or more</label>
+        </div>
+      </fieldset>
+      <fieldset class="choices" data-step data-when="work childcare">
+        <legend>Do you hold an Intermediate (Standard) First Aid certificate that hasn&rsquo;t expired?</legend>
+        <div class="choices__opts">
+          <input type="radio" name="held" id="held-yes" value="yes"><label for="held-yes">Yes</label>
+          <input type="radio" name="held" id="held-no" value="no"><label for="held-no">No</label>
+        </div>
+      </fieldset>
+    </form>
+    <div class="start-8 finder__results" id="finder-results">
+      <p class="finder__intro-nojs muted">Every route is listed below. With scripting on, your answers narrow it to one.</p>
+      <p class="muted" data-finder-empty>Answer the questions and your course appears here.</p>
+      <p class="visually-hidden finder__live" aria-live="polite" data-finder-live></p>
+        <article class="result" data-result="work-basic">
+          <h3>Basic First Aid</h3>
+          <p>For workplaces with 5 or fewer people on a shift, WSIB requires at least one person with Basic First Aid (formerly Emergency First Aid). Take it blended, 3 to 5 hours online then 3.5 hours in person, or fully in person in 7 to 8 hours.</p>
+          
+          <div class="actions"><a class="btn" href="basic-courses.html#basic">See Basic First Aid</a><a class="btn btn--quiet" href="wsib-first-aid-requirements-ontario.html">WSIB rules explained</a></div>
+        </article>
+        <article class="result" data-result="work-intermediate">
+          <h3>Intermediate First Aid</h3>
+          <p>With 6 or more people on any shift, at least one person needs Intermediate First Aid (formerly Standard First Aid). Take it blended, 7 to 8 hours online then 7 to 8 hours in person, or fully in person over 16 hours.</p>
+          <p class="result__note" data-recert hidden>Already hold an Intermediate certificate that hasn&rsquo;t expired? You can recertify it once, before it expires, with any WSIB-approved provider. <a class="textlink" href="first-aid-certificate-expiry-ontario.html">How recertification works</a></p>
+          <div class="actions"><a class="btn" href="basic-courses.html#intermediate">See Intermediate First Aid</a><a class="btn btn--quiet" href="wsib-first-aid-requirements-ontario.html">WSIB rules explained</a></div>
+        </article>
+        <article class="result" data-result="childcare">
+          <h3>Intermediate First Aid with CPR Level C</h3>
+          <p>Ontario&rsquo;s child care regulation requires standard first aid, including infant and child CPR, for centre supervisors, every employee counted in ratios, and home child care providers. Standard First Aid is now called Intermediate First Aid, and CPR Level C covers adults, children and infants.</p>
+          <p class="result__note" data-recert hidden>Already hold an Intermediate certificate that hasn&rsquo;t expired? You can recertify it once, before it expires, with any WSIB-approved provider. <a class="textlink" href="first-aid-certificate-expiry-ontario.html">How recertification works</a></p>
+          <div class="actions"><a class="btn" href="basic-courses.html#intermediate">See Intermediate First Aid</a><a class="btn btn--quiet" href="childcare-first-aid-requirements-ontario.html">Childcare rules explained</a></div>
+        </article>
+        <article class="result" data-result="home">
+          <h3>Basic First Aid, or CPR &amp; AED on its own</h3>
+          <p>Basic First Aid covers the essentials in as little as a day. If you only need CPR, Level A covers adults and Level C adds children and infants.</p>
+          
+          <div class="actions"><a class="btn" href="basic-courses.html#basic">See Basic First Aid</a><a class="btn btn--quiet" href="basic-courses.html#cpr">Compare CPR levels</a></div>
+        </article>
+        <article class="result" data-result="healthcare">
+          <h3>CPR-BLS</h3>
+          <p>Healthcare providers typically need CPR-BLS. If your employer or licensing body names a different level, we&rsquo;ll match you to it.</p>
+          
+          <div class="actions"><a class="btn" href="basic-courses.html#cpr">See CPR courses</a><a class="btn btn--quiet" href="contact.html">Ask us</a></div>
+        </article>
+        <article class="result" data-result="paramedic">
+          <h3>Preparamedicine</h3>
+          <p>A 150-hour program that prepares you for the pace and critical thinking of a college paramedic program, with classes capped at 10. It is a preparatory program and does not qualify you to work as a paramedic.</p>
+          
+          <div class="actions"><a class="btn" href="preparamedicine.html">See Preparamedicine</a><a class="btn btn--quiet" href="prepare-for-paramedic-school-ontario.html#ready">Am I ready?</a></div>
+        </article>
+        <article class="result" data-result="remote">
+          <h3>Wilderness First Aid</h3>
+          <p>For rural, wilderness and remote settings, where help can be hours away.</p>
+          
+          <div class="actions"><a class="btn" href="advanced-courses.html#wilderness">See Wilderness First Aid</a><a class="btn btn--quiet" href="contact.html">Ask about dates</a></div>
+        </article>
+        <article class="result" data-result="team">
+          <h3>Corporate training</h3>
+          <p>Private or public classes for your team, blended or in person, with certification tracking and a Lifetime Skills Guarantee.</p>
+          
+          <div class="actions"><a class="btn" href="corporate-training.html#contact">Request a group quote</a><a class="btn btn--quiet" href="corporate-training.html">See corporate training</a></div>
+        </article>
+        <article class="result" data-result="teach">
+          <h3>Teach our courses</h3>
+          <p>Paramedics, nurses and experienced instructors can join EMT Canada&rsquo;s Ontario-wide network as Authorized Training Providers.</p>
+          
+          <div class="actions"><a class="btn" href="become-a-provider.html">Become a provider</a></div>
+        </article>
+    </div>
+  </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="guides-title">
+  <div class="container">
+    <div class="head">
+      <h2 id="guides-title">Straight answers, before you book</h2>
+      <p class="lead">Short guides to Ontario&rsquo;s first aid rules, checked against WSIB and Ontario law.</p>
+    </div>
+    <ul class="index">
+      <li><a href="wsib-first-aid-requirements-ontario.html"><span class="index__name">WSIB first aid requirements in 2026</span><span class="index__for">What every Ontario workplace needs since the June 22, 2026 update.</span><svg class="index__go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li><a href="basic-vs-intermediate-first-aid.html"><span class="index__name">Basic or Intermediate First Aid?</span><span class="index__for">The difference in hours, content and who needs which.</span><svg class="index__go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li><a href="first-aid-certificate-expiry-ontario.html"><span class="index__name">When does your certificate expire?</span><span class="index__for">Validity, recertification, and a quick expiry calculator.</span><svg class="index__go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li><a href="childcare-first-aid-requirements-ontario.html"><span class="index__name">First aid rules for child care</span><span class="index__for">Who needs what under Ontario&rsquo;s child care regulation.</span><svg class="index__go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li><a href="prepare-for-paramedic-school-ontario.html"><span class="index__name">Preparing for paramedic school</span><span class="index__for">Routes into Ontario paramedic programs, and a readiness check.</span><svg class="index__go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <p class="statement">Paramedic-led first aid training for all of Ontario.</p>
+    <div class="footer-cols">
+      <div>
+        <h2>Courses</h2>
+        <ul>
+          <li><a href="basic-courses.html">Basic First Aid &amp; CPR</a></li>
+          <li><a href="basic-courses.html#intermediate">Intermediate First Aid</a></li>
+          <li><a href="advanced-courses.html">Advanced &amp; Wilderness</a></li>
+          <li><a href="preparamedicine.html">Preparamedicine</a></li>
+          <li><a href="course-finder.html">Course finder</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Guides</h2>
+        <ul>
+          <li><a href="wsib-first-aid-requirements-ontario.html">WSIB requirements 2026</a></li>
+          <li><a href="basic-vs-intermediate-first-aid.html">Basic or Intermediate?</a></li>
+          <li><a href="first-aid-certificate-expiry-ontario.html">When certificates expire</a></li>
+          <li><a href="childcare-first-aid-requirements-ontario.html">Childcare first aid rules</a></li>
+          <li><a href="prepare-for-paramedic-school-ontario.html">Paramedic school prep</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Company</h2>
+        <ul>
+          <li><a href="about.html">Meet the Team</a></li>
+          <li><a href="corporate-training.html">Corporate Training</a></li>
+          <li><a href="become-a-provider.html">Teach Our Courses</a></li>
+          <li><a href="contact.html#policies">Policies</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Contact</h2>
+        <ul>
+          <li><a href="tel:7053630819">(705) 363-0819</a></li>
+          <li><a href="mailto:info@emtcanada.ca">info@emtcanada.ca</a></li>
+          <li><a href="contact.html">Find a local provider</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+        <address>116 Reiner Cres.<br>Wellesley, Ontario N0B 2T0</address>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <p>&copy; 2026 Emergency Medical Training Canada Inc.</p>
+      <p>Demo rebuild</p>
+    </div>
+  </div>
+</footer>
+<script src="site.js" defer></script>
+</body>
+</html>

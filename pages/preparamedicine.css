@@ -52,3 +52,4 @@
   .prep-facts > div { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-xs); }
   .prep-reviews p { font-size: var(--text-md); }
 }
+.prep-ready { margin-top: var(--space-lg); }
