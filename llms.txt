@@ -23,6 +23,7 @@ Key facts:
 - [Preparing for paramedic school in Ontario](https://www.emtcanada.ca/prepare-for-paramedic-school-ontario)
 
 ## Tools
+- [All guides and tools](https://www.emtcanada.ca/resources)
 - [Shift coverage planner](https://www.emtcanada.ca/coverage-planner): checks each shift against the WSIB first aid rule and exports certificate reminders
 - [CPR rhythm trainer](https://www.emtcanada.ca/cpr-rhythm-trainer): tap along to the adult rate of 100 to 120 compressions a minute
 - [Nearest provider finder](https://www.emtcanada.ca/contact#providers)

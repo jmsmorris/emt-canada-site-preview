@@ -270,8 +270,22 @@ document.querySelectorAll('[data-cpr]').forEach((tool) => {
     else if (rate > 120) show(rate, 'Ease off a little: aim for 100 to 120 a minute.', 'fast');
     else show(rate, 'Right on pace.', 'good');
   };
-  pad.addEventListener('pointerdown', (e) => { e.preventDefault(); tap(); });
-  pad.addEventListener('keydown', (e) => { if ((e.key === ' ' || e.key === 'Enter') && !e.repeat) { e.preventDefault(); tap(); } });
+  // A tap focuses the pad (without scrolling) so the keyboard keeps working after a click.
+  pad.addEventListener('pointerdown', (e) => { e.preventDefault(); pad.focus({ preventScroll: true }); tap(); });
+  // Space or Enter on the pad taps; it never scrolls or "clicks" the button.
+  pad.addEventListener('keydown', (e) => { if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); if (!e.repeat) tap(); } });
+  pad.addEventListener('keyup', (e) => { if (e.key === ' ') e.preventDefault(); });
+  // Space anywhere on the page also taps while the pad is on screen, unless the visitor is typing or on another control.
+  let padVisible = false;
+  new IntersectionObserver(([en]) => { padVisible = en.isIntersecting; }, { threshold: 0.5 }).observe(pad);
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== ' ' || e.defaultPrevented || !padVisible || e.ctrlKey || e.metaKey || e.altKey) return;
+    const t = e.target;
+    if (t !== document.body && t !== document.documentElement && t !== pad && !tool.contains(t)) return;
+    if (t !== pad && t.closest && t.closest('button, a, input, select, textarea, summary, [contenteditable]')) return;
+    e.preventDefault();
+    if (!e.repeat) { if (document.activeElement !== pad) pad.focus({ preventScroll: true }); tap(); }
+  });
   resetBtn.addEventListener('click', reset);
   const stopBeat = () => { clearInterval(timer); timer = null; beatBtn.textContent = 'Play the 110 a minute beat'; beatBtn.setAttribute('aria-pressed', 'false'); tool.classList.remove('is-beating'); };
   beatBtn.addEventListener('click', () => {

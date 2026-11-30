@@ -71,7 +71,8 @@ nav.primary a.nav-cta:hover { background: var(--color-paper-2); color: var(--col
 .nav-toggle:active { background: var(--color-paper-3); }
 .nav-toggle:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
 .nav-toggle svg { width: 20px; height: 20px; }
-@media (max-width: 72rem) {
+@media (max-width: 90rem) and (min-width: 79.01rem) { nav.primary a { padding: 0 var(--space-xs); } .pill { gap: var(--space-md); } }
+@media (max-width: 79rem) {
   .site-header { height: auto; padding-block: var(--space-sm); }
   .pill { flex-wrap: wrap; border-radius: 28px; padding-right: var(--space-xs); }
   .nav-toggle { display: inline-flex; }
@@ -350,3 +351,18 @@ html:not(.js) .finder__live, html:not(.js) [data-finder-empty] { display: none; 
 .near__dist, .near__area { font-size: var(--text-sm); color: var(--color-ink-2); }
 .near { margin-bottom: var(--space-2xl); }
 .cpr-src { margin-top: var(--space-xl); }
+
+/* ---------- Tool tiles ---------- */
+.tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap-columns); }
+.tile { display: grid; grid-template-rows: auto 1fr auto; gap: var(--space-sm); height: 100%; min-height: 240px; padding: var(--space-xl); background: var(--color-paper); border-radius: var(--radius-card); color: var(--color-ink); text-decoration: none; transition: background-color var(--dur-short) var(--ease-out); }
+.tile h3 { font-size: var(--text-2xl); font-weight: var(--display-weight); font-stretch: var(--display-stretch); }
+.tile p { color: var(--color-ink-2); }
+.tile__go { font-weight: var(--weight-strong); text-decoration: underline; text-underline-offset: 0.2em; }
+.tile:hover { background: var(--color-paper-3); color: var(--color-ink); }
+.tile:hover .tile__go { color: var(--color-accent); }
+.tile:active { background: var(--color-rule); }
+.tile:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.section:not(.section--well) .tile { background: var(--color-paper-2); }
+@media (max-width: 60rem) { .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 40rem) { .tiles { grid-template-columns: minmax(0, 1fr); } .tile { min-height: 0; } }
+.tool-links { margin-top: var(--space-md); }
