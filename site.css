@@ -224,6 +224,7 @@ table.plain td:first-child { font-weight: var(--weight-strong); }
 /* ---------- Home ---------- */
 .record { align-self: center; }
 .record h2 { margin-bottom: var(--space-xl); }
+.wsib-badge { display: block; width: 100%; max-width: 20rem; height: auto; margin-top: var(--space-xl); border-radius: 3.9% / 5.35%; }
 .team-intro { display: grid; gap: var(--space-lg); align-content: center; }
 .team-intro .lead { color: var(--color-ink-2); }
 .section--band .actions { margin-top: var(--space-lg); }
