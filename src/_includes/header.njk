@@ -1,0 +1,23 @@
+{%- set nav = [
+  ["resources.html", "Guides &amp; tools"],
+  ["basic-courses.html", "First Aid &amp; CPR"],
+  ["advanced-courses.html", "Advanced Courses"],
+  ["preparamedicine.html", "Preparamedicine"],
+  ["corporate-training.html", "Corporate Training"],
+  ["become-a-provider.html", "Teach Our Courses"],
+  ["about.html", "About"]
+] -%}
+<header class="site-header">
+  <div class="container">
+    <div class="pill">
+      <a class="brand" href="index.html" aria-label="EMT Canada home"><img src="images/emt-canada-logo.png" width="405" height="180" alt="EMT Canada, Emergency Medical Training"></a>
+      <button class="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" onclick="this.setAttribute('aria-expanded', document.querySelector('nav.primary').classList.toggle('open'));"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menu</button>
+      <nav class="primary" aria-label="Primary">
+{%- for item in nav %}
+        <a href="{{ item[0] }}"{% if page.url == "/" + item[0] %} class="current" aria-current="page"{% endif %}>{{ item[1] | safe }}</a>
+{%- endfor %}
+        <a href="contact.html" class="nav-cta{% if page.url == '/contact.html' %} current" aria-current="page{% endif %}">Contact Us</a>
+      </nav>
+    </div>
+  </div>
+</header>

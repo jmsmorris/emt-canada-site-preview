@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Meet Our Instructors & Our Philosophy | EMT Canada</title>
+<meta name="description" content="Meet Jeff Frenette and Anna Rose, the paramedic-led team behind EMT Canada's training philosophy across Ontario.">
+<link rel="canonical" href="https://www.emtcanada.ca/about">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="EMT Canada">
+<meta property="og:title" content="Meet Our Instructors & Our Philosophy | EMT Canada">
+<meta property="og:description" content="Meet Jeff Frenette and Anna Rose, the paramedic-led team behind EMT Canada's training philosophy across Ontario.">
+<meta property="og:image" content="https://www.emtcanada.ca/emt-canada-logo.png">
+<link rel="icon" type="image/png" href="emt-canada-logo.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"EducationalOrganization","name":"EMT Canada (Emergency Medical Training Canada Inc.)","alternateName":"EMT Canada","url":"https://www.emtcanada.ca/","logo":"https://www.emtcanada.ca/emt-canada-logo.png","description":"Ontario-wide network of WSIB-approved First Aid, CPR/AED, and Pre-Paramedicine training delivered by working paramedics, nurses, and physicians.","address":{"@type":"PostalAddress","streetAddress":"116 Reiner Cres","addressLocality":"Wellesley","addressRegion":"ON","postalCode":"N0B 2T0","addressCountry":"CA"},"telephone":"+1-705-363-0819","areaServed":{"@type":"State","name":"Ontario"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Jeff Frenette","jobTitle":"Lead Instructor & Head of Program Development","worksFor":{"@type":"EducationalOrganization","name":"EMT Canada (Emergency Medical Training Canada Inc.)"},"description":"35 years in emergency care and aquatics across Atlantic Canada, Quebec, and Ontario; land and flight paramedic; author of multiple first aid and wilderness care textbooks."}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Anna Rose","jobTitle":"Director","worksFor":{"@type":"EducationalOrganization","name":"EMT Canada (Emergency Medical Training Canada Inc.)"},"description":"Physiotherapist (McGill) with a Master's in Applied Disability Studies (Brock University); Director and Administrator at EMT Canada."}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@87.5..100,400;87.5..100,600;87.5..100,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="pages/about.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+{% include "header.njk" %}
+<main id="main">
+
+<section class="hero-banner" aria-labelledby="hero-title">
+  <div class="container grid">
+    <h1 class="span-7" id="hero-title">The people behind the program</h1>
+    <div class="start-8">
+      <p class="lead">Every EMT Canada course is led by someone with real, current clinical or field experience. Here are some of the people who built and run the organization.</p>
+      <div class="actions">
+        <a class="btn" href="contact.html">Find a Course</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="team" aria-label="Our team">
+  <div class="container">
+{%- for m in team %}
+{%- set id = m.name | slugify %}
+{%- set photo %}
+      <figure class="photo photo--{{ m.photo_shape or 'square' }} {{ 'start-8' if loop.index is even else 'span-5' }}">
+        <img src="{{ m.photo }}" alt="Portrait of {{ m.name | e }}"{% if loop.first %} fetchpriority="high"{% else %} loading="lazy"{% endif %} sizes="(min-width: 60rem) 40vw, 100vw">
+      </figure>
+{%- endset %}
+
+    <article class="grid bio{% if loop.index is even %} bio--flip{% endif %}" aria-labelledby="{{ id }}-title">
+{%- if loop.index is odd %}{{ photo | safe }}{% endif %}
+      <div class="{{ 'span-6' if loop.index is even else 'start-7' }} bio__text">
+        <h2 id="{{ id }}-title">{{ m.name | e }}</h2>
+        <p class="bio__role">{{ m.role | e }}</p>
+        {{ m.bio | safe }}
+{%- if m.more and m.more.length %}
+        <div class="faq">
+{%- for d in m.more %}
+          <details>
+            <summary>{{ d.title | e }}</summary>
+            {{ d.body | safe }}
+          </details>
+{%- endfor %}
+        </div>
+{%- endif %}
+      </div>
+{%- if loop.index is even %}{{ photo | safe }}{% endif %}
+    </article>
+{%- endfor %}
+  </div>
+</section>
+
+<section class="section section--well" id="philosophy" aria-labelledby="philosophy-title">
+  <div class="container">
+    <div class="head"><h2 id="philosophy-title">Why EMT Canada exists</h2></div>
+    <div class="grid philosophy">
+      <p class="philosophy__claim">A certificate tells an employer you sat through a course. It doesn&rsquo;t tell them how you&rsquo;ll actually behave in an emergency.</p>
+      <p class="lead start-7">That gap is exactly why EMT Canada exists: a relaxed, friendly, discovery-based approach to learning, facilitated by a professional from a related field of expertise, paired with hands-on practice.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="principles" aria-labelledby="principles-title">
+  <div class="container">
+    <div class="head">
+      <h2 id="principles-title">How we teach</h2>
+    </div>
+    <ul class="principles">
+      <li><h3>Real clinicians, real classrooms</h3><p>Paramedics, nurses, and doctors who bring decades of clinical expertise into every session.</p></li>
+      <li><h3>Built around questions</h3><p>A discovery-based teaching style means your questions shape the lesson, instead of getting brushed aside to stay on schedule.</p></li>
+      <li><h3>Support that outlasts the course</h3><p>Our instructors stay reachable after your certificate is issued, and our Lifetime Skills Guarantee means you can always come back for a refresher.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section section--band on-dark" aria-labelledby="train-title">
+  <div class="container grid">
+    <h2 class="span-6" id="train-title">Want to train with our team?</h2>
+    <div class="start-8 close">
+      <p class="lead">Find the course that fits, and meet your instructor on day one.</p>
+      <div class="actions"><a class="btn" href="contact.html">Find a Course</a></div>
+    </div>
+  </div>
+</section>
+
+</main>
+{% include "footer.njk" %}
+<script src="site.js" defer></script>
+</body>
+</html>

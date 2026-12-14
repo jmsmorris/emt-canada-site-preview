@@ -54,3 +54,19 @@ This rebuild is intentionally close to the original emtcanada.ca: clean white ba
 - Unique `<title>` and meta description per page
 - `EducationalOrganization` schema sitewide, `Course` schema on course pages, `Person` schema for Jeff Frenette and Anna Rose, `FAQPage` schema matching the visible FAQ accordions word-for-word
 - Semantic headings, `sitemap.xml`, and `robots.txt`
+
+## Editing content (Pages CMS)
+
+The site is built with [Eleventy](https://www.11ty.dev/) from `src/` into `_site/` (`npm run build`, or `npm start` for a local preview). Vercel runs the build on every push.
+
+Content the client edits lives in `src/_data/`:
+
+| File | Pages CMS screen | Used on |
+|---|---|---|
+| `home.json` | Homepage | Homepage text, course list, numbers, clients |
+| `team.json` | Team | Homepage team strip and About page bios |
+| `site.json` | Contact details | Footer and homepage contact band |
+
+`.pages.yml` defines those screens. Editors sign in at app.pagescms.org (invited by email, no GitHub account needed). Saving commits to the repo and Vercel republishes within about a minute.
+
+The shared header and footer are in `src/_includes/`. Layout, styling and the interactive tools stay in code.

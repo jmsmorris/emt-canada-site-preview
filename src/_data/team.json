@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Jeff Frenette",
+    "role": "Lead Instructor & Head of Program Development",
+    "photo": "/images/jeff-frenette.jpg",
+    "photo_shape": "square",
+    "bio": "<p>Jeff oversees instruction for EMT Canada’s Instructor Training Program and develops all of our training programming. He brings 35 years in the aquatic and emergency care fields across Atlantic Canada, Quebec, and Ontario, having worked for both land and air ambulance services as a paramedic, flight paramedic, and air ambulance base supervisor.</p>",
+    "more": [
+      { "title": "Where Jeff has taught", "body": "<p>He’s taught for the Heart and Stroke Foundation, the Canadian Red Cross, the Lifesaving Society of Canada, the National Safety Council, and YM-YWCAs across the country, and currently consults for first aid training organizations across Ontario.</p>" },
+      { "title": "Response teams he has trained", "body": "<p>In 1997, Jeff trained 30 responders as Emergency Medical Technicians for an Orthodox Jewish first-responder service in Toronto. In 2002, he worked as a pre-hospital consultant for Irving Oil Limited, training a 50-member on-site emergency response team.</p>" },
+      { "title": "Books and programs he wrote", "body": "<ul><li>Author, “Emergency Care of the Ill &amp; Seriously Injured” (9 editions)</li><li>Author, “Wilderness Emergency Care” (Basic: 7 editions; Advanced: 2 editions)</li><li>Author of Zoll- and Philips-specific AED training programs</li><li>Author, “The Canadian First Responder” field guide series (2007 to 2014)</li></ul>" }
+    ]
+  },
+  {
+    "name": "Anna Rose",
+    "role": "Director",
+    "photo": "/images/anna-rose.jpg",
+    "photo_shape": "tall",
+    "bio": "<p>Anna is a graduate of the Physiotherapy program at McGill University, and completed a Master’s of Applied Disability Studies at Brock University in 2009. For five years she served low-income clients as a community physiotherapist in the Toronto area, before working as a Care Coordinator for Ontario Health @Home, most recently within the Waterloo Regional Health Network.</p>",
+    "more": [
+      { "title": "Outside the clinic", "body": "<p>Outside the clinic, Anna’s spent the last 15 years canoe tripping and wilderness camping, and a lifelong love of travel has taken her to China, India, New Zealand, Alaska, Central America, and across Europe and North America. She’s also an accomplished musician, performing with various groups and in musical theatre productions across Southern Ontario.</p>" },
+      { "title": "Running EMT Canada", "body": "<p>In addition to serving as Director of EMT Canada, Anna functions as our main Administrator, keeping the organization (and the paperwork) running.</p>" },
+      { "title": "Qualifications", "body": "<ul><li>Level D &amp; Canoe Tripping qualifications, ORCKA</li><li>Bronze Medallion &amp; Bronze Cross, Lifesaving Society of Canada</li></ul>" }
+    ]
+  }
+]

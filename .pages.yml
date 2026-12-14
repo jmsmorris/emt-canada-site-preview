@@ -1,0 +1,171 @@
+# Pages CMS (app.pagescms.org): the editing screens EMT Canada staff use.
+# Each entry below is one screen; each field is one box on it.
+# Saving commits to GitHub, and Vercel rebuilds the site in about a minute.
+
+media:
+  input: src/images
+  output: /images
+
+content:
+  - name: home
+    label: Homepage
+    type: file
+    path: src/_data/home.json
+    fields:
+      - name: hero_title
+        label: Main headline
+        type: string
+        required: true
+      - name: hero_lead
+        label: Line under the headline
+        type: string
+      - name: courses_title
+        label: Courses section heading
+        type: string
+      - name: courses_lead
+        label: Courses section intro
+        type: text
+        description: A link to the course finder is added after this automatically.
+      - name: courses
+        label: Course list
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.name}'
+        fields:
+          - name: name
+            label: Course name
+            type: string
+            required: true
+          - name: description
+            label: One-line description
+            type: text
+          - name: link
+            label: Page it opens
+            type: select
+            options:
+              values:
+                - { value: basic-courses.html, label: First Aid & CPR }
+                - { value: basic-courses.html#intermediate, label: First Aid & CPR (Intermediate section) }
+                - { value: advanced-courses.html, label: Advanced Courses }
+                - { value: preparamedicine.html, label: Preparamedicine }
+                - { value: corporate-training.html, label: Corporate Training }
+                - { value: become-a-provider.html, label: Teach Our Courses }
+                - { value: course-finder.html, label: Course finder }
+                - { value: contact.html, label: Contact }
+      - name: record_title
+        label: Track record heading
+        type: string
+      - name: stats
+        label: Track record numbers
+        type: object
+        list:
+          max: 4
+          collapsible:
+            collapsed: true
+            summary: '{fields.figure} {fields.label}'
+        fields:
+          - name: figure
+            label: Big number or word
+            type: string
+            description: For example 50,000+ or WSIB
+          - name: label
+            label: What it means
+            type: string
+      - name: clients_title
+        label: Clients section heading
+        type: string
+      - name: clients_lead
+        label: Clients section intro
+        type: text
+      - name: clients
+        label: Client names
+        type: string
+        list: true
+      - name: team_title
+        label: Team section heading
+        type: string
+      - name: team_lead
+        label: Team section intro
+        type: text
+        description: The people shown here come from the Team screen.
+      - name: contact_title
+        label: Contact band heading
+        type: string
+      - name: contact_lead
+        label: Contact band text
+        type: text
+
+  - name: team
+    label: Team
+    type: file
+    path: src/_data/team.json
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{fields.name}'
+    fields:
+      - name: name
+        label: Name
+        type: string
+        required: true
+      - name: role
+        label: Job title
+        type: string
+      - name: photo
+        label: Photo
+        type: image
+        description: A clear head-and-shoulders photo, at least 800 pixels wide.
+      - name: photo_shape
+        label: Photo shape on the About page
+        type: select
+        options:
+          values:
+            - { value: square, label: Square }
+            - { value: tall, label: Tall }
+      - name: bio
+        label: Bio
+        type: rich-text
+        options:
+          format: html
+      - name: more
+        label: Expandable sections
+        description: Shown under the bio as click-to-open sections.
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.title}'
+        fields:
+          - name: title
+            label: Section title
+            type: string
+          - name: body
+            label: Text
+            type: rich-text
+            options:
+              format: html
+
+  - name: site
+    label: Contact details
+    type: file
+    path: src/_data/site.json
+    fields:
+      - name: phone
+        label: Phone number
+        type: string
+        description: Shown in the footer and on the homepage, for example (705) 363-0819
+      - name: email
+        label: Email address
+        type: string
+      - name: address_line_1
+        label: Address, first line
+        type: string
+      - name: address_line_2
+        label: Address, second line
+        type: string
+        description: Town, province and postal code
+      - name: footer_statement
+        label: Footer tagline
+        type: string

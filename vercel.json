@@ -1,15 +1,26 @@
 {
+  "buildCommand": "npm run build",
+  "outputDirectory": "_site",
   "cleanUrls": true,
   "trailingSlash": false,
   "headers": [
     {
       "source": "/(.*)",
       "missing": [
-        { "type": "host", "value": "emtcanada.ca" },
-        { "type": "host", "value": "www.emtcanada.ca" }
+        {
+          "type": "host",
+          "value": "emtcanada.ca"
+        },
+        {
+          "type": "host",
+          "value": "www.emtcanada.ca"
+        }
       ],
       "headers": [
-        { "key": "X-Robots-Tag", "value": "noindex, nofollow" }
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
       ]
     }
   ]

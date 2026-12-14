@@ -28,24 +28,7 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-header">
-  <div class="container">
-    <div class="pill">
-      <a class="brand" href="index.html" aria-label="EMT Canada home"><img src="images/emt-canada-logo.png" width="405" height="180" alt="EMT Canada, Emergency Medical Training"></a>
-      <button class="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" onclick="this.setAttribute('aria-expanded', document.querySelector('nav.primary').classList.toggle('open'));"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menu</button>
-      <nav class="primary" aria-label="Primary">
-        <a href="resources.html">Guides &amp; tools</a>
-        <a href="basic-courses.html">First Aid &amp; CPR</a>
-        <a href="advanced-courses.html">Advanced Courses</a>
-        <a href="preparamedicine.html">Preparamedicine</a>
-        <a href="corporate-training.html">Corporate Training</a>
-        <a href="become-a-provider.html">Teach Our Courses</a>
-        <a href="about.html">About</a>
-        <a href="contact.html" class="nav-cta">Contact Us</a>
-      </nav>
-    </div>
-  </div>
-</header>
+{% include "header.njk" %}
 <main id="main">
 <section class="hero-banner" aria-labelledby="hero-title">
   <div class="container grid">
@@ -111,58 +94,7 @@
 </section>
 
 </main>
-<footer class="site-footer">
-  <div class="container">
-    <p class="statement">Paramedic-led first aid training for all of Ontario.</p>
-    <div class="footer-cols">
-      <div>
-        <h2>Courses</h2>
-        <ul>
-          <li><a href="basic-courses.html">Basic First Aid &amp; CPR</a></li>
-          <li><a href="basic-courses.html#intermediate">Intermediate First Aid</a></li>
-          <li><a href="advanced-courses.html">Advanced &amp; Wilderness</a></li>
-          <li><a href="preparamedicine.html">Preparamedicine</a></li>
-          <li><a href="course-finder.html">Course finder</a></li>
-        </ul>
-      </div>
-      <div>
-        <h2>Guides and tools</h2>
-        <ul>
-          <li><a href="wsib-first-aid-requirements-ontario.html">WSIB requirements 2026</a></li>
-          <li><a href="basic-vs-intermediate-first-aid.html">Basic or Intermediate?</a></li>
-          <li><a href="first-aid-certificate-expiry-ontario.html">When certificates expire</a></li>
-          <li><a href="childcare-first-aid-requirements-ontario.html">Childcare first aid rules</a></li>
-          <li><a href="prepare-for-paramedic-school-ontario.html">Paramedic school prep</a></li>
-          <li><a href="coverage-planner.html">Shift coverage planner</a></li>
-          <li><a href="cpr-rhythm-trainer.html">CPR rhythm trainer</a></li>
-        </ul>
-      </div>
-      <div>
-        <h2>Company</h2>
-        <ul>
-          <li><a href="about.html">Meet the Team</a></li>
-          <li><a href="corporate-training.html">Corporate Training</a></li>
-          <li><a href="become-a-provider.html">Teach Our Courses</a></li>
-          <li><a href="contact.html#policies">Policies</a></li>
-        </ul>
-      </div>
-      <div>
-        <h2>Contact</h2>
-        <ul>
-          <li><a href="tel:7053630819">(705) 363-0819</a></li>
-          <li><a href="mailto:info@emtcanada.ca">info@emtcanada.ca</a></li>
-          <li><a href="contact.html">Find a local provider</a></li>
-          <li><a href="contact.html">Contact Us</a></li>
-        </ul>
-        <address>116 Reiner Cres.<br>Wellesley, Ontario N0B 2T0</address>
-      </div>
-    </div>
-    <div class="footer-legal">
-      <p>&copy; 2026 Emergency Medical Training Canada Inc.</p>
-      <p>Demo rebuild</p>
-    </div>
-  </div>
-</footer>
+{% include "footer.njk" %}
 <script src="site.js" defer></script>
 </body>
 </html>
