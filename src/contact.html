@@ -44,9 +44,9 @@
     <div class="span-5 reach">
       <div class="head"><h2 id="reach-title">Call, email or write to head office</h2></div>
       <dl class="facts">
-        <div><dt>Phone</dt><dd><a href="tel:7053630819">(705) 363-0819</a></dd></div>
-        <div><dt>Email</dt><dd><a href="mailto:info@emtcanada.ca">info@emtcanada.ca</a></dd></div>
-        <div><dt>Head Office</dt><dd>116 Reiner Cres, Wellesley, Ontario N0B 2T0</dd></div>
+        <div><dt>Phone</dt><dd><a href="tel:{{ site.phone | digits }}">{{ site.phone }}</a></dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:{{ site.email }}">{{ site.email }}</a></dd></div>
+        <div><dt>Head Office</dt><dd>{{ site.address_line_1 }}, {{ site.address_line_2 }}</dd></div>
         <div><dt>Coverage</dt><dd>Ontario-wide training network</dd></div>
       </dl>
     </div>
@@ -107,7 +107,7 @@
     <div class="head"><h2 id="policies-title">Cancellations, certifications &amp; privacy</h2></div>
     <div class="grid policies">
       <p class="policies__main">Our full cancellation, refund, certification-renewal, and privacy policies are being finalized with our legal team for this rebuild and will be published here. In the meantime, our Lifetime Skills Guarantee applies to every eligible course.</p>
-      <p class="start-8 policies__call">Need policy details right away? Call <a class="textlink" href="tel:7053630819">(705) 363-0819</a>.</p>
+      <p class="start-8 policies__call">Need policy details right away? Call <a class="textlink" href="tel:{{ site.phone | digits }}">{{ site.phone }}</a>.</p>
     </div>
   </div>
 </section>
