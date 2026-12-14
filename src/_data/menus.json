@@ -126,7 +126,20 @@
       "link": "contact.html"
     }
   ],
+  "social": [
+    {
+      "platform": "Facebook",
+      "url": "https://www.facebook.com/emtcanada"
+    },
+    {
+      "platform": "LinkedIn",
+      "url": "https://www.linkedin.com/company/emt-emergency-medical-training-canada/"
+    },
+    {
+      "platform": "Instagram",
+      "url": "https://www.instagram.com/emtcanada/"
+    }
+  ],
   "copyright": "© 2026 Emergency Medical Training Canada Inc.",
-  "legal_note": "Demo rebuild",
-  "social": []
+  "legal_note": "Demo rebuild"
 }
