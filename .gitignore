@@ -2,3 +2,10 @@ node_modules/
 _site/
 .DS_Store
 .claude/
+
+# Private planning documents (kept locally, never committed)
+EMT-Canada-Action-Plan.*
+EMT-Canada-Audience-Research.*
+EMT-Canada-Hallmark-audit.*
+crm-mockup/
+strategy-guides/
