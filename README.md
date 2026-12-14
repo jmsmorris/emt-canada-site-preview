@@ -66,6 +66,7 @@ Content the client edits lives in `src/_data/`:
 | `home.json` | Homepage | Homepage text, course list, numbers, clients |
 | `team.json` | Team | Homepage team strip and About page bios |
 | `site.json` | Contact details | Footer and homepage contact band |
+| `menus.json` | Header & footer menus | Header links and button, footer link columns, copyright line |
 | `firstaid.json` | Course page: First Aid & CPR | First Aid page; course times also on the course finder and Basic-vs-Intermediate guide |
 | `preparamedicine.json` | Course page: Preparamedicine | Preparamedicine page; registration link also on the paramedic-school guide |
 | `advanced.json` | Course page: Advanced Courses | Advanced Courses page |
@@ -82,6 +83,6 @@ Content the client edits lives in `src/_data/`:
 
 `.pages.yml` defines those screens. Editors sign in at app.pagescms.org (invited by email, no GitHub account needed). Saving commits to the repo and Vercel republishes within about a minute.
 
-The shared header and footer are in `src/_includes/`. Layout, styling and the interactive tools stay in code.
+The shared header and footer markup is in `src/_includes/`; their links come from `menus.json`. Layout, styling and the interactive tools stay in code.
 
 The interactive tools (form questions, buttons, calculators) stay in code. Course times can be used in guide tables and course finder answers as `{basic online}`, `{basic blended in person}`, `{basic in person}` and the same with `intermediate`.

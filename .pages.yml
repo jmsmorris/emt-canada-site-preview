@@ -170,6 +170,74 @@ content:
         label: Footer tagline
         type: string
 
+  - name: menus
+    label: Header & footer menus
+    type: file
+    path: src/_data/menus.json
+    fields:
+      - name: header
+        label: Header menu
+        type: object
+        description: Drag to reorder. Keep it to about seven items so it fits on one line.
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.label}'
+        fields: &menu_link
+          - name: label
+            label: Text
+            type: string
+            required: true
+          - name: link
+            label: Link
+            type: string
+            required: true
+            description: A page file such as about.html, a section such as contact.html#policies, or a full web address starting with https://
+      - name: header_button
+        label: Header button (far right)
+        type: object
+        fields: *menu_link
+      - name: footer_columns
+        label: Footer link columns
+        type: object
+        description: The contact column is added after these automatically.
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.heading}'
+        fields:
+          - name: heading
+            label: Column heading
+            type: string
+            required: true
+          - name: links
+            label: Links
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: '{fields.label}'
+            fields: *menu_link
+      - name: contact_heading
+        label: Contact column heading
+        type: string
+      - name: contact_links
+        label: Contact column links
+        type: object
+        description: Shown under the phone number and email, which come from the Contact details screen.
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.label}'
+        fields: *menu_link
+      - name: copyright
+        label: Copyright line
+        type: string
+      - name: legal_note
+        label: Note beside the copyright line
+        type: string
+        description: Leave empty to hide it. Remove "Demo rebuild" before launch.
+
   - name: firstaid
     label: "Course page: First Aid & CPR"
     type: file
