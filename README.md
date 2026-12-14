@@ -35,7 +35,7 @@ Once live, submit `sitemap.xml` in Google Search Console so the new pages get in
 - **Logo rendering:** each page embeds the logo as a Base64 data URI directly inside the HTML (fixes a broken-image issue from linking to a sibling file). Production-ready either way, but your dev team may prefer swapping to a normal `<img src="emt-canada-logo.png">` reference once it's hosted at a stable URL, for lighter page weight.
 - **Become-a-Provider page:** this page was essentially blank on the live site, so the copy here is a fresh starting draft. Worth a pass from your team to confirm the real specifics before publishing.
 - **Policies page (`contact.html#policies`):** intentionally left as an honest placeholder rather than fabricated legal text, since the original page was also empty.
-- **Social links:** footer icons point to placeholder root URLs — swap in your actual handles.
+- **Social links:** none are shown yet. The old links pointed at platform home pages, not EMT Canada profiles. Add the real profile addresses under Header & footer menus → Social media profiles and they appear in the footer.
 - **Contact forms:** visual only for now (demo alert on submit). Wire to email/CRM via Netlify Forms, Formspree, or your backend.
 - **External link:** the Preparamedicine registration button still points to the Kitchener First Aid partner page from the original site — confirm that's still correct.
 
@@ -66,7 +66,7 @@ Content the client edits lives in `src/_data/`:
 | `home.json` | Homepage | Homepage text, course list, numbers, clients |
 | `team.json` | Team | Homepage team strip and About page bios |
 | `site.json` | Contact details | Footer and homepage contact band |
-| `menus.json` | Header & footer menus | Header links and button, footer tagline, link columns, copyright line |
+| `menus.json` | Header & footer menus | Header links and button, footer tagline, link columns, social profiles, copyright line |
 | `firstaid.json` | Course page: First Aid & CPR | First Aid page; course times also on the course finder and Basic-vs-Intermediate guide |
 | `preparamedicine.json` | Course page: Preparamedicine | Preparamedicine page; registration link also on the paramedic-school guide |
 | `advanced.json` | Course page: Advanced Courses | Advanced Courses page |

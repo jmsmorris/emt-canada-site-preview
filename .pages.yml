@@ -231,6 +231,29 @@ content:
             collapsed: true
             summary: '{fields.label}'
         fields: *menu_link
+      - name: social
+        label: Social media profiles
+        type: object
+        description: Shown as links under the address in the footer. Leave the list empty to show none.
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.platform}"
+        fields:
+          - name: platform
+            label: Platform
+            type: select
+            required: true
+            options:
+              values: [Facebook, Instagram, LinkedIn, YouTube, TikTok, X]
+          - name: url
+            label: Profile address
+            type: string
+            required: true
+            description: "The full address of EMT Canada’s own profile, for example https://www.facebook.com/yourpage, not the platform’s home page."
+            pattern:
+              regex: "^https://"
+              message: Start the address with https://
       - name: copyright
         label: Copyright line
         type: string

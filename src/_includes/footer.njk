@@ -22,6 +22,14 @@
 {%- endfor %}
         </ul>
         <address>{{ site.address_line_1 }}<br>{{ site.address_line_2 }}</address>
+{%- set profiles = menus.social | selectattr("url") | selectattr("platform") %}
+{%- if profiles.length %}
+        <ul class="social" aria-label="EMT Canada on social media">
+{%- for s in profiles %}
+          <li><a href="{{ s.url | e }}" rel="me noopener">{{ s.platform | e }}</a></li>
+{%- endfor %}
+        </ul>
+{%- endif %}
       </div>
     </div>
     <div class="footer-legal">
