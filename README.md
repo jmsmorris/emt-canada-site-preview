@@ -66,7 +66,7 @@ Content the client edits lives in `src/_data/`:
 | `home.json` | Homepage | Homepage text, course list, numbers, clients |
 | `team.json` | Team | Homepage team strip and About page bios |
 | `site.json` | Contact details | Footer and homepage contact band |
-| `menus.json` | Header & footer menus | Header links and button, footer link columns, copyright line |
+| `menus.json` | Header & footer menus | Header links and button, footer tagline, link columns, copyright line |
 | `firstaid.json` | Course page: First Aid & CPR | First Aid page; course times also on the course finder and Basic-vs-Intermediate guide |
 | `preparamedicine.json` | Course page: Preparamedicine | Preparamedicine page; registration link also on the paramedic-school guide |
 | `advanced.json` | Course page: Advanced Courses | Advanced Courses page |

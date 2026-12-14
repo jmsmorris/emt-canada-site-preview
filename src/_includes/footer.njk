@@ -1,6 +1,6 @@
 <footer class="site-footer">
   <div class="container">
-    <p class="statement">{{ site.footer_statement }}</p>
+    <p class="statement">{{ menus.tagline | e }}</p>
     <div class="footer-cols">
 {%- for col in menus.footer_columns %}
       <div>

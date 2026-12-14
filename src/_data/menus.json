@@ -1,51 +1,130 @@
 {
+  "tagline": "Paramedic-led first aid training for all of Ontario.",
   "header": [
-    { "label": "Guides & tools", "link": "resources.html" },
-    { "label": "First Aid & CPR", "link": "basic-courses.html" },
-    { "label": "Advanced Courses", "link": "advanced-courses.html" },
-    { "label": "Preparamedicine", "link": "preparamedicine.html" },
-    { "label": "Corporate Training", "link": "corporate-training.html" },
-    { "label": "Teach Our Courses", "link": "become-a-provider.html" },
-    { "label": "About", "link": "about.html" }
+    {
+      "label": "Guides & tools",
+      "link": "resources.html"
+    },
+    {
+      "label": "First Aid & CPR",
+      "link": "basic-courses.html"
+    },
+    {
+      "label": "Advanced Courses",
+      "link": "advanced-courses.html"
+    },
+    {
+      "label": "Preparamedicine",
+      "link": "preparamedicine.html"
+    },
+    {
+      "label": "Corporate Training",
+      "link": "corporate-training.html"
+    },
+    {
+      "label": "Teach Our Courses",
+      "link": "become-a-provider.html"
+    },
+    {
+      "label": "About",
+      "link": "about.html"
+    }
   ],
-  "header_button": { "label": "Contact Us", "link": "contact.html" },
+  "header_button": {
+    "label": "Contact Us",
+    "link": "contact.html"
+  },
   "footer_columns": [
     {
       "heading": "Courses",
       "links": [
-        { "label": "Basic First Aid & CPR", "link": "basic-courses.html" },
-        { "label": "Intermediate First Aid", "link": "basic-courses.html#intermediate" },
-        { "label": "Advanced & Wilderness", "link": "advanced-courses.html" },
-        { "label": "Preparamedicine", "link": "preparamedicine.html" },
-        { "label": "Course finder", "link": "course-finder.html" }
+        {
+          "label": "Basic First Aid & CPR",
+          "link": "basic-courses.html"
+        },
+        {
+          "label": "Intermediate First Aid",
+          "link": "basic-courses.html#intermediate"
+        },
+        {
+          "label": "Advanced & Wilderness",
+          "link": "advanced-courses.html"
+        },
+        {
+          "label": "Preparamedicine",
+          "link": "preparamedicine.html"
+        },
+        {
+          "label": "Course finder",
+          "link": "course-finder.html"
+        }
       ]
     },
     {
       "heading": "Guides and tools",
       "links": [
-        { "label": "WSIB requirements 2026", "link": "wsib-first-aid-requirements-ontario.html" },
-        { "label": "Basic or Intermediate?", "link": "basic-vs-intermediate-first-aid.html" },
-        { "label": "When certificates expire", "link": "first-aid-certificate-expiry-ontario.html" },
-        { "label": "Childcare first aid rules", "link": "childcare-first-aid-requirements-ontario.html" },
-        { "label": "Paramedic school prep", "link": "prepare-for-paramedic-school-ontario.html" },
-        { "label": "Shift coverage planner", "link": "coverage-planner.html" },
-        { "label": "CPR rhythm trainer", "link": "cpr-rhythm-trainer.html" }
+        {
+          "label": "WSIB requirements 2026",
+          "link": "wsib-first-aid-requirements-ontario.html"
+        },
+        {
+          "label": "Basic or Intermediate?",
+          "link": "basic-vs-intermediate-first-aid.html"
+        },
+        {
+          "label": "When certificates expire",
+          "link": "first-aid-certificate-expiry-ontario.html"
+        },
+        {
+          "label": "Childcare first aid rules",
+          "link": "childcare-first-aid-requirements-ontario.html"
+        },
+        {
+          "label": "Paramedic school prep",
+          "link": "prepare-for-paramedic-school-ontario.html"
+        },
+        {
+          "label": "Shift coverage planner",
+          "link": "coverage-planner.html"
+        },
+        {
+          "label": "CPR rhythm trainer",
+          "link": "cpr-rhythm-trainer.html"
+        }
       ]
     },
     {
       "heading": "Company",
       "links": [
-        { "label": "Meet the Team", "link": "about.html" },
-        { "label": "Corporate Training", "link": "corporate-training.html" },
-        { "label": "Teach Our Courses", "link": "become-a-provider.html" },
-        { "label": "Policies", "link": "contact.html#policies" }
+        {
+          "label": "Meet the Team",
+          "link": "about.html"
+        },
+        {
+          "label": "Corporate Training",
+          "link": "corporate-training.html"
+        },
+        {
+          "label": "Teach Our Courses",
+          "link": "become-a-provider.html"
+        },
+        {
+          "label": "Policies",
+          "link": "contact.html#policies"
+        }
       ]
     }
   ],
   "contact_heading": "Contact",
   "contact_links": [
-    { "label": "Find a local provider", "link": "contact.html" },
-    { "label": "Contact Us", "link": "contact.html" }
+    {
+      "label": "Find a local provider",
+      "link": "contact.html"
+    },
+    {
+      "label": "Contact Us",
+      "link": "contact.html"
+    }
   ],
   "copyright": "© 2026 Emergency Medical Training Canada Inc.",
   "legal_note": "Demo rebuild"

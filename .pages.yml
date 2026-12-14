@@ -166,15 +166,16 @@ content:
         label: Address, second line
         type: string
         description: Town, province and postal code
-      - name: footer_statement
-        label: Footer tagline
-        type: string
 
   - name: menus
     label: Header & footer menus
     type: file
     path: src/_data/menus.json
     fields:
+      - name: tagline
+        label: Footer tagline
+        type: string
+        description: The large line at the top of the footer.
       - name: header
         label: Header menu
         type: object
