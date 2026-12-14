@@ -1,14 +1,15 @@
+{%- set meta = seo[page.fileSlug or "index"] -%}
 <!DOCTYPE html>
 <html lang="en-CA">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Corporate & Industry First Aid Training Ontario | EMT Canada</title>
-<meta name="description" content="Custom-tailored First Aid and CPR training for mining, industrial, and childcare/ECE teams across Ontario. Embedded instructors, digital cert tracking, and a Lifetime Skills Guarantee.">
+<title>{{ meta.title | e }}</title>
+<meta name="description" content="{{ meta.description | e }}">
 <link rel="canonical" href="https://www.emtcanada.ca/corporate-training">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="EMT Canada">
-<meta property="og:title" content="Corporate & Industry First Aid Training Ontario | EMT Canada">
-<meta property="og:description" content="Custom-tailored First Aid and CPR training for mining, industrial, and childcare/ECE teams across Ontario. Embedded instructors, digital cert tracking, and a Lifetime Skills Guarantee.">
+<meta property="og:title" content="{{ meta.title | e }}">
+<meta property="og:description" content="{{ meta.description | e }}">
 <meta property="og:image" content="https://www.emtcanada.ca/emt-canada-logo.png">
 <link rel="icon" type="image/png" href="emt-canada-logo.png">
 <script type="application/ld+json">
@@ -29,8 +30,8 @@
 <section class="hero-banner" aria-labelledby="hero-title">
   <div class="container grid">
     <div class="span-7">
-      <h1 id="hero-title">Corporate / Industry Training</h1>
-      <p class="lead">First Aid training is not “one size fits all.”</p>
+      <h1 id="hero-title">{{ corporate.hero_title | e }}</h1>
+      <p class="lead">{{ corporate.hero_lead | e }}</p>
       <div class="actions">
         <a class="btn" href="#contact">Tell us about your team</a>
       </div>
@@ -41,11 +42,11 @@
 <section class="hero-photo split" aria-labelledby="tailored-title">
   <div class="container grid">
     <figure class="photo photo--landscape span-6" data-slot="lead" data-alt="A group running a trauma scenario">
-      <img src="images/trauma-scenario.jpg" width="850" height="498" alt="Three students kneel around a classmate on the floor, strapping orange splints to his legs during a trauma scenario" fetchpriority="high" sizes="(min-width: 60rem) 45vw, 100vw">
+      <img src="{{ corporate.photo }}" width="850" height="498" alt="{{ corporate.photo_alt | e }}" fetchpriority="high" sizes="(min-width: 60rem) 45vw, 100vw">
     </figure>
     <div class="start-8 split__text">
-      <h2 id="tailored-title">Tailored for your team</h2>
-      <p>Each course is individually tailored to your facility, your client needs, and your staff needs. EMT Canada has more than 30 years of experience delivering just that kind of quality. Why settle for cookie-cutter training when you can have a bespoke first aid learning experience?</p>
+      <h2 id="tailored-title">{{ corporate.tailored_title | e }}</h2>
+      <p>{{ corporate.tailored_text | e }}</p>
     </div>
   </div>
 </section>
@@ -54,10 +55,9 @@
   <div class="container grid">
     <h2 class="span-4" id="glance-title">At a glance</h2>
     <dl class="facts start-5 span-8">
-        <div><dt>Courses</dt><dd>Basic and Intermediate First Aid, CPR &amp; AED, and childcare programs with CPR Level C</dd></div>
-        <div><dt>Format</dt><dd>Blended (theory online, skills in person) or fully in person; private or public classes</dd></div>
-        <div><dt>Industries</dt><dd>Childcare and early childhood education, mining and natural resources, industrial sites</dd></div>
-        <div><dt>Included</dt><dd>Digital certification tracking and the Lifetime Skills Guarantee</dd></div>
+{%- for x in corporate.glance %}
+        <div><dt>{{ x.label | e }}</dt><dd>{{ x.text | e }}</dd></div>
+{%- endfor %}
         <div><dt>Quote</dt><dd><a class="textlink" href="#contact">Request a group quote</a></dd></div>
     </dl>
   </div>
@@ -66,21 +66,15 @@
 <section class="section section--well" aria-labelledby="promise-title">
   <div class="container">
     <div class="head">
-      <h2 id="promise-title">Blended, private and guaranteed for life</h2>
+      <h2 id="promise-title">{{ corporate.promises_title | e }}</h2>
     </div>
     <ul class="promises">
+{%- for x in corporate.promises %}
       <li>
-        <h3>Blended Learning, Done Right</h3>
-        <p>We combine EMT Canada’s blended learning software with our network of Affiliate Providers to offer on-site group courses or individual certifications across Ontario.</p>
+        <h3>{{ x.title | e }}</h3>
+        <p>{{ x.text | e }}</p>
       </li>
-      <li>
-        <h3>Private or Public, Your Call</h3>
-        <p>Run a private course at your facility or one of our training locations. Onboarding new staff who missed your group session? We can easily slot them into one of our public courses within the Affiliate Provider Network.</p>
-      </li>
-      <li>
-        <h3>Lifetime Skills Guarantee</h3>
-        <p>If at any point during the life of your certification you feel you are no longer confident in your skills to deliver First Aid, we will give you a skills refresher at no added cost, for free, for life.</p>
-      </li>
+{%- endfor %}
     </ul>
   </div>
 </section>
@@ -88,13 +82,13 @@
 <section class="section" aria-labelledby="industry-title">
   <div class="container">
     <div class="head">
-      <h2 id="industry-title">Select your industry</h2>
-      <p class="lead">Built around how your team actually works.</p>
+      <h2 id="industry-title">{{ corporate.industries_title | e }}</h2>
+      <p class="lead">{{ corporate.industries_lead | e }}</p>
     </div>
     <ul class="index">
-      <li><a href="#childcare"><span class="index__name">Childcare and Early Childhood Education</span><span class="index__for">Meet Ontario’s Child Care and Early Years Act requirements with an onboarding pipeline for new staff.</span><svg class="index__go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
-      <li><a href="#mining"><span class="index__name">Mining &amp; Natural Resources</span><span class="index__for">Train in-house using your own qualified health and safety experts, saving time, cost, and disruption to operations.</span><svg class="index__go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
-      <li><a href="#industrial"><span class="index__name">Industrial &amp; Manufacturing</span><span class="index__for">The same embedded-instructor model, adapted for your production floor, warehouse, or construction site.</span><svg class="index__go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li><a href="#childcare"><span class="index__name">{{ corporate.childcare.name | e }}</span><span class="index__for">{{ corporate.childcare.summary | e }}</span><svg class="index__go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li><a href="#mining"><span class="index__name">{{ corporate.mining.name | e }}</span><span class="index__for">{{ corporate.mining.summary | e }}</span><svg class="index__go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li><a href="#industrial"><span class="index__name">{{ corporate.industrial.name | e }}</span><span class="index__for">{{ corporate.industrial.summary | e }}</span><svg class="index__go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
     </ul>
   </div>
 </section>
@@ -102,13 +96,13 @@
 <section class="section section--band on-dark tracking" aria-labelledby="tracking-title">
   <div class="container grid">
     <div class="span-5 head">
-      <h2 id="tracking-title">Certification tracking, handled</h2>
-      <p class="lead">Do you find yourself chasing copies of certifications from your team? Is it difficult to keep track of recertification dates?</p>
+      <h2 id="tracking-title">{{ corporate.tracking_title | e }}</h2>
+      <p class="lead">{{ corporate.tracking_lead | e }}</p>
     </div>
     <dl class="facts start-7">
-      <div><dt>Digital copies</dt><dd>Our certification system sends digital copies to participants, to HR managers (basically anyone that needs to keep track of your team’s compliance). No more chasing down individuals for copies of certs.</dd></div>
-      <div><dt>Archive</dt><dd>We archive all certifications in our database so if you lose your copy, we can quickly generate another.</dd></div>
-      <div><dt>Reports</dt><dd>If you need reports generated for staff certifications across your entire network of facilities, a quick email or phone call is all it takes.</dd></div>
+{%- for x in corporate.tracking %}
+      <div><dt>{{ x.label | e }}</dt><dd>{{ x.text | e }}</dd></div>
+{%- endfor %}
     </dl>
   </div>
 </section>
@@ -116,12 +110,11 @@
 <section class="section" id="childcare" aria-labelledby="childcare-title">
   <div class="container grid">
     <dl class="figures span-5">
-      <div><dt>new childcare spaces added in Ontario as part of the $10/day childcare program</dt><dd>86,000+</dd></div>
+      <div><dt>{{ corporate.childcare.stat_label | e }}</dt><dd>{{ corporate.childcare.stat_figure | e }}</dd></div>
     </dl>
     <div class="start-7 prose">
-      <h2 id="childcare-title">Meet your growing staffing needs</h2>
-      <p>Under Ontario’s Child Care and Early Years Act, all childcare providers and employees must have a valid Intermediate First Aid and CPR certification. With over 86,000 new childcare spaces added in Ontario as part of the $10/day childcare program, there is an increased demand for certified providers.</p>
-      <p>EMT Canada helps take the stress out of onboarding new staff by providing a first-aid learning solution: blended online theory with in-person skills evaluation at a convenient location, or a private group session right at your facility.</p>
+      <h2 id="childcare-title">{{ corporate.childcare.title | e }}</h2>
+      {{ corporate.childcare.text | safe }}
     </div>
   </div>
 </section>
@@ -129,35 +122,31 @@
 <section class="section section--well" id="mining" aria-labelledby="mining-title">
   <div class="container">
     <div class="grid">
-      <h2 id="mining-title" class="span-5">Embedded instructors. Real savings.</h2>
-      <p class="start-7">We combine EMT Canada’s blended learning software with your worksite health and safety experts to deliver a customized, cost-saving solution. Theory is taught online in digestible, interactive modules at each employee’s own pace. Then we train one of your own qualified health and safety experts to evaluate the skills, meaning you only dedicate one day of staff time to in-person training.</p>
+      <h2 id="mining-title" class="span-5">{{ corporate.mining.title | e }}</h2>
+      <p class="start-7">{{ corporate.mining.text | e }}</p>
     </div>
     <div class="grid provide">
       <div class="span-6">
-        <h3>What EMT Provides</h3>
+        <h3>{{ corporate.mining.we_provide_title | e }}</h3>
         <ul class="ruled">
-          <li>Instructor training</li>
-          <li>Site-customizable online programming</li>
-          <li>Student resources &amp; reference materials</li>
-          <li>Equipment list</li>
-          <li>Trackable progress &amp; completion records</li>
-          <li>Quick digital certification issuance</li>
+{%- for x in corporate.mining.we_provide %}
+          <li>{{ x | e }}</li>
+{%- endfor %}
         </ul>
       </div>
       <div class="start-7">
-        <h3>What You Provide</h3>
+        <h3>{{ corporate.mining.you_provide_title | e }}</h3>
         <ul class="ruled">
-          <li>A health &amp; safety professional certified at first responder level (EMT can provide this training too), ideally a paramedic, RN/RPN/NP, or MD</li>
-          <li>Required equipment</li>
-          <li>A suitable environment for course delivery</li>
+{%- for x in corporate.mining.you_provide %}
+          <li>{{ x | e }}</li>
+{%- endfor %}
         </ul>
       </div>
     </div>
     <div class="grid industrial" id="industrial">
-      <h2 id="industrial-title" class="span-5">The same model. Built for your floor.</h2>
+      <h2 id="industrial-title" class="span-5">{{ corporate.industrial.title | e }}</h2>
       <div class="start-7 prose">
-        <p>Whether it’s a manufacturing plant or a construction site, the approach is the same: blended online theory paired with your own trained health and safety lead delivering the practical evaluation. One day of staff time. Massive savings potential. No drop in training quality.</p>
-        <p>Combining these two cost-saving factors (online theory plus an in-house evaluator) can result in significant savings for your bottom line without diminishing the effectiveness of your staff’s training.</p>
+        {{ corporate.industrial.text | safe }}
       </div>
     </div>
   </div>
@@ -166,10 +155,9 @@
 <section class="section" id="contact" aria-labelledby="contact-title">
   <div class="container grid">
     <div class="span-5 split__text form-intro">
-      <h2 id="contact-title">Tell us about your team</h2>
-      <p class="lead">Ready to get started, or just have a few questions? Fill in the form and we’ll be in touch shortly.</p>
-      <p>Tell us how many people, where, and which course, and we’ll come back with options for private or public classes. Not sure which course? <a class="textlink" href="course-finder.html">Use the course finder</a>.</p>
-      <p>Want to see your gaps first? The <a class="textlink" href="coverage-planner.html">shift coverage planner</a> checks every shift against the WSIB rule and fills in this form for you.</p>
+      <h2 id="contact-title">{{ corporate.contact_title | e }}</h2>
+      <p class="lead">{{ corporate.contact_lead | e }}</p>
+      {{ corporate.contact_text | safe }}
     </div>
     <form class="form start-7" onsubmit="event.preventDefault();alert('This is a demo — the live site connects this to email.');">
       <div class="form__row">

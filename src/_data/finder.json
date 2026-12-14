@@ -1,0 +1,44 @@
+{
+  "hero_title": "Find the right first aid course",
+  "hero_lead": "Two or three questions, one answer, based on Ontario’s WSIB and child care rules.",
+  "results": {
+    "work_basic": {
+      "title": "Basic First Aid",
+      "text": "For workplaces with 5 or fewer people on a shift, WSIB requires at least one person with Basic First Aid (formerly Emergency First Aid). Take it blended, {basic online} online then {basic blended in person} in person, or fully in person in {basic in person}."
+    },
+    "work_intermediate": {
+      "title": "Intermediate First Aid",
+      "text": "With 6 or more people on any shift, at least one person needs Intermediate First Aid (formerly Standard First Aid). Take it blended, {intermediate online} online then {intermediate blended in person} in person, or fully in person over {intermediate in person}."
+    },
+    "childcare": {
+      "title": "Intermediate First Aid with CPR Level C",
+      "text": "Ontario’s child care regulation requires standard first aid, including infant and child CPR, for centre supervisors, every employee counted in ratios, and home child care providers. Standard First Aid is now called Intermediate First Aid, and CPR Level C covers adults, children and infants."
+    },
+    "home": {
+      "title": "Basic First Aid, or CPR & AED on its own",
+      "text": "Basic First Aid covers the essentials in as little as a day. If you only need CPR, Level A covers adults and Level C adds children and infants."
+    },
+    "healthcare": {
+      "title": "CPR-BLS",
+      "text": "Healthcare providers typically need CPR-BLS. If your employer or licensing body names a different level, we’ll match you to it."
+    },
+    "paramedic": {
+      "title": "Preparamedicine",
+      "text": "A 150-hour program that prepares you for the pace and critical thinking of a college paramedic program, with classes capped at 10. It is a preparatory program and does not qualify you to work as a paramedic."
+    },
+    "remote": {
+      "title": "Wilderness First Aid",
+      "text": "For rural, wilderness and remote settings, where help can be hours away."
+    },
+    "team": {
+      "title": "Corporate training",
+      "text": "Private or public classes for your team, blended or in person, with certification tracking and a Lifetime Skills Guarantee."
+    },
+    "teach": {
+      "title": "Teach our courses",
+      "text": "Paramedics, nurses and experienced instructors can join EMT Canada’s Ontario-wide network as Authorized Training Providers."
+    }
+  },
+  "guides_title": "Straight answers, before you book",
+  "guides_lead": "Short guides to Ontario’s first aid rules, checked against WSIB and Ontario law."
+}

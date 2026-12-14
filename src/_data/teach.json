@@ -1,0 +1,43 @@
+{
+  "hero_title": "Teach Our Courses",
+  "hero_lead": "Become an Authorized Training Provider in EMT Canada’s Ontario-wide network.",
+  "hero_button": "Apply to Become a Provider",
+  "photo": "/images/cpr-aed-class.jpg",
+  "photo_alt": "Two students run a CPR and AED scenario on a training manikin",
+  "fit_title": "Is this you?",
+  "fit_lead": "We’re looking for paramedics, nurses, and experienced first aid instructors who want to teach a program built the right way, with real curriculum support behind them.",
+  "fit": [
+    {
+      "label": "Clinical or EMS background",
+      "text": "Working or recently working paramedics, nurses, or instructors from a related field of expertise who can speak to real-world emergency care."
+    },
+    {
+      "label": "Discovery-based teaching style",
+      "text": "You’d rather have students ask questions than recite a script, and you’re comfortable adapting a lesson to the room."
+    },
+    {
+      "label": "Long-term commitment",
+      "text": "Willing to maintain EMT Canada’s standard, support students after the course ends, and grow with the network over time."
+    }
+  ],
+  "provides_title": "What EMT Canada provides",
+  "provides_lead": "You bring the expertise. We bring the infrastructure.",
+  "provides": [
+    "A complete, field-tested curriculum across our full course catalogue",
+    "Our blended learning platform for theory delivery",
+    "Digital certification issuance and records management",
+    "Instructor training and ongoing support from our Lead Instructor",
+    "Inclusion in our public-facing provider directory"
+  ],
+  "asks_title": "What we ask of you",
+  "asks_lead": "Four commitments from every Authorized Training Provider.",
+  "asks": [
+    "Relevant clinical, EMS, or instructor credentials",
+    "A suitable space and required equipment for in-person sessions",
+    "Commitment to EMT Canada’s curriculum and teaching standard",
+    "Willingness to honour our Lifetime Skills Guarantee for your students"
+  ],
+  "apply_title": "Start the conversation.",
+  "apply_text": "Tell us about your background and where you’re based. Our team will follow up about next steps and current openings in your area.",
+  "apply_button": "Contact Us to Apply"
+}

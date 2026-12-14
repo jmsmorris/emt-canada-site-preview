@@ -1,0 +1,96 @@
+{
+  "title": "Preparing for paramedic school in Ontario",
+  "lead": "How to get in, and how to arrive ready for the pace of a college paramedic program.",
+  "checked": "2026-11-29",
+  "list_name": "Preparing for paramedic school",
+  "summary": "Routes into Ontario paramedic programs, and a readiness check.",
+  "answer": "<p><strong>Ontario paramedics train through college paramedic programs, and getting in is only half of it.</strong> Several colleges name their Pre-Health Sciences Pathway as the preferred preparatory program for admission. EMT Canada&rsquo;s Preparamedicine program prepares you to succeed once you are in: 150 hours of paramedic-level training in classes capped at 10.</p>",
+  "sections": [
+    {
+      "heading": "Getting in",
+      "body": "<p>Admission requirements vary by college and change from year to year. Fanshawe and Cambrian, for example, name their Pre-Health Sciences Pathway as the preferred preparatory program. Completing it gives extra consideration but does not guarantee a seat. Check the admission page of each college you apply to.</p>",
+      "table": {
+        "columns": [],
+        "rows": []
+      },
+      "after_table": ""
+    },
+    {
+      "heading": "Getting through",
+      "body": "<p>EMT Canada reports that Ontario paramedic programs have failure rates approaching 60%, and that 100% of its Preparamedicine graduates who went on to paramedic programs since 2020 completed them. Preparamedicine builds the habits programs expect from day one:</p><ul><li>150 hours of prehospital training that exceeds the US EMT-Basic curriculum and follows the 2020 Paramedic Association of Canada NOCP for Emergency Medical Responder.</li><li>Certifications including Intermediate First Aid and CPR-BLS, AED, oxygen administration, EMR and EMT-Basic.</li><li>Simulation with casualty actors and Gaumard HAL simulators.</li><li>Classes capped at 10, and free retakes of eligible courses.</li></ul><p>Preparamedicine is a preparatory program. It does not qualify you to work as a paramedic.</p>",
+      "table": {
+        "columns": [],
+        "rows": []
+      },
+      "after_table": ""
+    }
+  ],
+  "sources": [
+    {
+      "label": "Fanshawe College: Paramedic program",
+      "url": "https://www.fanshawec.ca/par2"
+    },
+    {
+      "label": "Cambrian College: Paramedic program",
+      "url": "https://cambriancollege.ca/programs/paramedic"
+    },
+    {
+      "label": "EMT Canada: Preparamedicine",
+      "url": "preparamedicine.html"
+    }
+  ],
+  "next_steps": [
+    {
+      "label": "Readiness check",
+      "link": "#ready"
+    },
+    {
+      "label": "Preparamedicine",
+      "link": "preparamedicine.html"
+    },
+    {
+      "label": "Register with our partner",
+      "link": "REGISTRATION"
+    },
+    {
+      "label": "Talk to an instructor",
+      "link": "contact.html"
+    }
+  ],
+  "free_tools": [
+    {
+      "label": "CPR rhythm trainer",
+      "link": "cpr-rhythm-trainer.html"
+    },
+    {
+      "label": "Course finder",
+      "link": "course-finder.html"
+    },
+    {
+      "label": "Nearest provider",
+      "link": "contact.html#providers"
+    },
+    {
+      "label": "All guides and tools",
+      "link": "resources.html"
+    }
+  ],
+  "faq": [
+    {
+      "question": "How do I get into a paramedic program in Ontario?",
+      "answer": "Apply to a college paramedic program. Requirements vary by college; several, including Fanshawe and Cambrian, name their Pre-Health Sciences Pathway as the preferred preparatory program."
+    },
+    {
+      "question": "Does Preparamedicine let me work as a paramedic?",
+      "answer": "No. It is a preparatory program and does not qualify you to work as a paramedic."
+    },
+    {
+      "question": "How long is EMT Canada’s Preparamedicine program?",
+      "answer": "150 hours, in classes capped at 10 participants."
+    },
+    {
+      "question": "What certifications does Preparamedicine include?",
+      "answer": "Intermediate First Aid and CPR-BLS, AED, oxygen administration, Emergency Medical Responder (2020 NOCP), EMT-Basic, and a program attendance certificate."
+    }
+  ]
+}

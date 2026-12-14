@@ -1,0 +1,70 @@
+{
+  "about": {
+    "title": "Meet Our Instructors & Our Philosophy | EMT Canada",
+    "description": "Meet Jeff Frenette and Anna Rose, the paramedic-led team behind EMT Canada's training philosophy across Ontario."
+  },
+  "advanced-courses": {
+    "title": "Advanced & Wilderness First Aid Courses | EMT Canada",
+    "description": "Advanced First Aid (coming soon), Wilderness First Aid for remote settings, and the Pre-Paramedicine flagship program, from Ontario's paramedic-led training network."
+  },
+  "basic-courses": {
+    "title": "Basic First Aid & CPR Courses | EMT Canada",
+    "description": "WSIB-approved Basic and Intermediate First Aid and CPR/AED courses across Ontario, taught by working paramedics. Blended or fully in-person delivery. Find a provider near you."
+  },
+  "basic-vs-intermediate-first-aid": {
+    "title": "Basic vs Intermediate First Aid in Ontario | EMT Canada",
+    "description": "Basic vs Intermediate First Aid in Ontario: course length, what each covers, which CPR level is included, and which one your workplace needs under WSIB rules."
+  },
+  "become-a-provider": {
+    "title": "Become an Authorized Training Provider | EMT Canada",
+    "description": "Join EMT Canada's Ontario-wide network of authorized first aid and paramedic training providers. Ideal for working paramedics, nurses, and experienced instructors."
+  },
+  "childcare-first-aid-requirements-ontario": {
+    "title": "Child Care First Aid Requirements in Ontario | EMT Canada",
+    "description": "Ontario child care first aid rules under O. Reg. 137/15: which staff need Intermediate (Standard) First Aid with infant and child CPR, and how to train a team."
+  },
+  "contact": {
+    "title": "Contact EMT Canada | Find a First Aid Training Provider",
+    "description": "Reach EMT Canada's head office or find an affiliate training provider near you across Ontario."
+  },
+  "corporate-training": {
+    "title": "Corporate & Industry First Aid Training Ontario | EMT Canada",
+    "description": "Custom-tailored First Aid and CPR training for mining, industrial, and childcare/ECE teams across Ontario. Embedded instructors, digital cert tracking, and a Lifetime Skills Guarantee."
+  },
+  "course-finder": {
+    "title": "First Aid Course Finder for Ontario | EMT Canada",
+    "description": "Answer two questions to find the right first aid course for your Ontario workplace, child care centre, school or paramedic plans, based on WSIB rules."
+  },
+  "coverage-planner": {
+    "title": "First Aid Shift Coverage Planner for Ontario Workplaces | EMT Canada",
+    "description": "Check whether every shift meets Ontario WSIB first aid rules, spot certificates that expire soon, and download calendar reminders for your team."
+  },
+  "cpr-rhythm-trainer": {
+    "title": "CPR Compression Rate Trainer: Find 100 to 120 a Minute | EMT Canada",
+    "description": "Tap along to practise the adult CPR compression rate of 100 to 120 a minute, with a 110 beat to follow. Free from EMT Canada, Ontario’s paramedic-led trainers."
+  },
+  "first-aid-certificate-expiry-ontario": {
+    "title": "When Does a First Aid Certificate Expire in Ontario? | EMT Canada",
+    "description": "How long Ontario first aid certificates last, when you can recertify Intermediate First Aid, and a calculator to check your expiry date."
+  },
+  "index": {
+    "title": "Basic and Advanced First Aid Courses | EMT Canada Training Program",
+    "description": "Discover comprehensive basic first aid courses and Advanced Prehospital Medical Training in Ontario. Taught by working paramedics. WSIB-approved."
+  },
+  "preparamedicine": {
+    "title": "Preparamedicine Program Ontario | EMT Canada",
+    "description": "Ontario's first intensive Pre-Paramedicine program: 150 hours of paramedic-level training, small classes capped at 10, and free retakes for life. 100% grad success rate since 2020."
+  },
+  "prepare-for-paramedic-school-ontario": {
+    "title": "How to Prepare for Paramedic School in Ontario | EMT Canada",
+    "description": "How to get into and through an Ontario paramedic program: college pre-health pathways, what programs expect, and a readiness self-check."
+  },
+  "resources": {
+    "title": "Free First Aid Guides and Tools for Ontario | EMT Canada",
+    "description": "Free tools and guides from EMT Canada: a WSIB shift coverage planner, course finder, CPR rhythm trainer, certificate expiry check and Ontario first aid rules explained."
+  },
+  "wsib-first-aid-requirements-ontario": {
+    "title": "WSIB First Aid Requirements in Ontario (2026 Update) | EMT Canada",
+    "description": "Ontario workplace first aid rules after the June 22, 2026 WSIB update: who needs Basic or Intermediate First Aid, course lengths, renamed certificates, and who pays."
+  }
+}

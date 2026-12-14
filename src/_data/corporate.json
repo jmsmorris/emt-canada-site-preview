@@ -1,0 +1,97 @@
+{
+  "hero_title": "Corporate / Industry Training",
+  "hero_lead": "First Aid training is not “one size fits all.”",
+  "photo": "/images/trauma-scenario.jpg",
+  "photo_alt": "Three students kneel around a classmate on the floor, strapping orange splints to his legs during a trauma scenario",
+  "tailored_title": "Tailored for your team",
+  "tailored_text": "Each course is individually tailored to your facility, your client needs, and your staff needs. EMT Canada has more than 30 years of experience delivering just that kind of quality. Why settle for cookie-cutter training when you can have a bespoke first aid learning experience?",
+  "glance": [
+    {
+      "label": "Courses",
+      "text": "Basic and Intermediate First Aid, CPR & AED, and childcare programs with CPR Level C"
+    },
+    {
+      "label": "Format",
+      "text": "Blended (theory online, skills in person) or fully in person; private or public classes"
+    },
+    {
+      "label": "Industries",
+      "text": "Childcare and early childhood education, mining and natural resources, industrial sites"
+    },
+    {
+      "label": "Included",
+      "text": "Digital certification tracking and the Lifetime Skills Guarantee"
+    }
+  ],
+  "promises_title": "Blended, private and guaranteed for life",
+  "promises": [
+    {
+      "title": "Blended Learning, Done Right",
+      "text": "We combine EMT Canada’s blended learning software with our network of Affiliate Providers to offer on-site group courses or individual certifications across Ontario."
+    },
+    {
+      "title": "Private or Public, Your Call",
+      "text": "Run a private course at your facility or one of our training locations. Onboarding new staff who missed your group session? We can easily slot them into one of our public courses within the Affiliate Provider Network."
+    },
+    {
+      "title": "Lifetime Skills Guarantee",
+      "text": "If at any point during the life of your certification you feel you are no longer confident in your skills to deliver First Aid, we will give you a skills refresher at no added cost, for free, for life."
+    }
+  ],
+  "industries_title": "Select your industry",
+  "industries_lead": "Built around how your team actually works.",
+  "childcare": {
+    "name": "Childcare and Early Childhood Education",
+    "summary": "Meet Ontario’s Child Care and Early Years Act requirements with an onboarding pipeline for new staff.",
+    "stat_label": "new childcare spaces added in Ontario as part of the $10/day childcare program",
+    "stat_figure": "86,000+",
+    "title": "Meet your growing staffing needs",
+    "text": "<p>Under Ontario’s Child Care and Early Years Act, all childcare providers and employees must have a valid Intermediate First Aid and CPR certification. With over 86,000 new childcare spaces added in Ontario as part of the $10/day childcare program, there is an increased demand for certified providers.</p><p>EMT Canada helps take the stress out of onboarding new staff by providing a first-aid learning solution: blended online theory with in-person skills evaluation at a convenient location, or a private group session right at your facility.</p>"
+  },
+  "mining": {
+    "name": "Mining & Natural Resources",
+    "summary": "Train in-house using your own qualified health and safety experts, saving time, cost, and disruption to operations.",
+    "title": "Embedded instructors. Real savings.",
+    "text": "We combine EMT Canada’s blended learning software with your worksite health and safety experts to deliver a customized, cost-saving solution. Theory is taught online in digestible, interactive modules at each employee’s own pace. Then we train one of your own qualified health and safety experts to evaluate the skills, meaning you only dedicate one day of staff time to in-person training.",
+    "we_provide_title": "What EMT Provides",
+    "you_provide_title": "What You Provide",
+    "we_provide": [
+      "Instructor training",
+      "Site-customizable online programming",
+      "Student resources & reference materials",
+      "Equipment list",
+      "Trackable progress & completion records",
+      "Quick digital certification issuance"
+    ],
+    "you_provide": [
+      "A health & safety professional certified at first responder level (EMT can provide this training too), ideally a paramedic, RN/RPN/NP, or MD",
+      "Required equipment",
+      "A suitable environment for course delivery"
+    ]
+  },
+  "industrial": {
+    "name": "Industrial & Manufacturing",
+    "summary": "The same embedded-instructor model, adapted for your production floor, warehouse, or construction site.",
+    "title": "The same model. Built for your floor.",
+    "text": "<p>Whether it’s a manufacturing plant or a construction site, the approach is the same: blended online theory paired with your own trained health and safety lead delivering the practical evaluation. One day of staff time. Massive savings potential. No drop in training quality.</p><p>Combining these two cost-saving factors (online theory plus an in-house evaluator) can result in significant savings for your bottom line without diminishing the effectiveness of your staff’s training.</p>"
+  },
+  "tracking_title": "Certification tracking, handled",
+  "tracking_lead": "Do you find yourself chasing copies of certifications from your team? Is it difficult to keep track of recertification dates?",
+  "tracking": [
+    {
+      "label": "Digital copies",
+      "text": "Our certification system sends digital copies to participants, to HR managers (basically anyone that needs to keep track of your team’s compliance). No more chasing down individuals for copies of certs."
+    },
+    {
+      "label": "Archive",
+      "text": "We archive all certifications in our database so if you lose your copy, we can quickly generate another."
+    },
+    {
+      "label": "Reports",
+      "text": "If you need reports generated for staff certifications across your entire network of facilities, a quick email or phone call is all it takes."
+    }
+  ],
+  "contact_title": "Tell us about your team",
+  "contact_lead": "Ready to get started, or just have a few questions? Fill in the form and we’ll be in touch shortly.",
+  "contact_text": "<p>Tell us how many people, where, and which course, and we’ll come back with options for private or public classes. Not sure which course? <a class=\"textlink\" href=\"course-finder.html\">Use the course finder</a>.</p><p>Want to see your gaps first? The <a class=\"textlink\" href=\"coverage-planner.html\">shift coverage planner</a> checks every shift against the WSIB rule and fills in this form for you.</p>"
+}

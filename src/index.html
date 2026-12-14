@@ -1,14 +1,15 @@
+{%- set meta = seo[page.fileSlug or "index"] -%}
 <!DOCTYPE html>
 <html lang="en-CA">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Basic and Advanced First Aid Courses | EMT Canada Training Program</title>
-<meta name="description" content="Discover comprehensive basic first aid courses and Advanced Prehospital Medical Training in Ontario. Taught by working paramedics. WSIB-approved.">
+<title>{{ meta.title | e }}</title>
+<meta name="description" content="{{ meta.description | e }}">
 <link rel="canonical" href="https://www.emtcanada.ca/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="EMT Canada">
-<meta property="og:title" content="Basic and Advanced First Aid Courses | EMT Canada Training Program">
-<meta property="og:description" content="Discover comprehensive basic first aid courses and Advanced Prehospital Medical Training in Ontario. Taught by working paramedics. WSIB-approved.">
+<meta property="og:title" content="{{ meta.title | e }}">
+<meta property="og:description" content="{{ meta.description | e }}">
 <meta property="og:image" content="https://www.emtcanada.ca/emt-canada-logo.png">
 <link rel="icon" type="image/png" href="emt-canada-logo.png">
 <script type="application/ld+json">

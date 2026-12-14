@@ -1,0 +1,13 @@
+{
+  "hero_title": "Is every shift covered?",
+  "hero_lead": "List your shifts and your first aiders. See which shifts break the WSIB rule, and whose certificates run out soon.",
+  "byline": "Nothing you enter leaves your browser, and nothing is saved.",
+  "rule_title": "The rule this checks",
+  "rule_lead": "From WSIB’s First Aid Program and Regulation 1101.",
+  "rules": [
+    "5 or fewer people on a shift: at least one needs a valid Basic First Aid certificate.",
+    "6 or more: at least one needs a valid Intermediate First Aid certificate. Intermediate also meets the Basic rule.",
+    "Someone certified must be on site at all times, so plan cover for breaks, sick days and holidays.",
+    "WSIB suggests a first aider should be able to reach anyone hurt within two minutes, which may mean more than one on a large or spread-out site."
+  ]
+}

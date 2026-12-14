@@ -404,3 +404,904 @@ content:
         label: Longitude
         type: number
         description: The second number from Google Maps (negative in Ontario).
+
+  - name: seo
+    label: "Search titles & descriptions"
+    type: file
+    path: src/_data/seo.json
+    fields:
+      - name: index
+        label: "Homepage"
+        type: object
+        fields:
+          - name: title
+            label: "Title in search results and browser tabs"
+            type: string
+            description: "Aim for under 60 characters."
+          - name: description
+            label: "Description in search results"
+            type: text
+            description: "Aim for 120 to 160 characters."
+      - name: basic-courses
+        label: "First Aid & CPR"
+        type: object
+        fields:
+          - name: title
+            label: "Title in search results and browser tabs"
+            type: string
+            description: "Aim for under 60 characters."
+          - name: description
+            label: "Description in search results"
+            type: text
+            description: "Aim for 120 to 160 characters."
+      - name: advanced-courses
+        label: "Advanced Courses"
+        type: object
+        fields:
+          - name: title
+            label: "Title in search results and browser tabs"
+            type: string
+            description: "Aim for under 60 characters."
+          - name: description
+            label: "Description in search results"
+            type: text
+            description: "Aim for 120 to 160 characters."
+      - name: preparamedicine
+        label: "Preparamedicine"
+        type: object
+        fields:
+          - name: title
+            label: "Title in search results and browser tabs"
+            type: string
+            description: "Aim for under 60 characters."
+          - name: description
+            label: "Description in search results"
+            type: text
+            description: "Aim for 120 to 160 characters."
+      - name: corporate-training
+        label: "Corporate Training"
+        type: object
+        fields:
+          - name: title
+            label: "Title in search results and browser tabs"
+            type: string
+            description: "Aim for under 60 characters."
+          - name: description
+            label: "Description in search results"
+            type: text
+            description: "Aim for 120 to 160 characters."
+      - name: become-a-provider
+        label: "Teach Our Courses"
+        type: object
+        fields:
+          - name: title
+            label: "Title in search results and browser tabs"
+            type: string
+            description: "Aim for under 60 characters."
+          - name: description
+            label: "Description in search results"
+            type: text
+            description: "Aim for 120 to 160 characters."
+      - name: about
+        label: "About"
+        type: object
+        fields:
+          - name: title
+            label: "Title in search results and browser tabs"
+            type: string
+            description: "Aim for under 60 characters."
+          - name: description
+            label: "Description in search results"
+            type: text
+            description: "Aim for 120 to 160 characters."
+      - name: contact
+        label: "Contact"
+        type: object
+        fields:
+          - name: title
+            label: "Title in search results and browser tabs"
+            type: string
+            description: "Aim for under 60 characters."
+          - name: description
+            label: "Description in search results"
+            type: text
+            description: "Aim for 120 to 160 characters."
+      - name: resources
+        label: "Guides & tools"
+        type: object
+        fields:
+          - name: title
+            label: "Title in search results and browser tabs"
+            type: string
+            description: "Aim for under 60 characters."
+          - name: description
+            label: "Description in search results"
+            type: text
+            description: "Aim for 120 to 160 characters."
+      - name: wsib-first-aid-requirements-ontario
+        label: "Guide: WSIB requirements"
+        type: object
+        fields:
+          - name: title
+            label: "Title in search results and browser tabs"
+            type: string
+            description: "Aim for under 60 characters."
+          - name: description
+            label: "Description in search results"
+            type: text
+            description: "Aim for 120 to 160 characters."
+      - name: basic-vs-intermediate-first-aid
+        label: "Guide: Basic or Intermediate"
+        type: object
+        fields:
+          - name: title
+            label: "Title in search results and browser tabs"
+            type: string
+            description: "Aim for under 60 characters."
+          - name: description
+            label: "Description in search results"
+            type: text
+            description: "Aim for 120 to 160 characters."
+      - name: first-aid-certificate-expiry-ontario
+        label: "Guide: certificate expiry"
+        type: object
+        fields:
+          - name: title
+            label: "Title in search results and browser tabs"
+            type: string
+            description: "Aim for under 60 characters."
+          - name: description
+            label: "Description in search results"
+            type: text
+            description: "Aim for 120 to 160 characters."
+      - name: childcare-first-aid-requirements-ontario
+        label: "Guide: child care rules"
+        type: object
+        fields:
+          - name: title
+            label: "Title in search results and browser tabs"
+            type: string
+            description: "Aim for under 60 characters."
+          - name: description
+            label: "Description in search results"
+            type: text
+            description: "Aim for 120 to 160 characters."
+      - name: prepare-for-paramedic-school-ontario
+        label: "Guide: paramedic school"
+        type: object
+        fields:
+          - name: title
+            label: "Title in search results and browser tabs"
+            type: string
+            description: "Aim for under 60 characters."
+          - name: description
+            label: "Description in search results"
+            type: text
+            description: "Aim for 120 to 160 characters."
+      - name: course-finder
+        label: "Tool: course finder"
+        type: object
+        fields:
+          - name: title
+            label: "Title in search results and browser tabs"
+            type: string
+            description: "Aim for under 60 characters."
+          - name: description
+            label: "Description in search results"
+            type: text
+            description: "Aim for 120 to 160 characters."
+      - name: coverage-planner
+        label: "Tool: shift coverage planner"
+        type: object
+        fields:
+          - name: title
+            label: "Title in search results and browser tabs"
+            type: string
+            description: "Aim for under 60 characters."
+          - name: description
+            label: "Description in search results"
+            type: text
+            description: "Aim for 120 to 160 characters."
+      - name: cpr-rhythm-trainer
+        label: "Tool: CPR rhythm trainer"
+        type: object
+        fields:
+          - name: title
+            label: "Title in search results and browser tabs"
+            type: string
+            description: "Aim for under 60 characters."
+          - name: description
+            label: "Description in search results"
+            type: text
+            description: "Aim for 120 to 160 characters."
+
+  - name: guide-wsib
+    label: "Guide: WSIB first aid requirements"
+    type: file
+    path: src/_data/guides/wsib-first-aid-requirements-ontario.json
+    fields: &guide_fields
+      - name: title
+        label: "Page title"
+        type: string
+      - name: lead
+        label: "Intro under the title"
+        type: text
+      - name: checked
+        label: "Date checked against official sources"
+        type: date
+        description: "Update this whenever you re-check the rules."
+      - name: list_name
+        label: "Name in guide lists"
+        type: string
+        description: "Shown on the Guides & tools page and the course finder."
+      - name: summary
+        label: "Summary in guide lists"
+        type: text
+      - name: answer
+        label: "The short answer (highlighted box)"
+        type: rich-text
+        options:
+          format: html
+      - name: sections
+        label: "Sections"
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.heading}'
+        fields:
+          - name: heading
+            label: "Heading"
+            type: string
+          - name: body
+            label: "Text"
+            type: rich-text
+            options:
+              format: html
+          - name: table
+            label: "Table (optional)"
+            type: object
+            description: "Leave the rows empty for no table."
+            fields:
+              - name: columns
+                label: "Column headings"
+                type: string
+                list: true
+              - name: rows
+                label: "Rows"
+                type: object
+                description: "Course times can be written as {basic online}, {basic blended in person}, {basic in person}, or the same with intermediate. They fill in from the First Aid & CPR screen."
+                list:
+                  collapsible:
+                    collapsed: true
+                    summary: '{fields.cells}'
+                fields:
+                  - name: cells
+                    label: "Cells, left to right"
+                    type: string
+                    list: true
+          - name: after_table
+            label: "Text after the table"
+            type: rich-text
+            options:
+              format: html
+      - name: sources
+        label: "Sources"
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.label}'
+        fields:
+          - name: label
+            label: "Name"
+            type: string
+          - name: url
+            label: "Link"
+            type: string
+      - name: next_steps
+        label: "Sidebar: next steps"
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.label}'
+        fields:
+          - name: label
+            label: "Label"
+            type: string
+          - name: link
+            label: "Link"
+            type: string
+            description: "A page such as contact.html or contact.html#providers, or a full https:// link. Type REGISTRATION for the Preparamedicine registration link."
+      - name: free_tools
+        label: "Sidebar: free tools"
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.label}'
+        fields:
+          - name: label
+            label: "Label"
+            type: string
+          - name: link
+            label: "Link"
+            type: string
+            description: "A page such as contact.html or contact.html#providers, or a full https:// link."
+      - name: faq
+        label: "Questions and answers"
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.question}'
+        fields:
+          - name: question
+            label: "Question"
+            type: string
+          - name: answer
+            label: "Answer"
+            type: text
+
+  - name: guide-basic-vs
+    label: "Guide: Basic or Intermediate"
+    type: file
+    path: src/_data/guides/basic-vs-intermediate-first-aid.json
+    fields: *guide_fields
+
+  - name: guide-first
+    label: "Guide: certificate expiry"
+    type: file
+    path: src/_data/guides/first-aid-certificate-expiry-ontario.json
+    fields: *guide_fields
+
+  - name: guide-childcare
+    label: "Guide: child care rules"
+    type: file
+    path: src/_data/guides/childcare-first-aid-requirements-ontario.json
+    fields: *guide_fields
+
+  - name: guide-prepare
+    label: "Guide: paramedic school"
+    type: file
+    path: src/_data/guides/prepare-for-paramedic-school-ontario.json
+    fields: *guide_fields
+
+  - name: about
+    label: "About page"
+    type: file
+    path: src/_data/about.json
+    fields:
+      - name: hero_title
+        label: "Page title"
+        type: string
+      - name: hero_lead
+        label: "Intro under the title"
+        type: text
+      - name: philosophy_title
+        label: "\"Why we exist\" heading"
+        type: string
+      - name: philosophy_claim
+        label: "\"Why we exist\" large quote"
+        type: text
+      - name: philosophy_text
+        label: "\"Why we exist\" text"
+        type: text
+      - name: principles_title
+        label: "\"How we teach\" heading"
+        type: string
+      - name: principles
+        label: "\"How we teach\" points"
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.title}'
+        fields:
+          - name: title
+            label: "Title"
+            type: string
+          - name: text
+            label: "Text"
+            type: text
+      - name: closing_title
+        label: "Closing band heading"
+        type: string
+      - name: closing_text
+        label: "Closing band text"
+        type: text
+
+  - name: corporate
+    label: "Corporate Training page"
+    type: file
+    path: src/_data/corporate.json
+    fields:
+      - name: hero_title
+        label: "Page title"
+        type: string
+      - name: hero_lead
+        label: "Intro under the title"
+        type: text
+      - name: photo
+        label: "Photo"
+        type: image
+      - name: photo_alt
+        label: "Photo description"
+        type: string
+        description: "Describe the photo for people using screen readers."
+      - name: tailored_title
+        label: "Beside the photo: heading"
+        type: string
+      - name: tailored_text
+        label: "Beside the photo: text"
+        type: text
+      - name: glance
+        label: "At a glance"
+        type: object
+        description: "A \"Quote\" row linking to the form is always added at the end."
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.label}'
+        fields:
+          - name: label
+            label: "Label"
+            type: string
+          - name: text
+            label: "Text"
+            type: text
+      - name: promises_title
+        label: "Promises heading"
+        type: string
+      - name: promises
+        label: "Promises"
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.title}'
+        fields:
+          - name: title
+            label: "Title"
+            type: string
+          - name: text
+            label: "Text"
+            type: text
+      - name: industries_title
+        label: "Industries heading"
+        type: string
+      - name: industries_lead
+        label: "Industries intro"
+        type: text
+      - name: tracking_title
+        label: "Certification tracking heading"
+        type: string
+      - name: tracking_lead
+        label: "Certification tracking intro"
+        type: text
+      - name: tracking
+        label: "Certification tracking points"
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.label}'
+        fields:
+          - name: label
+            label: "Label"
+            type: string
+          - name: text
+            label: "Text"
+            type: text
+      - name: childcare
+        label: "Childcare"
+        type: object
+        fields:
+          - name: name
+            label: "Name in industry list"
+            type: string
+          - name: summary
+            label: "Summary in industry list"
+            type: text
+          - name: stat_figure
+            label: "Big number"
+            type: string
+          - name: stat_label
+            label: "Big number label"
+            type: text
+          - name: title
+            label: "Section heading"
+            type: string
+          - name: text
+            label: "Section text"
+            type: rich-text
+            options:
+              format: html
+      - name: mining
+        label: "Mining & natural resources"
+        type: object
+        fields:
+          - name: name
+            label: "Name in industry list"
+            type: string
+          - name: summary
+            label: "Summary in industry list"
+            type: text
+          - name: title
+            label: "Section heading"
+            type: string
+          - name: text
+            label: "Section text"
+            type: text
+          - name: we_provide_title
+            label: "First list heading"
+            type: string
+          - name: we_provide
+            label: "First list"
+            type: string
+            list: true
+          - name: you_provide_title
+            label: "Second list heading"
+            type: string
+          - name: you_provide
+            label: "Second list"
+            type: string
+            list: true
+      - name: industrial
+        label: "Industrial & manufacturing"
+        type: object
+        fields:
+          - name: name
+            label: "Name in industry list"
+            type: string
+          - name: summary
+            label: "Summary in industry list"
+            type: text
+          - name: title
+            label: "Section heading"
+            type: string
+          - name: text
+            label: "Section text"
+            type: rich-text
+            options:
+              format: html
+      - name: contact_title
+        label: "Quote form heading"
+        type: string
+      - name: contact_lead
+        label: "Quote form intro"
+        type: text
+      - name: contact_text
+        label: "Quote form extra text"
+        type: rich-text
+        options:
+          format: html
+
+  - name: teach
+    label: "Teach Our Courses page"
+    type: file
+    path: src/_data/teach.json
+    fields:
+      - name: hero_title
+        label: "Page title"
+        type: string
+      - name: hero_lead
+        label: "Intro under the title"
+        type: text
+      - name: hero_button
+        label: "Top button text"
+        type: string
+      - name: photo
+        label: "Photo"
+        type: image
+      - name: photo_alt
+        label: "Photo description"
+        type: string
+        description: "Describe the photo for people using screen readers."
+      - name: fit_title
+        label: "\"Is this you?\" heading"
+        type: string
+      - name: fit_lead
+        label: "\"Is this you?\" intro"
+        type: text
+      - name: fit
+        label: "\"Is this you?\" points"
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.label}'
+        fields:
+          - name: label
+            label: "Label"
+            type: string
+          - name: text
+            label: "Text"
+            type: text
+      - name: provides_title
+        label: "What we provide: heading"
+        type: string
+      - name: provides_lead
+        label: "What we provide: intro"
+        type: text
+      - name: provides
+        label: "What we provide"
+        type: string
+        list: true
+      - name: asks_title
+        label: "What we ask: heading"
+        type: string
+      - name: asks_lead
+        label: "What we ask: intro"
+        type: text
+      - name: asks
+        label: "What we ask"
+        type: string
+        list: true
+      - name: apply_title
+        label: "Closing band heading"
+        type: string
+      - name: apply_text
+        label: "Closing band text"
+        type: text
+      - name: apply_button
+        label: "Closing band button text"
+        type: string
+
+  - name: resources
+    label: "Guides & tools page"
+    type: file
+    path: src/_data/resources.json
+    fields:
+      - name: hero_title
+        label: "Page title"
+        type: string
+      - name: hero_lead
+        label: "Intro under the title"
+        type: text
+      - name: tools_title
+        label: "Tools heading"
+        type: string
+      - name: tools
+        label: "Tools"
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.name}'
+        fields:
+          - name: name
+            label: "Name"
+            type: string
+          - name: description
+            label: "Description"
+            type: text
+          - name: link
+            label: "Link"
+            type: string
+            description: "A page such as contact.html or contact.html#providers, or a full https:// link."
+      - name: guides_title
+        label: "Guides heading"
+        type: string
+      - name: guides_lead
+        label: "Guides intro"
+        type: text
+        description: "Each guide's name and summary are edited on its own Guide screen."
+
+  - name: finder
+    label: "Course finder page"
+    type: file
+    path: src/_data/finder.json
+    fields:
+      - name: hero_title
+        label: "Page title"
+        type: string
+      - name: hero_lead
+        label: "Intro under the title"
+        type: text
+      - name: results
+        label: "Answers shown for each choice"
+        type: object
+        description: "Buttons and the questions themselves stay as they are."
+        fields:
+          - name: work_basic
+            label: "Work, 5 or fewer per shift"
+            type: object
+            fields:
+              - name: title
+                label: "Heading"
+                type: string
+              - name: text
+                label: "Text"
+                type: text
+                description: "Course times can be written as {basic online}, {basic blended in person}, {basic in person}, or the same with intermediate."
+          - name: work_intermediate
+            label: "Work, 6 or more per shift"
+            type: object
+            fields:
+              - name: title
+                label: "Heading"
+                type: string
+              - name: text
+                label: "Text"
+                type: text
+                description: "Course times can be written as {basic online}, {basic blended in person}, {basic in person}, or the same with intermediate."
+          - name: childcare
+            label: "Child care"
+            type: object
+            fields:
+              - name: title
+                label: "Heading"
+                type: string
+              - name: text
+                label: "Text"
+                type: text
+                description: "Course times can be written as {basic online}, {basic blended in person}, {basic in person}, or the same with intermediate."
+          - name: home
+            label: "School, home or volunteering"
+            type: object
+            fields:
+              - name: title
+                label: "Heading"
+                type: string
+              - name: text
+                label: "Text"
+                type: text
+                description: "Course times can be written as {basic online}, {basic blended in person}, {basic in person}, or the same with intermediate."
+          - name: healthcare
+            label: "Healthcare provider"
+            type: object
+            fields:
+              - name: title
+                label: "Heading"
+                type: string
+              - name: text
+                label: "Text"
+                type: text
+                description: "Course times can be written as {basic online}, {basic blended in person}, {basic in person}, or the same with intermediate."
+          - name: paramedic
+            label: "Paramedic, nursing or medical school"
+            type: object
+            fields:
+              - name: title
+                label: "Heading"
+                type: string
+              - name: text
+                label: "Text"
+                type: text
+                description: "Course times can be written as {basic online}, {basic blended in person}, {basic in person}, or the same with intermediate."
+          - name: remote
+            label: "Far from help"
+            type: object
+            fields:
+              - name: title
+                label: "Heading"
+                type: string
+              - name: text
+                label: "Text"
+                type: text
+                description: "Course times can be written as {basic online}, {basic blended in person}, {basic in person}, or the same with intermediate."
+          - name: team
+            label: "Booking for a team"
+            type: object
+            fields:
+              - name: title
+                label: "Heading"
+                type: string
+              - name: text
+                label: "Text"
+                type: text
+                description: "Course times can be written as {basic online}, {basic blended in person}, {basic in person}, or the same with intermediate."
+          - name: teach
+            label: "Wants to teach"
+            type: object
+            fields:
+              - name: title
+                label: "Heading"
+                type: string
+              - name: text
+                label: "Text"
+                type: text
+                description: "Course times can be written as {basic online}, {basic blended in person}, {basic in person}, or the same with intermediate."
+      - name: guides_title
+        label: "Guides heading"
+        type: string
+      - name: guides_lead
+        label: "Guides intro"
+        type: text
+
+  - name: planner
+    label: "Shift coverage planner page"
+    type: file
+    path: src/_data/planner.json
+    fields:
+      - name: hero_title
+        label: "Page title"
+        type: string
+      - name: hero_lead
+        label: "Intro under the title"
+        type: text
+      - name: byline
+        label: "Privacy note under the intro"
+        type: string
+      - name: rule_title
+        label: "Rule section heading"
+        type: string
+      - name: rule_lead
+        label: "Rule section intro"
+        type: string
+      - name: rules
+        label: "Rule points"
+        type: string
+        list: true
+
+  - name: cprtrainer
+    label: "CPR rhythm trainer page"
+    type: file
+    path: src/_data/cprtrainer.json
+    fields:
+      - name: hero_title
+        label: "Page title"
+        type: string
+      - name: hero_lead
+        label: "Intro under the title"
+        type: text
+      - name: byline
+        label: "Note under the intro"
+        type: string
+      - name: facts_title
+        label: "Facts heading"
+        type: string
+      - name: facts_lead
+        label: "Facts intro"
+        type: string
+      - name: facts
+        label: "Facts"
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.label}'
+        fields:
+          - name: label
+            label: "Label"
+            type: string
+          - name: text
+            label: "Text"
+            type: text
+          - name: link_text
+            label: "Link text (optional)"
+            type: string
+          - name: link
+            label: "Link (optional)"
+            type: string
+            description: "A page such as contact.html or contact.html#providers, or a full https:// link."
+      - name: sources
+        label: "Sources"
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.label}'
+        fields:
+          - name: label
+            label: "Name"
+            type: string
+          - name: url
+            label: "Link"
+            type: string
+      - name: faq
+        label: "Questions and answers"
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.question}'
+        fields:
+          - name: question
+            label: "Question"
+            type: string
+          - name: answer
+            label: "Answer"
+            type: text

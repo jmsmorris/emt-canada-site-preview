@@ -1,14 +1,15 @@
+{%- set meta = seo[page.fileSlug or "index"] -%}
 <!DOCTYPE html>
 <html lang="en-CA">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Become an Authorized Training Provider | EMT Canada</title>
-<meta name="description" content="Join EMT Canada's Ontario-wide network of authorized first aid and paramedic training providers. Ideal for working paramedics, nurses, and experienced instructors.">
+<title>{{ meta.title | e }}</title>
+<meta name="description" content="{{ meta.description | e }}">
 <link rel="canonical" href="https://www.emtcanada.ca/become-a-provider">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="EMT Canada">
-<meta property="og:title" content="Become an Authorized Training Provider | EMT Canada">
-<meta property="og:description" content="Join EMT Canada's Ontario-wide network of authorized first aid and paramedic training providers. Ideal for working paramedics, nurses, and experienced instructors.">
+<meta property="og:title" content="{{ meta.title | e }}">
+<meta property="og:description" content="{{ meta.description | e }}">
 <meta property="og:image" content="https://www.emtcanada.ca/emt-canada-logo.png">
 <link rel="icon" type="image/png" href="emt-canada-logo.png">
 <script type="application/ld+json">
@@ -28,11 +29,11 @@
 
 <section class="hero-banner" aria-labelledby="hero-title">
   <div class="container grid">
-    <h1 class="span-7" id="hero-title">Teach Our Courses</h1>
+    <h1 class="span-7" id="hero-title">{{ teach.hero_title | e }}</h1>
     <div class="start-8">
-      <p class="lead">Become an Authorized Training Provider in EMT Canada&rsquo;s Ontario-wide network.</p>
+      <p class="lead">{{ teach.hero_lead | e }}</p>
       <div class="actions">
-        <a class="btn" href="contact.html">Apply to Become a Provider</a>
+        <a class="btn" href="contact.html">{{ teach.hero_button | e }}</a>
       </div>
     </div>
   </div>
@@ -41,7 +42,7 @@
 <section class="hero-photo" aria-label="An EMT Canada class">
   <div class="container">
     <figure class="photo photo--pano" data-slot="lead" data-alt="An instructor-led CPR and AED practice session">
-      <img src="images/cpr-aed-class.jpg" width="1400" height="1400" alt="Two students run a CPR and AED scenario on a training manikin" fetchpriority="high" sizes="(min-width: 90rem) 1312px, 100vw">
+      <img src="{{ teach.photo }}" width="1400" height="1400" alt="{{ teach.photo_alt | e }}" fetchpriority="high" sizes="(min-width: 90rem) 1312px, 100vw">
     </figure>
   </div>
 </section>
@@ -49,13 +50,13 @@
 <section class="section" id="fit" aria-labelledby="fit-title">
   <div class="container grid">
     <div class="head span-5 fit-head">
-      <h2 id="fit-title">Is this you?</h2>
-      <p class="lead">We&rsquo;re looking for paramedics, nurses, and experienced first aid instructors who want to teach a program built the right way, with real curriculum support behind them.</p>
+      <h2 id="fit-title">{{ teach.fit_title | e }}</h2>
+      <p class="lead">{{ teach.fit_lead | e }}</p>
     </div>
     <dl class="facts facts--long start-7">
-      <div><dt>Clinical or EMS background</dt><dd>Working or recently working paramedics, nurses, or instructors from a related field of expertise who can speak to real-world emergency care.</dd></div>
-      <div><dt>Discovery-based teaching style</dt><dd>You&rsquo;d rather have students ask questions than recite a script, and you&rsquo;re comfortable adapting a lesson to the room.</dd></div>
-      <div><dt>Long-term commitment</dt><dd>Willing to maintain EMT Canada&rsquo;s standard, support students after the course ends, and grow with the network over time.</dd></div>
+{%- for x in teach.fit %}
+      <div><dt>{{ x.label | e }}</dt><dd>{{ x.text | e }}</dd></div>
+{%- endfor %}
     </dl>
   </div>
 </section>
@@ -64,27 +65,24 @@
   <div class="container grid">
     <div class="span-6 provides">
       <div class="head">
-        <h2 id="provides-title">What EMT Canada provides</h2>
-        <p class="lead">You bring the expertise. We bring the infrastructure.</p>
+        <h2 id="provides-title">{{ teach.provides_title | e }}</h2>
+        <p class="lead">{{ teach.provides_lead | e }}</p>
       </div>
       <ul class="rows">
-        <li>A complete, field-tested curriculum across our full course catalogue</li>
-        <li>Our blended learning platform for theory delivery</li>
-        <li>Digital certification issuance and records management</li>
-        <li>Instructor training and ongoing support from our Lead Instructor</li>
-        <li>Inclusion in our public-facing provider directory</li>
+{%- for x in teach.provides %}
+        <li>{{ x | e }}</li>
+{%- endfor %}
       </ul>
     </div>
     <div class="start-7 provides" id="asks">
       <div class="head">
-        <h2 id="asks-title">What we ask of you</h2>
-        <p class="lead">Four commitments from every Authorized Training Provider.</p>
+        <h2 id="asks-title">{{ teach.asks_title | e }}</h2>
+        <p class="lead">{{ teach.asks_lead | e }}</p>
       </div>
       <ul class="rows">
-        <li>Relevant clinical, EMS, or instructor credentials</li>
-        <li>A suitable space and required equipment for in-person sessions</li>
-        <li>Commitment to EMT Canada&rsquo;s curriculum and teaching standard</li>
-        <li>Willingness to honour our Lifetime Skills Guarantee for your students</li>
+{%- for x in teach.asks %}
+        <li>{{ x | e }}</li>
+{%- endfor %}
       </ul>
     </div>
   </div>
@@ -92,10 +90,10 @@
 
 <section class="section section--band on-dark" aria-labelledby="apply-title">
   <div class="container grid">
-    <h2 class="span-6" id="apply-title">Start the conversation.</h2>
+    <h2 class="span-6" id="apply-title">{{ teach.apply_title | e }}</h2>
     <div class="start-8 apply">
-      <p class="lead">Tell us about your background and where you&rsquo;re based. Our team will follow up about next steps and current openings in your area.</p>
-      <div class="actions"><a class="btn" href="contact.html">Contact Us to Apply</a></div>
+      <p class="lead">{{ teach.apply_text | e }}</p>
+      <div class="actions"><a class="btn" href="contact.html">{{ teach.apply_button | e }}</a></div>
     </div>
   </div>
 </section>

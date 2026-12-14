@@ -1,0 +1,6 @@
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Article", "headline": {{ g.title | dump | safe }}, "description": {{ meta.description | dump | safe }}, "url": "https://www.emtcanada.ca/{{ page.fileSlug }}", "inLanguage": "en-CA", "datePublished": "{{ g.checked }}", "dateModified": "{{ g.checked }}", "author": {"@type": "Organization", "name": "EMT Canada", "url": "https://www.emtcanada.ca/"}, "publisher": {"@type": "Organization", "name": "EMT Canada", "logo": {"@type": "ImageObject", "url": "https://www.emtcanada.ca/emt-canada-logo.png"}}, "citation": [{% for s in g.sources %}{{ s.url | dump | safe }}{% if not loop.last %}, {% endif %}{% endfor %}]}
+</script>
+<script type="application/ld+json">
+{{ g.faq | faqSchema | safe }}
+</script>

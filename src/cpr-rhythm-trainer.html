@@ -1,14 +1,15 @@
+{%- set meta = seo[page.fileSlug or "index"] -%}
 <!DOCTYPE html>
 <html lang="en-CA">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>CPR Compression Rate Trainer: Find 100 to 120 a Minute | EMT Canada</title>
-<meta name="description" content="Tap along to practise the adult CPR compression rate of 100 to 120 a minute, with a 110 beat to follow. Free from EMT Canada, Ontario’s paramedic-led trainers.">
+<title>{{ meta.title | e }}</title>
+<meta name="description" content="{{ meta.description | e }}">
 <link rel="canonical" href="https://www.emtcanada.ca/cpr-rhythm-trainer">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="EMT Canada">
-<meta property="og:title" content="CPR Compression Rate Trainer: Find 100 to 120 a Minute | EMT Canada">
-<meta property="og:description" content="Tap along to practise the adult CPR compression rate of 100 to 120 a minute, with a 110 beat to follow. Free from EMT Canada, Ontario’s paramedic-led trainers.">
+<meta property="og:title" content="{{ meta.title | e }}">
+<meta property="og:description" content="{{ meta.description | e }}">
 <meta property="og:url" content="https://www.emtcanada.ca/cpr-rhythm-trainer">
 <meta property="og:image" content="https://www.emtcanada.ca/emt-canada-logo.png">
 <link rel="icon" type="image/png" href="emt-canada-logo.png">
@@ -16,7 +17,7 @@
 {"@context":"https://schema.org","@type":"EducationalOrganization","name":"EMT Canada (Emergency Medical Training Canada Inc.)","alternateName":"EMT Canada","url":"https://www.emtcanada.ca/","logo":"https://www.emtcanada.ca/emt-canada-logo.png","description":"Ontario-wide network of WSIB-approved First Aid, CPR/AED, and Pre-Paramedicine training delivered by working paramedics, nurses, and physicians.","address":{"@type":"PostalAddress","streetAddress":"116 Reiner Cres","addressLocality":"Wellesley","addressRegion":"ON","postalCode":"N0B 2T0","addressCountry":"CA"},"telephone":"+1-705-363-0819","areaServed":{"@type":"State","name":"Ontario"}}
 </script>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How fast should CPR compressions be?", "acceptedAnswer": {"@type": "Answer", "text": "100 to 120 compressions per minute for an adult, which works out to 30 compressions in about 15 to 18 seconds."}}, {"@type": "Question", "name": "How deep should CPR compressions be on an adult?", "acceptedAnswer": {"@type": "Answer", "text": "At least 5 cm, but not more than 6 cm."}}, {"@type": "Question", "name": "Can I learn CPR from this page?", "acceptedAnswer": {"@type": "Answer", "text": "No. It trains your sense of rhythm only. Hands-on practice with an instructor teaches hand position, depth and when to use an AED."}}]}
+{{ cprtrainer.faq | faqSchema | safe }}
 </script>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "WebApplication", "name": "CPR rhythm trainer", "applicationCategory": "EducationalApplication", "operatingSystem": "Any", "url": "https://www.emtcanada.ca/cpr-rhythm-trainer", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CAD"}, "provider": {"@type": "Organization", "name": "EMT Canada"}}
@@ -32,10 +33,10 @@
 <main id="main">
 <section class="hero-banner" aria-labelledby="hero-title">
   <div class="container grid">
-    <h1 class="span-7" id="hero-title">Find the CPR rhythm</h1>
+    <h1 class="span-7" id="hero-title">{{ cprtrainer.hero_title | e }}</h1>
     <div class="start-8">
-      <p class="lead">Adult compressions go at 100 to 120 a minute. Tap along and see how close you are.</p>
-      <p class="byline">In an emergency, call 911 first.</p>
+      <p class="lead">{{ cprtrainer.hero_lead | e }}</p>
+      <p class="byline">{{ cprtrainer.byline | e }}</p>
     </div>
   </div>
 </section>
@@ -62,20 +63,20 @@
 <section class="section" aria-labelledby="facts-title">
   <div class="container grid">
     <div class="head span-5">
-      <h2 id="facts-title">The numbers behind it</h2>
-      <p class="lead">From Canada&rsquo;s CPR guidelines for adults.</p>
+      <h2 id="facts-title">{{ cprtrainer.facts_title | e }}</h2>
+      <p class="lead">{{ cprtrainer.facts_lead | e }}</p>
     </div>
     <dl class="facts start-7">
-      <div><dt>Rate</dt><dd>100 to 120 compressions a minute</dd></div>
-      <div><dt>Depth</dt><dd>At least 5 cm, no more than 6 cm</dd></div>
-      <div><dt>Pace check</dt><dd>30 compressions in 15 to 18 seconds</dd></div>
-      <div><dt>What this page can&rsquo;t teach</dt><dd>Hand position, depth, rescue breaths and using an AED. That takes hands-on practice. <a class="textlink" href="basic-courses.html#cpr">See CPR courses</a></dd></div>
+{%- for x in cprtrainer.facts %}
+      <div><dt>{{ x.label | e }}</dt><dd>{{ x.text | e }}{% if x.link %} <a class="textlink" href="{{ x.link }}">{{ x.link_text | e }}</a>{% endif %}</dd></div>
+{%- endfor %}
     </dl>
     <div class="start-7 article cpr-src">
       <h3 id="src-title">Sources</h3>
       <ol class="sources">
-          <li><a href="https://www.lifesavingsociety.com/media/241465/summary_upcoming2015_cpr-firstaidchanges-july2016.pdf">Lifesaving Society: summary of the Canadian CPR and first aid guideline changes</a></li>
-          <li><a href="https://www.heartandstroke.ca/articles/ilcor-and-heart-and-strokes-journey-in-resuscitation-guidelines">Heart &amp; Stroke: Canada&rsquo;s resuscitation guidelines</a></li>
+{%- for x in cprtrainer.sources %}
+        <li><a href="{{ x.url }}">{{ x.label | e }}</a></li>
+{%- endfor %}
       </ol>
       <p><a class="btn" href="basic-courses.html#cpr">Book hands-on CPR training</a></p>
     </div>
@@ -86,9 +87,9 @@
   <div class="container grid">
     <h2 class="span-5" id="faq-title">Common questions</h2>
     <div class="faq start-7">
-      <details><summary>How fast should CPR compressions be?</summary><p>100 to 120 compressions per minute for an adult, which works out to 30 compressions in about 15 to 18 seconds.</p></details>
-      <details><summary>How deep should CPR compressions be on an adult?</summary><p>At least 5 cm, but not more than 6 cm.</p></details>
-      <details><summary>Can I learn CPR from this page?</summary><p>No. It trains your sense of rhythm only. Hands-on practice with an instructor teaches hand position, depth and when to use an AED.</p></details>
+{%- for x in cprtrainer.faq %}
+      <details><summary>{{ x.question | e }}</summary><p>{{ x.answer | e }}</p></details>
+{%- endfor %}
     </div>
   </div>
 </section>

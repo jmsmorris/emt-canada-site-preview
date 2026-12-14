@@ -21,6 +21,42 @@ export default function (eleventyConfig) {
   // Website link text: "http://www.example.ca/" -> "www.example.ca".
   eleventyConfig.addFilter("hostname", (url) => String(url).replace(/^https?:\/\//, "").replace(/\/$/, ""));
 
+  // Plain text from CMS HTML, for search-engine data.
+  const ENTITIES = { rsquo: "’", lsquo: "‘", ldquo: "“", rdquo: "”", amp: "&", nbsp: " ", mdash: "—", ndash: "–", "#39": "'", quot: '"' };
+  const plain = (h) =>
+    String(h ?? "").replace(/<[^>]+>/g, "").replace(/&(\w+|#39);/g, (m, e) => ENTITIES[e] ?? m).replace(/\s+/g, " ").trim();
+
+  // FAQPage structured data built from a list of {question, answer}.
+  eleventyConfig.addFilter("faqSchema", (faq) =>
+    JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      mainEntity: (faq || []).map((q) => ({
+        "@type": "Question",
+        name: plain(q.question),
+        acceptedAnswer: { "@type": "Answer", text: plain(q.answer) },
+      })),
+    }).replace(/</g, "\\u003c")
+  );
+
+  // Course-time placeholders such as {basic online} or {intermediate in person}.
+  const TIME_KEYS = { online: "online", "blended in person": "blended_in_person", "in person": "in_person" };
+  eleventyConfig.addFilter("courseTimes", (text, firstaid) =>
+    String(text ?? "").replace(/\{(basic|intermediate) (online|blended in person|in person)\}/gi, (m, c, k) =>
+      firstaid?.[c.toLowerCase()]?.[TIME_KEYS[k.toLowerCase()]] ?? m
+    )
+  );
+
+  // "2026-11-29" -> "November 29, 2026".
+  const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+  eleventyConfig.addFilter("longDate", (d) => {
+    const [y, m, day] = String(d).slice(0, 10).split("-").map(Number);
+    return `${MONTHS[m - 1]} ${day}, ${y}`;
+  });
+
+  // "Shift coverage planner" -> "shift coverage planner"; leaves "CPR ..." alone.
+  eleventyConfig.addFilter("lcfirst", (s) => (/^[A-Z]{2}/.test(s) ? s : String(s).charAt(0).toLowerCase() + String(s).slice(1)));
+
   // Provider list in the shape the nearest-provider tool in site.js reads.
   eleventyConfig.addFilter("nearProviders", (providers) =>
     JSON.stringify(

@@ -1,0 +1,39 @@
+{
+  "hero_title": "Free first aid guides and tools",
+  "hero_lead": "Check your workplace against Ontario’s rules, find the right course, and practise the CPR rhythm. Always free, no registration required.",
+  "tools_title": "Tools",
+  "tools": [
+    {
+      "name": "Shift coverage planner",
+      "description": "Check every shift against the WSIB rule, spot expiring certificates and download reminders for your team. Built for HR and safety leads.",
+      "link": "coverage-planner.html"
+    },
+    {
+      "name": "Course finder",
+      "description": "Two or three questions and one answer, for work, child care, school, healthcare or paramedic school.",
+      "link": "course-finder.html"
+    },
+    {
+      "name": "CPR rhythm trainer",
+      "description": "Tap along to the adult rate of 100 to 120 compressions a minute, or follow the beat.",
+      "link": "cpr-rhythm-trainer.html"
+    },
+    {
+      "name": "Certificate expiry check",
+      "description": "See when your certificate runs out, and add a reminder to your calendar.",
+      "link": "first-aid-certificate-expiry-ontario.html#calculator"
+    },
+    {
+      "name": "Nearest provider",
+      "description": "Type your town to find the closest EMT Canada training provider.",
+      "link": "contact.html#providers"
+    },
+    {
+      "name": "Paramedic readiness check",
+      "description": "Six honest questions before you apply to a college paramedic program.",
+      "link": "prepare-for-paramedic-school-ontario.html#ready"
+    }
+  ],
+  "guides_title": "Guides",
+  "guides_lead": "Straight answers to Ontario’s first aid rules, checked against WSIB and Ontario law."
+}

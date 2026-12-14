@@ -1,0 +1,57 @@
+{
+  "hero_title": "Find the CPR rhythm",
+  "hero_lead": "Adult compressions go at 100 to 120 a minute. Tap along and see how close you are.",
+  "byline": "In an emergency, call 911 first.",
+  "facts_title": "The numbers behind it",
+  "facts_lead": "From Canada’s CPR guidelines for adults.",
+  "facts": [
+    {
+      "label": "Rate",
+      "text": "100 to 120 compressions a minute",
+      "link_text": "",
+      "link": ""
+    },
+    {
+      "label": "Depth",
+      "text": "At least 5 cm, no more than 6 cm",
+      "link_text": "",
+      "link": ""
+    },
+    {
+      "label": "Pace check",
+      "text": "30 compressions in 15 to 18 seconds",
+      "link_text": "",
+      "link": ""
+    },
+    {
+      "label": "What this page can’t teach",
+      "text": "Hand position, depth, rescue breaths and using an AED. That takes hands-on practice.",
+      "link_text": "See CPR courses",
+      "link": "basic-courses.html#cpr"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Lifesaving Society: summary of the Canadian CPR and first aid guideline changes",
+      "url": "https://www.lifesavingsociety.com/media/241465/summary_upcoming2015_cpr-firstaidchanges-july2016.pdf"
+    },
+    {
+      "label": "Heart & Stroke: Canada’s resuscitation guidelines",
+      "url": "https://www.heartandstroke.ca/articles/ilcor-and-heart-and-strokes-journey-in-resuscitation-guidelines"
+    }
+  ],
+  "faq": [
+    {
+      "question": "How fast should CPR compressions be?",
+      "answer": "100 to 120 compressions per minute for an adult, which works out to 30 compressions in about 15 to 18 seconds."
+    },
+    {
+      "question": "How deep should CPR compressions be on an adult?",
+      "answer": "At least 5 cm, but not more than 6 cm."
+    },
+    {
+      "question": "Can I learn CPR from this page?",
+      "answer": "No. It trains your sense of rhythm only. Hands-on practice with an instructor teaches hand position, depth and when to use an AED."
+    }
+  ]
+}

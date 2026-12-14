@@ -1,14 +1,15 @@
+{%- set meta = seo[page.fileSlug or "index"] -%}
 <!DOCTYPE html>
 <html lang="en-CA">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Contact EMT Canada | Find a First Aid Training Provider</title>
-<meta name="description" content="Reach EMT Canada's head office or find an affiliate training provider near you across Ontario.">
+<title>{{ meta.title | e }}</title>
+<meta name="description" content="{{ meta.description | e }}">
 <link rel="canonical" href="https://www.emtcanada.ca/contact">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="EMT Canada">
-<meta property="og:title" content="Contact EMT Canada | Find a First Aid Training Provider">
-<meta property="og:description" content="Reach EMT Canada's head office or find an affiliate training provider near you across Ontario.">
+<meta property="og:title" content="{{ meta.title | e }}">
+<meta property="og:description" content="{{ meta.description | e }}">
 <meta property="og:image" content="https://www.emtcanada.ca/emt-canada-logo.png">
 <link rel="icon" type="image/png" href="emt-canada-logo.png">
 <script type="application/ld+json">

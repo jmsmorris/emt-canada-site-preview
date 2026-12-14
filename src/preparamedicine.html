@@ -1,14 +1,15 @@
+{%- set meta = seo[page.fileSlug or "index"] -%}
 <!DOCTYPE html>
 <html lang="en-CA">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Preparamedicine Program Ontario | EMT Canada</title>
-<meta name="description" content="Ontario's first intensive Pre-Paramedicine program: 150 hours of paramedic-level training, small classes capped at 10, and free retakes for life. 100% grad success rate since 2020.">
+<title>{{ meta.title | e }}</title>
+<meta name="description" content="{{ meta.description | e }}">
 <link rel="canonical" href="https://www.emtcanada.ca/preparamedicine">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="EMT Canada">
-<meta property="og:title" content="Preparamedicine Program Ontario | EMT Canada">
-<meta property="og:description" content="Ontario's first intensive Pre-Paramedicine program: 150 hours of paramedic-level training, small classes capped at 10, and free retakes for life. 100% grad success rate since 2020.">
+<meta property="og:title" content="{{ meta.title | e }}">
+<meta property="og:description" content="{{ meta.description | e }}">
 <meta property="og:image" content="https://www.emtcanada.ca/emt-canada-logo.png">
 <link rel="icon" type="image/png" href="emt-canada-logo.png">
 <script type="application/ld+json">
@@ -18,7 +19,7 @@
 {"@context": "https://schema.org", "@type": "Course", "name": "EMT Canada Pre-Paramedicine Program", "description": "A 150-hour pre-hospital emergency medical program preparing students for Ontario paramedic, nursing, and medical school programs. Aligned with the Paramedic Association of Canada's 2020 NOCP for Emergency Medical Responder.", "provider": {"@type": "EducationalOrganization", "name": "EMT Canada", "sameAs": "https://www.emtcanada.ca/"}, "occupationalCredentialAwarded": ["Emergency Medical Responder (NOCP)", "EMT-Basic", "CPR-BLS", "Automated External Defibrillation", "Oxygen Administration"], "timeRequired": "PT150H", "educationalCredentialAwarded": "Intermediate First Aid and CPR-BLS, AED, Oxygen Administration, Emergency Medical Responder (2020 NOCP), EMT-Basic, Preparamedicine Program Attendance Certificate"}
 </script>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does this program let me work as a paramedic?", "acceptedAnswer": {"@type": "Answer", "text": "No. The Pre-Paramedicine Program is a preparatory course, not a stand-alone paramedic program. Completing it does not qualify you to work as a paramedic. It is designed to strengthen your application and prepare you for a college paramedic program."}}, {"@type": "Question", "name": "What certifications does the program include?", "acceptedAnswer": {"@type": "Answer", "text": "Intermediate First Aid and CPR-BLS, Automated External Defibrillation, Oxygen Administration, Emergency Medical Responder (2020 NOCP), Emergency Medical Technician (EMT-Basic), and a Preparamedicine Program Attendance Certificate. All content is taught in full. Nothing is glossed over."}}, {"@type": "Question", "name": "Can I take the program more than once?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, and at no extra cost. If you complete the Pre-Paramedicine Program and want to take it again, or take any eligible EMT Canada course again, you never pay a second time. Review, refresh, and reinforce as many times as you need."}}]}
+{{ preparamedicine.faq | faqSchema | safe }}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

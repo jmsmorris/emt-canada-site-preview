@@ -1,0 +1,133 @@
+{
+  "title": "WSIB first aid requirements in 2026",
+  "lead": "What every Ontario workplace needs since WSIB updated its First Aid Program on June 22, 2026.",
+  "checked": "2026-11-29",
+  "list_name": "WSIB first aid requirements in 2026",
+  "summary": "What every Ontario workplace needs since the June 22, 2026 update.",
+  "answer": "<p><strong>Every Ontario workplace covered by the WSIA needs a trained first aider on every shift.</strong> With 5 or fewer people on a shift, at least one needs a Basic First Aid certificate (8 hours). With 6 or more, at least one needs Intermediate First Aid (16 hours).</p><p>Training must come from a WSIB-approved provider. Basic First Aid was called Emergency First Aid until June 22, 2026, and Intermediate First Aid was called Standard First Aid.</p>",
+  "sections": [
+    {
+      "heading": "What changed on June 22, 2026",
+      "body": "<ul><li>Training now follows the national standard, CSA Z1210:24.</li><li>The courses were renamed: Emergency First Aid is now Basic First Aid, and Standard First Aid is now Intermediate First Aid.</li><li>You can recertify an Intermediate certificate once, with any WSIB-approved provider, not only the one that trained you.</li><li>Certificates issued up to June 21, 2026 stay valid until they expire.</li><li>Regulation 1101 itself did not change, and still uses the old names. Basic counts as Emergency First Aid, and Intermediate counts as Standard First Aid.</li></ul>",
+      "table": {
+        "columns": [],
+        "rows": []
+      },
+      "after_table": ""
+    },
+    {
+      "heading": "Which certificate your workplace needs",
+      "body": "",
+      "table": {
+        "columns": [
+          "People on your busiest shift",
+          "At least one person needs",
+          "Course length"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "5 or fewer",
+              "Basic First Aid",
+              "8 hours"
+            ]
+          },
+          {
+            "cells": [
+              "6 or more",
+              "Intermediate First Aid",
+              "16 hours"
+            ]
+          }
+        ]
+      },
+      "after_table": "<p>There is no fixed ratio of first aiders to staff. You need at least one certified person on site at all times, and WSIB suggests planning so a first aider can reach anyone who is hurt within two minutes. Don&rsquo;t pick someone who is often off site or in closed meetings.</p>"
+    },
+    {
+      "heading": "Who pays for the training",
+      "body": "<p>The employer pays for the training of designated first aiders, including their wages while they train. If you make a first aid certificate a condition of hiring, the applicant pays.</p>",
+      "table": {
+        "columns": [],
+        "rows": []
+      },
+      "after_table": ""
+    },
+    {
+      "heading": "Choosing a provider",
+      "body": "<p>WSIB asks you to confirm a provider is on its approved list before you pay, and notes that some approved providers work through affiliated providers. EMT Canada delivers Basic and Intermediate First Aid across Ontario through its network of local training providers, blended (theory online, skills in person) or fully in person.</p>",
+      "table": {
+        "columns": [],
+        "rows": []
+      },
+      "after_table": ""
+    }
+  ],
+  "sources": [
+    {
+      "label": "WSIB: First Aid Program",
+      "url": "https://www.wsib.ca/en/firstaid"
+    },
+    {
+      "label": "WSIB: First Aid Requirements, Regulation 1101 (PDF, 2026)",
+      "url": "https://www.wsib.ca/sites/default/files/2026-08/0455a_firstaidreqs_eng_web_202607.pdf"
+    },
+    {
+      "label": "Ontario e-Laws: R.R.O. 1990, Reg. 1101",
+      "url": "https://www.ontario.ca/laws/regulation/901101"
+    }
+  ],
+  "next_steps": [
+    {
+      "label": "Course finder",
+      "link": "course-finder.html"
+    },
+    {
+      "label": "Basic & Intermediate courses",
+      "link": "basic-courses.html"
+    },
+    {
+      "label": "Corporate training",
+      "link": "corporate-training.html"
+    },
+    {
+      "label": "Talk to an instructor",
+      "link": "contact.html"
+    }
+  ],
+  "free_tools": [
+    {
+      "label": "Shift coverage planner",
+      "link": "coverage-planner.html"
+    },
+    {
+      "label": "Certificate expiry check",
+      "link": "first-aid-certificate-expiry-ontario.html#calculator"
+    },
+    {
+      "label": "Nearest provider",
+      "link": "contact.html#providers"
+    },
+    {
+      "label": "All guides and tools",
+      "link": "resources.html"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Do I need Basic or Intermediate First Aid for my workplace?",
+      "answer": "If 5 or fewer people work on your busiest shift, at least one needs Basic First Aid. With 6 or more, at least one needs Intermediate First Aid."
+    },
+    {
+      "question": "Is my Standard First Aid certificate still valid after June 22, 2026?",
+      "answer": "Yes. Certificates issued up to June 21, 2026 stay valid until the expiry date printed on them. Standard First Aid is equivalent to the new Intermediate First Aid."
+    },
+    {
+      "question": "How many first aiders does my business need?",
+      "answer": "Regulation 1101 sets no ratio. You need at least one certified first aider on site at all times, and WSIB suggests one should be able to reach an injured person within two minutes."
+    },
+    {
+      "question": "Who pays for workplace first aid training in Ontario?",
+      "answer": "The employer pays for designated first aiders, including their wages during training. If a certificate is a hiring requirement, the applicant pays."
+    }
+  ]
+}

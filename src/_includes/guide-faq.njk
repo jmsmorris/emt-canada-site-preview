@@ -1,0 +1,10 @@
+<section class="section section--well" aria-labelledby="faq-title">
+  <div class="container grid">
+    <h2 class="span-5" id="faq-title">Common questions</h2>
+    <div class="faq start-7">
+{%- for q in g.faq %}
+      <details><summary>{{ q.question | e }}</summary><p>{{ q.answer | e }}</p></details>
+{%- endfor %}
+    </div>
+  </div>
+</section>

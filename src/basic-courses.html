@@ -1,21 +1,22 @@
+{%- set meta = seo[page.fileSlug or "index"] -%}
 <!DOCTYPE html>
 <html lang="en-CA">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Basic First Aid & CPR Courses | EMT Canada</title>
-<meta name="description" content="WSIB-approved Basic and Intermediate First Aid and CPR/AED courses across Ontario, taught by working paramedics. Blended or fully in-person delivery. Find a provider near you.">
+<title>{{ meta.title | e }}</title>
+<meta name="description" content="{{ meta.description | e }}">
 <link rel="canonical" href="https://www.emtcanada.ca/basic-courses">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="EMT Canada">
-<meta property="og:title" content="Basic First Aid & CPR Courses | EMT Canada">
-<meta property="og:description" content="WSIB-approved Basic and Intermediate First Aid and CPR/AED courses across Ontario, taught by working paramedics. Blended or fully in-person delivery. Find a provider near you.">
+<meta property="og:title" content="{{ meta.title | e }}">
+<meta property="og:description" content="{{ meta.description | e }}">
 <meta property="og:image" content="https://www.emtcanada.ca/emt-canada-logo.png">
 <link rel="icon" type="image/png" href="emt-canada-logo.png">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"EducationalOrganization","name":"EMT Canada (Emergency Medical Training Canada Inc.)","alternateName":"EMT Canada","url":"https://www.emtcanada.ca/","logo":"https://www.emtcanada.ca/emt-canada-logo.png","description":"Ontario-wide network of WSIB-approved First Aid, CPR/AED, and Pre-Paramedicine training delivered by working paramedics, nurses, and physicians.","address":{"@type":"PostalAddress","streetAddress":"116 Reiner Cres","addressLocality":"Wellesley","addressRegion":"ON","postalCode":"N0B 2T0","addressCountry":"CA"},"telephone":"+1-705-363-0819","areaServed":{"@type":"State","name":"Ontario"}}
 </script>
 <script type="application/ld+json">
-[{"@context": "https://schema.org", "@type": "Course", "name": "Basic First Aid & CPR", "description": "WSIB-recognized Basic First Aid and CPR/AED training for workplaces, schools, and individuals across Ontario, taught by working paramedics.", "provider": {"@type": "EducationalOrganization", "name": "EMT Canada", "sameAs": "https://www.emtcanada.ca/"}}, {"@context": "https://schema.org", "@type": "Course", "name": "Intermediate First Aid & CPR", "description": "WSIB-approved Intermediate First Aid covering trauma, illness, and environmental emergencies for Ontario workplaces, taught by working paramedics.", "provider": {"@type": "EducationalOrganization", "name": "EMT Canada", "sameAs": "https://www.emtcanada.ca/"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the difference between Basic and Intermediate First Aid in Ontario?", "acceptedAnswer": {"@type": "Answer", "text": "Basic First Aid (formerly Emergency First Aid) covers recognizing emergencies, calling for help, and providing care until EMS arrives, completable in as little as one day. Intermediate First Aid (formerly Standard First Aid) goes deeper into trauma, environmental emergencies, and sudden illness, and is what most Ontario employers need for WSIB compliance."}}, {"@type": "Question", "name": "We offer the First Aid Program in English only. What about French?", "acceptedAnswer": {"@type": "Answer", "text": "We offer the First Aid Program in English only. To find a First Aid Program training provider that offers the full program in French, please visit the WSIB First Aid Program website."}}, {"@type": "Question", "name": "Which CPR level do I need?", "acceptedAnswer": {"@type": "Answer", "text": "Level A covers adults only; Level C covers adults, children, and infants. Healthcare providers typically need CPR-BLS. If you’re not sure which one applies, EMT Canada can help match you to the right level for your employer, school, or licensing body."}}, {"@type": "Question", "name": "Should I choose Blended Learning or fully in-person?", "acceptedAnswer": {"@type": "Answer", "text": "Blended Learning is our most popular option: complete theory online at your own pace, then attend a shorter in-person session to practice and demonstrate your skills. Fully in-person covers both theory and practice in one sitting with a paramedic instructor."}}]}]
+[{"@context": "https://schema.org", "@type": "Course", "name": "Basic First Aid & CPR", "description": "WSIB-recognized Basic First Aid and CPR/AED training for workplaces, schools, and individuals across Ontario, taught by working paramedics.", "provider": {"@type": "EducationalOrganization", "name": "EMT Canada", "sameAs": "https://www.emtcanada.ca/"}}, {"@context": "https://schema.org", "@type": "Course", "name": "Intermediate First Aid & CPR", "description": "WSIB-approved Intermediate First Aid covering trauma, illness, and environmental emergencies for Ontario workplaces, taught by working paramedics.", "provider": {"@type": "EducationalOrganization", "name": "EMT Canada", "sameAs": "https://www.emtcanada.ca/"}}, {{ firstaid.faq | faqSchema | safe }}]
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

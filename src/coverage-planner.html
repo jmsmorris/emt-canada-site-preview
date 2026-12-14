@@ -1,14 +1,15 @@
+{%- set meta = seo[page.fileSlug or "index"] -%}
 <!DOCTYPE html>
 <html lang="en-CA">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>First Aid Shift Coverage Planner for Ontario Workplaces | EMT Canada</title>
-<meta name="description" content="Check whether every shift meets Ontario WSIB first aid rules, spot certificates that expire soon, and download calendar reminders for your team.">
+<title>{{ meta.title | e }}</title>
+<meta name="description" content="{{ meta.description | e }}">
 <link rel="canonical" href="https://www.emtcanada.ca/coverage-planner">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="EMT Canada">
-<meta property="og:title" content="First Aid Shift Coverage Planner for Ontario Workplaces | EMT Canada">
-<meta property="og:description" content="Check whether every shift meets Ontario WSIB first aid rules, spot certificates that expire soon, and download calendar reminders for your team.">
+<meta property="og:title" content="{{ meta.title | e }}">
+<meta property="og:description" content="{{ meta.description | e }}">
 <meta property="og:url" content="https://www.emtcanada.ca/coverage-planner">
 <meta property="og:image" content="https://www.emtcanada.ca/emt-canada-logo.png">
 <link rel="icon" type="image/png" href="emt-canada-logo.png">
@@ -29,10 +30,10 @@
 <main id="main">
 <section class="hero-banner" aria-labelledby="hero-title">
   <div class="container grid">
-    <h1 class="span-7" id="hero-title">Is every shift covered?</h1>
+    <h1 class="span-7" id="hero-title">{{ planner.hero_title | e }}</h1>
     <div class="start-8">
-      <p class="lead">List your shifts and your first aiders. See which shifts break the WSIB rule, and whose certificates run out soon.</p>
-      <p class="byline">Nothing you enter leaves your browser, and nothing is saved.</p>
+      <p class="lead">{{ planner.hero_lead | e }}</p>
+      <p class="byline">{{ planner.byline | e }}</p>
     </div>
   </div>
 </section>
@@ -97,15 +98,14 @@
 <section class="section" aria-labelledby="rule-title">
   <div class="container grid">
     <div class="head span-5">
-      <h2 id="rule-title">The rule this checks</h2>
-      <p class="lead">From WSIB&rsquo;s First Aid Program and Regulation 1101.</p>
+      <h2 id="rule-title">{{ planner.rule_title | e }}</h2>
+      <p class="lead">{{ planner.rule_lead | e }}</p>
     </div>
     <div class="start-7 article">
       <ul>
-        <li>5 or fewer people on a shift: at least one needs a valid Basic First Aid certificate.</li>
-        <li>6 or more: at least one needs a valid Intermediate First Aid certificate. Intermediate also meets the Basic rule.</li>
-        <li>Someone certified must be on site at all times, so plan cover for breaks, sick days and holidays.</li>
-        <li>WSIB suggests a first aider should be able to reach anyone hurt within two minutes, which may mean more than one on a large or spread-out site.</li>
+{%- for x in planner.rules %}
+        <li>{{ x | e }}</li>
+{%- endfor %}
       </ul>
       <p><a class="textlink" href="wsib-first-aid-requirements-ontario.html">Read the full WSIB guide</a></p>
     </div>

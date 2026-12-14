@@ -1,0 +1,6 @@
+    <ul class="index">
+{%- for slug in ["wsib-first-aid-requirements-ontario", "basic-vs-intermediate-first-aid", "first-aid-certificate-expiry-ontario", "childcare-first-aid-requirements-ontario", "prepare-for-paramedic-school-ontario"] %}
+{%- set gi = guides[slug] %}
+      <li><a href="{{ slug }}.html"><span class="index__name">{{ gi.list_name | e }}</span><span class="index__for">{{ gi.summary | e }}</span><svg class="index__go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+{%- endfor %}
+    </ul>

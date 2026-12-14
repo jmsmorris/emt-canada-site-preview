@@ -1,26 +1,23 @@
+{%- set meta = seo[page.fileSlug or "index"] -%}
+{%- set g = guides[page.fileSlug] -%}
 <!DOCTYPE html>
 <html lang="en-CA">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>How to Prepare for Paramedic School in Ontario | EMT Canada</title>
-<meta name="description" content="How to get into and through an Ontario paramedic program: college pre-health pathways, what programs expect, and a readiness self-check.">
+<title>{{ meta.title | e }}</title>
+<meta name="description" content="{{ meta.description | e }}">
 <link rel="canonical" href="https://www.emtcanada.ca/prepare-for-paramedic-school-ontario">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="EMT Canada">
-<meta property="og:title" content="How to Prepare for Paramedic School in Ontario | EMT Canada">
-<meta property="og:description" content="How to get into and through an Ontario paramedic program: college pre-health pathways, what programs expect, and a readiness self-check.">
+<meta property="og:title" content="{{ meta.title | e }}">
+<meta property="og:description" content="{{ meta.description | e }}">
 <meta property="og:url" content="https://www.emtcanada.ca/prepare-for-paramedic-school-ontario">
 <meta property="og:image" content="https://www.emtcanada.ca/emt-canada-logo.png">
 <link rel="icon" type="image/png" href="emt-canada-logo.png">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"EducationalOrganization","name":"EMT Canada (Emergency Medical Training Canada Inc.)","alternateName":"EMT Canada","url":"https://www.emtcanada.ca/","logo":"https://www.emtcanada.ca/emt-canada-logo.png","description":"Ontario-wide network of WSIB-approved First Aid, CPR/AED, and Pre-Paramedicine training delivered by working paramedics, nurses, and physicians.","address":{"@type":"PostalAddress","streetAddress":"116 Reiner Cres","addressLocality":"Wellesley","addressRegion":"ON","postalCode":"N0B 2T0","addressCountry":"CA"},"telephone":"+1-705-363-0819","areaServed":{"@type":"State","name":"Ontario"}}
 </script>
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": "Preparing for paramedic school in Ontario", "description": "How to get into and through an Ontario paramedic program: college pre-health pathways, what programs expect, and a readiness self-check.", "url": "https://www.emtcanada.ca/prepare-for-paramedic-school-ontario", "inLanguage": "en-CA", "datePublished": "2026-11-29", "dateModified": "2026-11-29", "author": {"@type": "Organization", "name": "EMT Canada", "url": "https://www.emtcanada.ca/"}, "publisher": {"@type": "Organization", "name": "EMT Canada", "logo": {"@type": "ImageObject", "url": "https://www.emtcanada.ca/emt-canada-logo.png"}}, "citation": ["https://www.fanshawec.ca/par2", "https://cambriancollege.ca/programs/paramedic", "preparamedicine.html"]}
-</script>
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I get into a paramedic program in Ontario?", "acceptedAnswer": {"@type": "Answer", "text": "Apply to a college paramedic program. Requirements vary by college; several, including Fanshawe and Cambrian, name their Pre-Health Sciences Pathway as the preferred preparatory program."}}, {"@type": "Question", "name": "Does Preparamedicine let me work as a paramedic?", "acceptedAnswer": {"@type": "Answer", "text": "No. It is a preparatory program and does not qualify you to work as a paramedic."}}, {"@type": "Question", "name": "How long is EMT Canada’s Preparamedicine program?", "acceptedAnswer": {"@type": "Answer", "text": "150 hours, in classes capped at 10 participants."}}, {"@type": "Question", "name": "What certifications does Preparamedicine include?", "acceptedAnswer": {"@type": "Answer", "text": "Intermediate First Aid and CPR-BLS, AED, oxygen administration, Emergency Medical Responder (2020 NOCP), EMT-Basic, and a program attendance certificate."}}]}
-</script>
+{% include "guide-schema.njk" %}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@87.5..100,400;87.5..100,600;87.5..100,800&display=swap" rel="stylesheet">
@@ -30,61 +27,7 @@
 <a class="skip" href="#main">Skip to content</a>
 {% include "header.njk" %}
 <main id="main">
-<section class="hero-banner" aria-labelledby="hero-title">
-  <div class="container grid">
-    <h1 class="span-7" id="hero-title">Preparing for paramedic school in Ontario</h1>
-    <div class="start-8">
-      <p class="lead">How to get in, and how to arrive ready for the pace of a college paramedic program.</p>
-      <p class="byline">EMT Canada guide, checked against official sources on <time datetime="2026-11-29">November 29, 2026</time>.</p>
-    </div>
-  </div>
-</section>
-
-<section class="section section--flush-top" aria-label="The short answer">
-  <div class="container grid">
-    <div class="span-7 article">
-      <div class="answer"><p><strong>Ontario paramedics train through college paramedic programs, and getting in is only half of it.</strong> Several colleges name their Pre-Health Sciences Pathway as the preferred preparatory program for admission. EMT Canada&rsquo;s Preparamedicine program prepares you to succeed once you are in: 150 hours of paramedic-level training in classes capped at 10.</p></div>
-      <h2>Getting in</h2>
-      <p>Admission requirements vary by college and change from year to year. Fanshawe and Cambrian, for example, name their Pre-Health Sciences Pathway as the preferred preparatory program. Completing it gives extra consideration but does not guarantee a seat. Check the admission page of each college you apply to.</p>
-      <h2>Getting through</h2>
-      <p>EMT Canada reports that Ontario paramedic programs have failure rates approaching 60%, and that 100% of its Preparamedicine graduates who went on to paramedic programs since 2020 completed them. Preparamedicine builds the habits programs expect from day one:</p>
-      <ul>
-        <li>150 hours of prehospital training that exceeds the US EMT-Basic curriculum and follows the 2020 Paramedic Association of Canada NOCP for Emergency Medical Responder.</li>
-        <li>Certifications including Intermediate First Aid and CPR-BLS, AED, oxygen administration, EMR and EMT-Basic.</li>
-        <li>Simulation with casualty actors and Gaumard HAL simulators.</li>
-        <li>Classes capped at 10, and free retakes of eligible courses.</li>
-      </ul>
-      <p>Preparamedicine is a preparatory program. It does not qualify you to work as a paramedic.</p>
-      <h2 id="src-title">Sources</h2>
-      <ol class="sources">
-          <li><a href="https://www.fanshawec.ca/par2">Fanshawe College: Paramedic program</a></li>
-          <li><a href="https://cambriancollege.ca/programs/paramedic">Cambrian College: Paramedic program</a></li>
-          <li><a href="preparamedicine.html">EMT Canada: Preparamedicine</a></li>
-    </ol>
-    </div>
-    <aside class="start-9 aside" aria-label="On this page">
-      <div>
-        <h2>Next steps</h2>
-        <ul>
-          <li><a href="#ready">Readiness check</a></li>
-          <li><a href="preparamedicine.html">Preparamedicine</a></li>
-          <li><a href="{{ preparamedicine.registration_url }}">Register with our partner</a></li>
-          <li><a href="contact.html">Talk to an instructor</a></li>
-        </ul>
-      </div>
-      <div>
-        <h2>Free tools</h2>
-        <ul>
-          <li><a href="cpr-rhythm-trainer.html">CPR rhythm trainer</a></li>
-          <li><a href="course-finder.html">Course finder</a></li>
-          <li><a href="contact.html#providers">Nearest provider</a></li>
-          <li><a href="resources.html">All guides and tools</a></li>
-        </ul>
-      </div>
-      <a class="btn" href="course-finder.html">Find your course</a>
-    </aside>
-  </div>
-</section>
+{% include "guide-article.njk" %}
 
 <section class="section section--well" id="ready" aria-labelledby="ready-title">
   <div class="container grid" data-readiness>
@@ -115,17 +58,7 @@
   </div>
 </section>
 
-<section class="section section--well" aria-labelledby="faq-title">
-  <div class="container grid">
-    <h2 class="span-5" id="faq-title">Common questions</h2>
-    <div class="faq start-7">
-      <details><summary>How do I get into a paramedic program in Ontario?</summary><p>Apply to a college paramedic program. Requirements vary by college; several, including Fanshawe and Cambrian, name their Pre-Health Sciences Pathway as the preferred preparatory program.</p></details>
-      <details><summary>Does Preparamedicine let me work as a paramedic?</summary><p>No. It is a preparatory program and does not qualify you to work as a paramedic.</p></details>
-      <details><summary>How long is EMT Canada’s Preparamedicine program?</summary><p>150 hours, in classes capped at 10 participants.</p></details>
-      <details><summary>What certifications does Preparamedicine include?</summary><p>Intermediate First Aid and CPR-BLS, AED, oxygen administration, Emergency Medical Responder (2020 NOCP), EMT-Basic, and a program attendance certificate.</p></details>
-    </div>
-  </div>
-</section>
+{% include "guide-faq.njk" %}
 
 </main>
 {% include "footer.njk" %}

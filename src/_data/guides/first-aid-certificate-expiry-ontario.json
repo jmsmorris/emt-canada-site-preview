@@ -1,0 +1,96 @@
+{
+  "title": "When does a first aid certificate expire?",
+  "lead": "How long Ontario workplace certificates last, and how recertification works since June 2026.",
+  "checked": "2026-11-29",
+  "list_name": "When does your certificate expire?",
+  "summary": "Validity, recertification, and a quick expiry calculator.",
+  "answer": "<p><strong>Ontario workplace first aid certificates are generally valid for 3 years (36 months) from the date they are issued.</strong> The expiry date printed on your certificate is the one that counts.</p><p>An Intermediate First Aid certificate can be recertified once, before it expires, with any WSIB-approved provider. Basic First Aid has no recertification route, so you take the full course again.</p>",
+  "sections": [
+    {
+      "heading": "Recertifying Intermediate First Aid",
+      "body": "<ul><li>You can recertify once. After that, take the full course again.</li><li>It must happen before the certificate expires. An expired certificate means the full course.</li><li>Since June 22, 2026 you can recertify with any WSIB-approved provider, not only the one that trained you.</li><li>Certificates from other provinces that meet CSA Z1210 are accepted, and can now be recertified in Ontario before they expire.</li></ul>",
+      "table": {
+        "columns": [],
+        "rows": []
+      },
+      "after_table": ""
+    },
+    {
+      "heading": "Certificates from before the update",
+      "body": "<p>Emergency and Standard First Aid certificates issued up to June 21, 2026 stay valid until their printed expiry date. When you renew, you&rsquo;ll receive the new names: Basic and Intermediate First Aid.</p><p>Use the <a href=\"#calculator\">calculator below</a> to check your dates, and ask for a reminder so you can recertify in time.</p>",
+      "table": {
+        "columns": [],
+        "rows": []
+      },
+      "after_table": ""
+    }
+  ],
+  "sources": [
+    {
+      "label": "WSIB: First Aid Program",
+      "url": "https://www.wsib.ca/en/firstaid"
+    },
+    {
+      "label": "Lifesaving Society: Intermediate First Aid Recertification",
+      "url": "https://www.lifesavingsociety.com/first-aid/intermediate-first-aid-recertification.aspx"
+    },
+    {
+      "label": "Lifesaving Society: First aid transition fact sheet (2026)",
+      "url": "https://www.lifesavingsociety.com/media/519580/firstaidtransition_factsheet_20260430.pdf"
+    }
+  ],
+  "next_steps": [
+    {
+      "label": "Expiry calculator",
+      "link": "#calculator"
+    },
+    {
+      "label": "Email reminder",
+      "link": "#reminder"
+    },
+    {
+      "label": "Intermediate First Aid",
+      "link": "basic-courses.html#intermediate"
+    },
+    {
+      "label": "Talk to an instructor",
+      "link": "contact.html"
+    }
+  ],
+  "free_tools": [
+    {
+      "label": "Shift coverage planner",
+      "link": "coverage-planner.html"
+    },
+    {
+      "label": "Course finder",
+      "link": "course-finder.html"
+    },
+    {
+      "label": "Nearest provider",
+      "link": "contact.html#providers"
+    },
+    {
+      "label": "All guides and tools",
+      "link": "resources.html"
+    }
+  ],
+  "faq": [
+    {
+      "question": "How long is a first aid certificate valid in Ontario?",
+      "answer": "Workplace first aid certificates are generally valid for 3 years (36 months) from the date of issue. Go by the expiry date printed on your certificate."
+    },
+    {
+      "question": "Can I recertify an expired first aid certificate?",
+      "answer": "No. Intermediate First Aid can be recertified once, but only before it expires. After expiry, or for Basic First Aid, you take the full course again."
+    },
+    {
+      "question": "Do I have to recertify with the provider that trained me?",
+      "answer": "No. Since June 22, 2026 you can recertify an Intermediate certificate with any WSIB-approved provider."
+    },
+    {
+      "question": "Is my old Standard First Aid certificate still valid?",
+      "answer": "Yes, until its printed expiry date. Standard First Aid is equivalent to the new Intermediate First Aid."
+    }
+  ]
+}

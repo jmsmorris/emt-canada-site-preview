@@ -1,0 +1,54 @@
+{%- macro linklist(items) %}
+        <ul>
+{%- for l in items %}
+          <li><a href="{{ preparamedicine.registration_url if l.link == 'REGISTRATION' else l.link }}">{{ l.label | e }}</a></li>
+{%- endfor %}
+        </ul>
+{%- endmacro -%}
+<section class="hero-banner" aria-labelledby="hero-title">
+  <div class="container grid">
+    <h1 class="span-7" id="hero-title">{{ g.title | e }}</h1>
+    <div class="start-8">
+      <p class="lead">{{ g.lead | e }}</p>
+      <p class="byline">EMT Canada guide, checked against official sources on <time datetime="{{ g.checked }}">{{ g.checked | longDate }}</time>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--flush-top" aria-label="The short answer">
+  <div class="container grid">
+    <div class="span-7 article">
+      <div class="answer">{{ g.answer | safe }}</div>
+{%- for s in g.sections %}
+      <h2>{{ s.heading | e }}</h2>
+      {{ s.body | safe }}
+{%- if s.table and s.table.rows and s.table.rows.length %}
+      <div class="table-wrap"><table class="plain">
+        <thead><tr>{% for c in s.table.columns %}<th scope="col">{{ c | e }}</th>{% endfor %}</tr></thead>
+        <tbody>
+{%- for r in s.table.rows %}
+          <tr>{% for c in r.cells %}<td>{{ c | courseTimes(firstaid) | e }}</td>{% endfor %}</tr>
+{%- endfor %}
+        </tbody>
+      </table></div>
+{%- endif %}
+      {{ s.after_table | safe }}
+{%- endfor %}
+      <h2 id="src-title">Sources</h2>
+      <ol class="sources">
+{%- for s in g.sources %}
+        <li><a href="{{ s.url }}">{{ s.label | e }}</a></li>
+{%- endfor %}
+      </ol>
+    </div>
+    <aside class="start-9 aside" aria-label="On this page">
+      <div>
+        <h2>Next steps</h2>{{ linklist(g.next_steps) }}
+      </div>
+      <div>
+        <h2>Free tools</h2>{{ linklist(g.free_tools) }}
+      </div>
+      <a class="btn" href="course-finder.html">Find your course</a>
+    </aside>
+  </div>
+</section>

@@ -1,0 +1,101 @@
+{
+  "title": "First aid rules for Ontario child care",
+  "lead": "Who needs which certificate under Ontario’s child care regulation, in plain words.",
+  "checked": "2026-11-29",
+  "list_name": "First aid rules for child care",
+  "summary": "Who needs what under Ontario’s child care regulation.",
+  "answer": "<p><strong>Ontario requires standard first aid, including infant and child CPR, for every child care centre supervisor, every employee counted toward staff ratios, and every home child care provider.</strong> The certificate must come from a training agency recognized by WSIB.</p><p>Standard First Aid is now called Intermediate First Aid, and the CPR level that covers infants and children is Level C.</p>",
+  "sections": [
+    {
+      "heading": "Who needs it",
+      "body": "<p>Section 58(2) of O. Reg. 137/15, under the Child Care and Early Years Act, 2014, lists three groups:</p><ol><li>Every supervisor of a child care centre.</li><li>Every employee of a child care centre who may be counted toward the required ratios.</li><li>Every provider of home child care.</li></ol><p>A person is exempt only if the ministry&rsquo;s director is satisfied that a disability prevents them from getting the certification. Section 34 also requires a first aid kit and a first aid manual at every centre and home child care premises.</p>",
+      "table": {
+        "columns": [],
+        "rows": []
+      },
+      "after_table": ""
+    },
+    {
+      "heading": "Which course that means",
+      "body": "<p>Take <a href=\"basic-courses.html#intermediate\">Intermediate First Aid</a> (formerly Standard First Aid) with CPR Level C, which covers adults, children and infants. Basic First Aid does not meet the rule.</p>",
+      "table": {
+        "columns": [],
+        "rows": []
+      },
+      "after_table": ""
+    },
+    {
+      "heading": "Training a whole team",
+      "body": "<p>EMT Canada&rsquo;s <a href=\"corporate-training.html#childcare\">childcare program</a> pairs online theory with in-person skills evaluation at a convenient location, so new staff can certify as they are hired.</p>",
+      "table": {
+        "columns": [],
+        "rows": []
+      },
+      "after_table": ""
+    }
+  ],
+  "sources": [
+    {
+      "label": "Ontario e-Laws: O. Reg. 137/15 under the Child Care and Early Years Act, 2014",
+      "url": "https://www.ontario.ca/laws/regulation/150137"
+    },
+    {
+      "label": "WSIB: First Aid Program",
+      "url": "https://www.wsib.ca/en/firstaid"
+    }
+  ],
+  "next_steps": [
+    {
+      "label": "Childcare training for teams",
+      "link": "corporate-training.html#childcare"
+    },
+    {
+      "label": "Intermediate First Aid",
+      "link": "basic-courses.html#intermediate"
+    },
+    {
+      "label": "Certificate expiry",
+      "link": "first-aid-certificate-expiry-ontario.html"
+    },
+    {
+      "label": "Request a group quote",
+      "link": "corporate-training.html#contact"
+    }
+  ],
+  "free_tools": [
+    {
+      "label": "Shift coverage planner",
+      "link": "coverage-planner.html"
+    },
+    {
+      "label": "Certificate expiry check",
+      "link": "first-aid-certificate-expiry-ontario.html#calculator"
+    },
+    {
+      "label": "Course finder",
+      "link": "course-finder.html"
+    },
+    {
+      "label": "All guides and tools",
+      "link": "resources.html"
+    }
+  ],
+  "faq": [
+    {
+      "question": "What first aid do Ontario child care workers need?",
+      "answer": "Standard first aid, now called Intermediate First Aid, including infant and child CPR (Level C), from a WSIB-recognized training agency."
+    },
+    {
+      "question": "Does every staff member need first aid?",
+      "answer": "The regulation names centre supervisors, every employee who may be counted toward ratios, and every home child care provider."
+    },
+    {
+      "question": "Is Basic First Aid enough for child care?",
+      "answer": "No. The regulation requires standard first aid, which is now Intermediate First Aid."
+    },
+    {
+      "question": "Where is this rule?",
+      "answer": "Section 58(2) of O. Reg. 137/15, made under the Child Care and Early Years Act, 2014."
+    }
+  ]
+}

@@ -1,14 +1,15 @@
+{%- set meta = seo[page.fileSlug or "index"] -%}
 <!DOCTYPE html>
 <html lang="en-CA">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Meet Our Instructors & Our Philosophy | EMT Canada</title>
-<meta name="description" content="Meet Jeff Frenette and Anna Rose, the paramedic-led team behind EMT Canada's training philosophy across Ontario.">
+<title>{{ meta.title | e }}</title>
+<meta name="description" content="{{ meta.description | e }}">
 <link rel="canonical" href="https://www.emtcanada.ca/about">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="EMT Canada">
-<meta property="og:title" content="Meet Our Instructors & Our Philosophy | EMT Canada">
-<meta property="og:description" content="Meet Jeff Frenette and Anna Rose, the paramedic-led team behind EMT Canada's training philosophy across Ontario.">
+<meta property="og:title" content="{{ meta.title | e }}">
+<meta property="og:description" content="{{ meta.description | e }}">
 <meta property="og:image" content="https://www.emtcanada.ca/emt-canada-logo.png">
 <link rel="icon" type="image/png" href="emt-canada-logo.png">
 <script type="application/ld+json">
@@ -33,9 +34,9 @@
 
 <section class="hero-banner" aria-labelledby="hero-title">
   <div class="container grid">
-    <h1 class="span-7" id="hero-title">The people behind the program</h1>
+    <h1 class="span-7" id="hero-title">{{ about.hero_title | e }}</h1>
     <div class="start-8">
-      <p class="lead">Every EMT Canada course is led by someone with real, current clinical or field experience. Here are some of the people who built and run the organization.</p>
+      <p class="lead">{{ about.hero_lead | e }}</p>
       <div class="actions">
         <a class="btn" href="contact.html">Find a Course</a>
       </div>
@@ -78,10 +79,10 @@
 
 <section class="section section--well" id="philosophy" aria-labelledby="philosophy-title">
   <div class="container">
-    <div class="head"><h2 id="philosophy-title">Why EMT Canada exists</h2></div>
+    <div class="head"><h2 id="philosophy-title">{{ about.philosophy_title | e }}</h2></div>
     <div class="grid philosophy">
-      <p class="philosophy__claim">A certificate tells an employer you sat through a course. It doesn&rsquo;t tell them how you&rsquo;ll actually behave in an emergency.</p>
-      <p class="lead start-7">That gap is exactly why EMT Canada exists: a relaxed, friendly, discovery-based approach to learning, facilitated by a professional from a related field of expertise, paired with hands-on practice.</p>
+      <p class="philosophy__claim">{{ about.philosophy_claim | e }}</p>
+      <p class="lead start-7">{{ about.philosophy_text | e }}</p>
     </div>
   </div>
 </section>
@@ -89,21 +90,21 @@
 <section class="section" id="principles" aria-labelledby="principles-title">
   <div class="container">
     <div class="head">
-      <h2 id="principles-title">How we teach</h2>
+      <h2 id="principles-title">{{ about.principles_title | e }}</h2>
     </div>
     <ul class="principles">
-      <li><h3>Real clinicians, real classrooms</h3><p>Paramedics, nurses, and doctors who bring decades of clinical expertise into every session.</p></li>
-      <li><h3>Built around questions</h3><p>A discovery-based teaching style means your questions shape the lesson, instead of getting brushed aside to stay on schedule.</p></li>
-      <li><h3>Support that outlasts the course</h3><p>Our instructors stay reachable after your certificate is issued, and our Lifetime Skills Guarantee means you can always come back for a refresher.</p></li>
+{%- for x in about.principles %}
+      <li><h3>{{ x.title | e }}</h3><p>{{ x.text | e }}</p></li>
+{%- endfor %}
     </ul>
   </div>
 </section>
 
 <section class="section section--band on-dark" aria-labelledby="train-title">
   <div class="container grid">
-    <h2 class="span-6" id="train-title">Want to train with our team?</h2>
+    <h2 class="span-6" id="train-title">{{ about.closing_title | e }}</h2>
     <div class="start-8 close">
-      <p class="lead">Find the course that fits, and meet your instructor on day one.</p>
+      <p class="lead">{{ about.closing_text | e }}</p>
       <div class="actions"><a class="btn" href="contact.html">Find a Course</a></div>
     </div>
   </div>

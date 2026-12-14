@@ -1,0 +1,148 @@
+{
+  "title": "Basic or Intermediate First Aid?",
+  "lead": "The two workplace levels in Ontario, side by side, with the CPR level each one includes.",
+  "checked": "2026-11-29",
+  "list_name": "Basic or Intermediate First Aid?",
+  "summary": "The difference in hours, content and who needs which.",
+  "answer": "<p><strong>Basic First Aid is the one-day essentials course; Intermediate First Aid is the two-day course that goes deeper.</strong> WSIB sets Basic at 8 hours and Intermediate at 16. Workplaces with 5 or fewer people on a shift need Basic; 6 or more need Intermediate, and Ontario child care staff need Intermediate with infant and child CPR.</p>",
+  "sections": [
+    {
+      "heading": "Side by side",
+      "body": "",
+      "table": {
+        "columns": [
+          "",
+          "Basic First Aid",
+          "Intermediate First Aid"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Formerly called",
+              "Emergency First Aid",
+              "Standard First Aid"
+            ]
+          },
+          {
+            "cells": [
+              "WSIB course length",
+              "8 hours",
+              "16 hours"
+            ]
+          },
+          {
+            "cells": [
+              "EMT Canada, blended",
+              "{basic online} online, then {basic blended in person} in person",
+              "{intermediate online} online, then {intermediate blended in person} in person"
+            ]
+          },
+          {
+            "cells": [
+              "EMT Canada, in person",
+              "{basic in person}",
+              "{intermediate in person}"
+            ]
+          },
+          {
+            "cells": [
+              "Meets the WSIB rule for",
+              "5 or fewer people per shift",
+              "6 or more people per shift"
+            ]
+          },
+          {
+            "cells": [
+              "Recertification",
+              "None: retake the course",
+              "Once, before it expires"
+            ]
+          }
+        ]
+      },
+      "after_table": ""
+    },
+    {
+      "heading": "What Intermediate adds",
+      "body": "<p>Intermediate First Aid goes further into trauma, environmental emergencies and sudden illness. It is the level most larger Ontario workplaces need, and the level Ontario&rsquo;s child care regulation requires.</p>",
+      "table": {
+        "columns": [],
+        "rows": []
+      },
+      "after_table": ""
+    },
+    {
+      "heading": "Which CPR level comes with it",
+      "body": "<ul><li><strong>Level A:</strong> adults only.</li><li><strong>Level C:</strong> adults, children and infants. Choose this for child care, schools and parents.</li><li><strong>CPR-BLS:</strong> what healthcare providers typically need.</li></ul><p>Not sure? The <a href=\"course-finder.html\">course finder</a> asks two questions and names the right course.</p>",
+      "table": {
+        "columns": [],
+        "rows": []
+      },
+      "after_table": ""
+    }
+  ],
+  "sources": [
+    {
+      "label": "WSIB: First Aid Program",
+      "url": "https://www.wsib.ca/en/firstaid"
+    },
+    {
+      "label": "EMT Canada: First Aid & CPR courses",
+      "url": "basic-courses.html"
+    }
+  ],
+  "next_steps": [
+    {
+      "label": "Course finder",
+      "link": "course-finder.html"
+    },
+    {
+      "label": "Basic & Intermediate courses",
+      "link": "basic-courses.html"
+    },
+    {
+      "label": "Corporate training",
+      "link": "corporate-training.html"
+    },
+    {
+      "label": "Talk to an instructor",
+      "link": "contact.html"
+    }
+  ],
+  "free_tools": [
+    {
+      "label": "Shift coverage planner",
+      "link": "coverage-planner.html"
+    },
+    {
+      "label": "CPR rhythm trainer",
+      "link": "cpr-rhythm-trainer.html"
+    },
+    {
+      "label": "Nearest provider",
+      "link": "contact.html#providers"
+    },
+    {
+      "label": "All guides and tools",
+      "link": "resources.html"
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is the difference between Basic and Intermediate First Aid?",
+      "answer": "Basic First Aid is an 8-hour essentials course. Intermediate First Aid is a 16-hour course that goes deeper into trauma, environmental emergencies and sudden illness."
+    },
+    {
+      "question": "Is Intermediate First Aid the same as Standard First Aid?",
+      "answer": "Yes. WSIB renamed Standard First Aid to Intermediate First Aid on June 22, 2026, and treats them as equivalent."
+    },
+    {
+      "question": "Can I do the theory online?",
+      "answer": "Yes. EMT Canada runs both levels blended: theory online at your own pace, then a shorter in-person session to practise and demonstrate skills."
+    },
+    {
+      "question": "Which CPR level do I need?",
+      "answer": "Level A covers adults only. Level C covers adults, children and infants. Healthcare providers typically need CPR-BLS."
+    }
+  ]
+}
