@@ -32,7 +32,7 @@
   <div class="container grid">
     <h1 id="hero-title" class="span-7">Basic First Aid &amp; CPR Courses</h1>
     <div class="start-8">
-      <p class="lead">WSIB-approved training for school, workplace and home, by paramedic instructors across Ontario.</p>
+      <p class="lead">{{ firstaid.hero_lead | e }}</p>
       <div class="actions"><a class="btn" href="contact.html">Find Your Local Provider</a></div>
     </div>
   </div>
@@ -48,8 +48,8 @@
     <h2 class="span-4" id="glance-title">At a glance</h2>
     <dl class="facts start-5 span-8">
         <div><dt>Courses</dt><dd>Basic First Aid (formerly Emergency First Aid), Intermediate First Aid (formerly Standard First Aid), and CPR &amp; AED at Level A, Level C or BLS</dd></div>
-        <div><dt>Basic First Aid</dt><dd>3 to 5 hours online, then 3.5 hours in person; or 7 to 8 hours fully in person</dd></div>
-        <div><dt>Intermediate First Aid</dt><dd>7 to 8 hours online, then 7 to 8 hours in person; or 16 hours fully in person</dd></div>
+        <div><dt>Basic First Aid</dt><dd>{{ firstaid.basic.online }} online, then {{ firstaid.basic.blended_in_person }} in person; or {{ firstaid.basic.in_person }} fully in person</dd></div>
+        <div><dt>Intermediate First Aid</dt><dd>{{ firstaid.intermediate.online }} online, then {{ firstaid.intermediate.blended_in_person }} in person; or {{ firstaid.intermediate.in_person }} fully in person</dd></div>
         <div><dt>Which one</dt><dd>Basic for workplaces with 5 or fewer people per shift; Intermediate for 6 or more, and for Ontario child care staff. <a class="textlink" href="course-finder.html">Course finder</a></dd></div>
         <div><dt>Taught by</dt><dd>Paramedic instructors, through local training providers across Ontario</dd></div>
         <div><dt>Book</dt><dd>Through a local provider: <a class="textlink" href="contact.html#providers">see providers</a></dd></div>
@@ -63,9 +63,9 @@
       <h2 id="courses-title">Three course levels, one consistent standard</h2>
     </div>
     <ul class="index">
-      <li><a href="#basic"><span class="index__name">Basic First Aid</span><span class="index__for">Recognize emergencies, conduct an initial assessment, and provide care until EMS arrives.</span><svg class="index__go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
-      <li><a href="#intermediate"><span class="index__name">Intermediate First Aid</span><span class="index__for">The WSIB standard. A more in-depth program covering trauma, illness, and environmental emergencies for workplaces.</span><svg class="index__go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
-      <li><a href="#cpr"><span class="index__name">CPR &amp; AED</span><span class="index__for">Choose your level: Level A, Level C, or CPR-BLS for healthcare providers. Bundled with first aid or stand-alone.</span><svg class="index__go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li><a href="#basic"><span class="index__name">Basic First Aid</span><span class="index__for">{{ firstaid.basic.summary | e }}</span><svg class="index__go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li><a href="#intermediate"><span class="index__name">Intermediate First Aid</span><span class="index__for">{{ firstaid.intermediate.summary | e }}</span><svg class="index__go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li><a href="#cpr"><span class="index__name">CPR &amp; AED</span><span class="index__for">{{ firstaid.cpr.summary | e }}</span><svg class="index__go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
     </ul>
   </div>
 </section>
@@ -90,8 +90,8 @@
           <caption class="delivery__caption">Timeline by course</caption>
           <thead><tr><th scope="col">Course</th><th scope="col">Blended Learning, online</th><th scope="col">Blended Learning, in-person</th><th scope="col">Fully In-Person</th></tr></thead>
           <tbody>
-            <tr><td><a class="textlink" href="#basic">Basic First Aid</a></td><td>3 to 5 hrs (self-paced)</td><td>3.5 hrs</td><td>7 to 8 hours</td></tr>
-            <tr><td><a class="textlink" href="#intermediate">Intermediate First Aid</a></td><td>7 to 8 hrs (self-paced)</td><td>7 to 8 hrs</td><td>16 hours</td></tr>
+            <tr><td><a class="textlink" href="#basic">Basic First Aid</a></td><td>{{ firstaid.basic.online }} (self-paced)</td><td>{{ firstaid.basic.blended_in_person }}</td><td>{{ firstaid.basic.in_person }}</td></tr>
+            <tr><td><a class="textlink" href="#intermediate">Intermediate First Aid</a></td><td>{{ firstaid.intermediate.online }} (self-paced)</td><td>{{ firstaid.intermediate.blended_in_person }}</td><td>{{ firstaid.intermediate.in_person }}</td></tr>
           </tbody>
         </table>
       </div>
@@ -103,11 +103,11 @@
   <div class="container grid course">
     <div class="span-6 course__text">
       <h2 id="basic-title">Basic First Aid</h2>
-      <p><strong>Formerly Emergency First Aid.</strong> Basic First Aid in Ontario equips individuals with the knowledge and practical skills needed to assist someone who has been injured or has become suddenly ill until emergency medical services arrive. Training emphasizes recognizing emergencies, conducting an initial assessment, activating the emergency response system, and providing appropriate care to help preserve life and reduce the risk of further harm.</p>
+      {{ firstaid.basic.description | safe }}
       <dl class="facts">
-        <div><dt>Blended Learning, online</dt><dd>3 to 5 hrs (self-paced)</dd></div>
-        <div><dt>Blended Learning, in-person</dt><dd>3.5 hrs</dd></div>
-        <div><dt>Fully In-Person</dt><dd>7 to 8 hours</dd></div>
+        <div><dt>Blended Learning, online</dt><dd>{{ firstaid.basic.online }} (self-paced)</dd></div>
+        <div><dt>Blended Learning, in-person</dt><dd>{{ firstaid.basic.blended_in_person }}</dd></div>
+        <div><dt>Fully In-Person</dt><dd>{{ firstaid.basic.in_person }}</dd></div>
       </dl>
       <div class="actions"><a class="btn" href="contact.html">Find Your Local Provider</a></div>
     </div>
@@ -121,18 +121,17 @@
   <div class="container grid">
     <div class="head span-5">
       <h2 id="intermediate-title">Intermediate First Aid</h2>
-      <p class="lead">Formerly Standard First Aid, and the WSIB standard for Ontario workplaces.</p>
+      <p class="lead">{{ firstaid.intermediate.lead | e }}</p>
     </div>
     <div class="start-7 course__text">
       <div class="prose">
-        <p>Intermediate First Aid is a more in-depth workplace first aid program designed to prepare participants to manage a wide range of medical emergencies and traumatic injuries until emergency medical services assume care. The course combines theoretical knowledge with practical, hands-on skill development, emphasizing scene safety, casualty assessment, effective communication, and evidence-informed first aid interventions.</p>
-        <p>Participants learn to recognize and respond to conditions such as airway and breathing emergencies, circulatory problems, bleeding, shock, fractures, burns, environmental emergencies, and sudden medical illnesses. In Ontario, WSIB-approved Intermediate First Aid training meets provincial workplace first aid requirements.</p>
+        {{ firstaid.intermediate.description | safe }}
       <p class="tool-links">Booking for a workplace? <a class="textlink" href="coverage-planner.html">Check every shift with the coverage planner</a>. Already certified? <a class="textlink" href="first-aid-certificate-expiry-ontario.html#calculator">See when yours expires</a>.</p>
       </div>
       <dl class="facts">
-        <div><dt>Blended Learning, online</dt><dd>7 to 8 hrs (self-paced)</dd></div>
-        <div><dt>Blended Learning, in-person</dt><dd>7 to 8 hrs</dd></div>
-        <div><dt>Fully In-Person</dt><dd>16 hours</dd></div>
+        <div><dt>Blended Learning, online</dt><dd>{{ firstaid.intermediate.online }} (self-paced)</dd></div>
+        <div><dt>Blended Learning, in-person</dt><dd>{{ firstaid.intermediate.blended_in_person }}</dd></div>
+        <div><dt>Fully In-Person</dt><dd>{{ firstaid.intermediate.in_person }}</dd></div>
       </dl>
       <div class="actions"><a class="btn" href="contact.html">Find Your Local Provider</a></div>
     </div>
@@ -143,16 +142,16 @@
   <div class="container grid">
     <div class="head span-7">
       <h2 id="cpr-title">Cardiopulmonary Resuscitation (CPR) &amp; AED</h2>
-      <p class="lead">When registering for a first aid course, you will also select the appropriate level of CPR training. The level you choose should align with the requirements of your employer, educational institution, regulatory college, or professional licensing body.</p>
+      <p class="lead">{{ firstaid.cpr.intro | e }}</p>
     </div>
     <div class="span-12">
       <div class="table-wrap">
         <table class="plain">
           <thead><tr><th scope="col">Level</th><th scope="col">Covers</th><th scope="col">Best For</th></tr></thead>
           <tbody>
-            <tr><td>Level A</td><td>Adult only</td><td>General public, some workplaces</td></tr>
-            <tr><td>Level C</td><td>Adult, Child, Infant</td><td>Childcare, parents, schools</td></tr>
-            <tr><td>CPR-BLS</td><td>Healthcare provider standard</td><td>Healthcare providers, usually annual</td></tr>
+{%- for l in firstaid.cpr.levels %}
+            <tr><td>{{ l.level | e }}</td><td>{{ l.covers | e }}</td><td>{{ l.best_for | e }}</td></tr>
+{%- endfor %}
           </tbody>
         </table>
       </div>
@@ -172,24 +171,14 @@
       <p class="lead">Our WSIB-authorized affiliate training providers deliver high-quality courses led by experienced paramedic instructors: the same curriculum and standards you expect from EMT Canada directly.</p>
     </div>
     <ul class="providers">
+{%- for p in providers %}
       <li>
-        <h3>Kitchener First Aid &amp; CPR Training</h3>
-        <p class="providers__addr">907 Frederick St Unit 7, Kitchener ON, N2B 2B9</p>
-        <p>Serving Waterloo, Kitchener, Cambridge, Guelph and surrounding townships. Also services province-wide with focus on Northern Ontario, industrial and natural resource sectors, and remote exploration and mining.</p>
-        <p class="providers__contact"><strong>(705) 363-0819</strong><br><a class="textlink" href="http://www.kitchenerfirstaid.com">www.kitchenerfirstaid.com</a></p>
+        <h3>{{ p.name | e }}</h3>
+        <p class="providers__addr">{{ p.street }}, {{ p.city }}, ON {{ p.postal_code }}</p>
+        <p>{{ p.area | e }}</p>
+        <p class="providers__contact"><strong>{{ p.phone }}</strong>{% if p.website %}<br><a class="textlink" href="{{ p.website }}">{{ p.website | hostname }}</a>{% endif %}</p>
       </li>
-      <li>
-        <h3>Para CPR &amp; First Aid</h3>
-        <p class="providers__addr">5045 Orbitor Dr, Mississauga, ON L4W 4Y4</p>
-        <p>Primary service area: Greater Toronto &amp; Hamilton Area regularly; further on request.</p>
-        <p class="providers__contact"><strong>(647) 828-6993</strong><br><a class="textlink" href="http://www.mississaugafirstaid.ca">www.mississaugafirstaid.ca</a></p>
-      </li>
-      <li>
-        <h3>Canada’s Premier Training</h3>
-        <p class="providers__addr">178 Kingsview Blvd, Toronto, ON M9R 1V5</p>
-        <p>Province-wide service from a Toronto home base.</p>
-        <p class="providers__contact"><strong>(416) 317-9211</strong><br><a class="textlink" href="http://www.canadastraining.ca">www.CanadasTraining.ca</a></p>
-      </li>
+{%- endfor %}
     </ul>
     <p class="providers__note">New affiliate agency listing coming to the EMT Family: <a class="textlink" href="contact.html">contact us</a> to stay updated.</p>
   </div>
@@ -201,22 +190,12 @@
       <h2 id="faq-title">Choosing the right course</h2>
     </div>
     <div class="faq faq__rows">
-      <details open>
-        <summary>What is the difference between Basic and Intermediate First Aid in Ontario?</summary>
-        <p>Basic First Aid (formerly Emergency First Aid) covers recognizing emergencies, calling for help, and providing care until EMS arrives, completable in as little as one day. Intermediate First Aid (formerly Standard First Aid) goes deeper into trauma, environmental emergencies, and sudden illness, and is what most Ontario employers need for WSIB compliance.</p>
+{%- for q in firstaid.faq %}
+      <details{% if loop.first %} open{% endif %}>
+        <summary>{{ q.question | e }}</summary>
+        {{ q.answer | safe }}
       </details>
-      <details>
-        <summary>We offer the First Aid Program in English only. What about French?</summary>
-        <p>We offer the First Aid Program in English only. To find a First Aid Program training provider that offers the full program in French, please visit the WSIB First Aid Program website.</p>
-      </details>
-      <details>
-        <summary>Which CPR level do I need?</summary>
-        <p>Level A covers adults only; Level C covers adults, children, and infants. Healthcare providers typically need CPR-BLS. If you’re not sure which one applies, EMT Canada can help match you to the right level for your employer, school, or licensing body.</p>
-      </details>
-      <details>
-        <summary>Should I choose Blended Learning or fully in-person?</summary>
-        <p>Blended Learning is our most popular option: complete theory online at your own pace, then attend a shorter in-person session to practice and demonstrate your skills. Fully in-person covers both theory and practice in one sitting with a paramedic instructor.</p>
-      </details>
+{%- endfor %}
     </div>
   </div>
 </section>

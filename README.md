@@ -66,6 +66,10 @@ Content the client edits lives in `src/_data/`:
 | `home.json` | Homepage | Homepage text, course list, numbers, clients |
 | `team.json` | Team | Homepage team strip and About page bios |
 | `site.json` | Contact details | Footer and homepage contact band |
+| `firstaid.json` | Course page: First Aid & CPR | First Aid page; course times also on the course finder and Basic-vs-Intermediate guide |
+| `preparamedicine.json` | Course page: Preparamedicine | Preparamedicine page; registration link also on the paramedic-school guide |
+| `advanced.json` | Course page: Advanced Courses | Advanced Courses page |
+| `providers.json` | Training providers | First Aid page provider list, Contact page table and the find-nearest tool |
 
 `.pages.yml` defines those screens. Editors sign in at app.pagescms.org (invited by email, no GitHub account needed). Saving commits to the repo and Vercel republishes within about a minute.
 

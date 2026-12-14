@@ -1,0 +1,35 @@
+[
+  {
+    "name": "Kitchener First Aid & CPR Training",
+    "street": "907 Frederick St Unit 7",
+    "city": "Kitchener",
+    "postal_code": "N2B 2B9",
+    "area": "Waterloo, Kitchener, Cambridge, Guelph and surrounding townships; province-wide industrial and remote-site training.",
+    "phone": "(705) 363-0819",
+    "website": "http://www.kitchenerfirstaid.com",
+    "latitude": 43.468,
+    "longitude": -80.458
+  },
+  {
+    "name": "Para CPR & First Aid",
+    "street": "5045 Orbitor Dr",
+    "city": "Mississauga",
+    "postal_code": "L4W 4Y4",
+    "area": "Greater Toronto and Hamilton Area, with travel available on request.",
+    "phone": "(647) 828-6993",
+    "website": "http://www.mississaugafirstaid.ca",
+    "latitude": 43.64,
+    "longitude": -79.621
+  },
+  {
+    "name": "Canada’s Premier Training",
+    "street": "178 Kingsview Blvd",
+    "city": "Toronto",
+    "postal_code": "M9R 1V5",
+    "area": "Province-wide service from a Toronto home base.",
+    "phone": "(416) 317-9211",
+    "website": "http://www.canadastraining.ca",
+    "latitude": 43.7,
+    "longitude": -79.556
+  }
+]

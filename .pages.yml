@@ -169,3 +169,238 @@ content:
       - name: footer_statement
         label: Footer tagline
         type: string
+
+  - name: firstaid
+    label: "Course page: First Aid & CPR"
+    type: file
+    path: src/_data/firstaid.json
+    fields:
+      - name: hero_lead
+        label: Intro under the page title
+        type: text
+      - name: basic
+        label: Basic First Aid
+        type: object
+        fields:
+          - name: summary
+            label: One-line summary (course list near the top)
+            type: text
+          - name: description
+            label: Course description
+            type: rich-text
+            options:
+              format: html
+          - name: online
+            label: "Blended: online part"
+            type: string
+            description: For example 3 to 5 hours. Updates every page that lists course times.
+          - name: blended_in_person
+            label: "Blended: in-person part"
+            type: string
+          - name: in_person
+            label: Fully in-person length
+            type: string
+      - name: intermediate
+        label: Intermediate First Aid
+        type: object
+        fields:
+          - name: summary
+            label: One-line summary (course list near the top)
+            type: text
+          - name: lead
+            label: Line under the heading
+            type: string
+          - name: description
+            label: Course description
+            type: rich-text
+            options:
+              format: html
+          - name: online
+            label: "Blended: online part"
+            type: string
+            description: Updates every page that lists course times.
+          - name: blended_in_person
+            label: "Blended: in-person part"
+            type: string
+          - name: in_person
+            label: Fully in-person length
+            type: string
+      - name: cpr
+        label: CPR & AED
+        type: object
+        fields:
+          - name: summary
+            label: One-line summary (course list near the top)
+            type: text
+          - name: intro
+            label: Section intro
+            type: text
+          - name: levels
+            label: CPR levels table
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: '{fields.level}'
+            fields:
+              - name: level
+                label: Level
+                type: string
+              - name: covers
+                label: Covers
+                type: string
+              - name: best_for
+                label: Best for
+                type: string
+      - name: faq
+        label: Questions and answers
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.question}'
+        fields:
+          - name: question
+            label: Question
+            type: string
+          - name: answer
+            label: Answer
+            type: rich-text
+            options:
+              format: html
+
+  - name: preparamedicine
+    label: "Course page: Preparamedicine"
+    type: file
+    path: src/_data/preparamedicine.json
+    fields:
+      - name: registration_url
+        label: Registration link
+        type: string
+        required: true
+        description: The partner page where people register. Used by every Register button on the site.
+        pattern:
+          regex: '^https?://'
+          message: Paste the full link, starting with https://
+      - name: hero_lead
+        label: Intro under the page title
+        type: text
+      - name: glance
+        label: At a glance
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.label}'
+        fields:
+          - name: label
+            label: Label
+            type: string
+          - name: value
+            label: Detail
+            type: text
+      - name: certifications
+        label: Certifications included
+        type: string
+        list: true
+      - name: testimonials
+        label: Testimonials
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.name}'
+        fields:
+          - name: quote
+            label: Quote
+            type: text
+          - name: name
+            label: Name and description
+            type: string
+            description: For example Rachel, Preparamedicine Program Participant
+      - name: faq
+        label: Questions and answers
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.question}'
+        fields:
+          - name: question
+            label: Question
+            type: string
+          - name: answer
+            label: Answer
+            type: rich-text
+            options:
+              format: html
+
+  - name: advanced
+    label: "Course page: Advanced Courses"
+    type: file
+    path: src/_data/advanced.json
+    fields:
+      - name: hero_lead
+        label: Intro under the page title
+        type: text
+      - name: afa_title
+        label: Advanced First Aid heading
+        type: string
+        description: For example Advanced First Aid, coming soon
+      - name: afa_text
+        label: Advanced First Aid text
+        type: text
+      - name: afa_button
+        label: Advanced First Aid button text
+        type: string
+      - name: wilderness_description
+        label: Wilderness First Aid description
+        type: rich-text
+        options:
+          format: html
+      - name: wilderness_for
+        label: Wilderness First Aid is ideal for
+        type: string
+        list: true
+
+  - name: providers
+    label: Training providers
+    type: file
+    path: src/_data/providers.json
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{fields.name}'
+    fields:
+      - name: name
+        label: Business name
+        type: string
+        required: true
+      - name: street
+        label: Street address
+        type: string
+      - name: city
+        label: Town or city
+        type: string
+      - name: postal_code
+        label: Postal code
+        type: string
+      - name: area
+        label: Area served
+        type: text
+      - name: phone
+        label: Phone
+        type: string
+        description: For example (705) 363-0819
+      - name: website
+        label: Website
+        type: string
+        description: Full link, starting with http:// or https://
+      - name: latitude
+        label: Latitude
+        type: number
+        description: For the find-nearest tool. In Google Maps, right-click the address and click the numbers at the top to copy them; the first number is latitude.
+      - name: longitude
+        label: Longitude
+        type: number
+        description: The second number from Google Maps (negative in Ontario).

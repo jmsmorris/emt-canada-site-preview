@@ -1,0 +1,33 @@
+{
+  "hero_lead": "WSIB-approved training for school, workplace and home, by paramedic instructors across Ontario.",
+  "basic": {
+    "summary": "Recognize emergencies, conduct an initial assessment, and provide care until EMS arrives.",
+    "description": "<p><strong>Formerly Emergency First Aid.</strong> Basic First Aid in Ontario equips individuals with the knowledge and practical skills needed to assist someone who has been injured or has become suddenly ill until emergency medical services arrive. Training emphasizes recognizing emergencies, conducting an initial assessment, activating the emergency response system, and providing appropriate care to help preserve life and reduce the risk of further harm.</p>",
+    "online": "3 to 5 hours",
+    "blended_in_person": "3.5 hours",
+    "in_person": "7 to 8 hours"
+  },
+  "intermediate": {
+    "summary": "The WSIB standard. A more in-depth program covering trauma, illness, and environmental emergencies for workplaces.",
+    "lead": "Formerly Standard First Aid, and the WSIB standard for Ontario workplaces.",
+    "description": "<p>Intermediate First Aid is a more in-depth workplace first aid program designed to prepare participants to manage a wide range of medical emergencies and traumatic injuries until emergency medical services assume care. The course combines theoretical knowledge with practical, hands-on skill development, emphasizing scene safety, casualty assessment, effective communication, and evidence-informed first aid interventions.</p><p>Participants learn to recognize and respond to conditions such as airway and breathing emergencies, circulatory problems, bleeding, shock, fractures, burns, environmental emergencies, and sudden medical illnesses. In Ontario, WSIB-approved Intermediate First Aid training meets provincial workplace first aid requirements.</p>",
+    "online": "7 to 8 hours",
+    "blended_in_person": "7 to 8 hours",
+    "in_person": "16 hours"
+  },
+  "cpr": {
+    "summary": "Choose your level: Level A, Level C, or CPR-BLS for healthcare providers. Bundled with first aid or stand-alone.",
+    "intro": "When registering for a first aid course, you will also select the appropriate level of CPR training. The level you choose should align with the requirements of your employer, educational institution, regulatory college, or professional licensing body.",
+    "levels": [
+      { "level": "Level A", "covers": "Adult only", "best_for": "General public, some workplaces" },
+      { "level": "Level C", "covers": "Adult, Child, Infant", "best_for": "Childcare, parents, schools" },
+      { "level": "CPR-BLS", "covers": "Healthcare provider standard", "best_for": "Healthcare providers, usually annual" }
+    ]
+  },
+  "faq": [
+    { "question": "What is the difference between Basic and Intermediate First Aid in Ontario?", "answer": "<p>Basic First Aid (formerly Emergency First Aid) covers recognizing emergencies, calling for help, and providing care until EMS arrives, completable in as little as one day. Intermediate First Aid (formerly Standard First Aid) goes deeper into trauma, environmental emergencies, and sudden illness, and is what most Ontario employers need for WSIB compliance.</p>" },
+    { "question": "We offer the First Aid Program in English only. What about French?", "answer": "<p>We offer the First Aid Program in English only. To find a First Aid Program training provider that offers the full program in French, please visit the WSIB First Aid Program website.</p>" },
+    { "question": "Which CPR level do I need?", "answer": "<p>Level A covers adults only; Level C covers adults, children, and infants. Healthcare providers typically need CPR-BLS. If you’re not sure which one applies, EMT Canada can help match you to the right level for your employer, school, or licensing body.</p>" },
+    { "question": "Should I choose Blended Learning or fully in-person?", "answer": "<p>Blended Learning is our most popular option: complete theory online at your own pace, then attend a shorter in-person session to practice and demonstrate your skills. Fully in-person covers both theory and practice in one sitting with a paramedic instructor.</p>" }
+  ]
+}

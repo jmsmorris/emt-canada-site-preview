@@ -1,0 +1,30 @@
+{
+  "registration_url": "https://www.kitchenerfirstaid.com/pages/winter-2024-pre-paramedicine",
+  "hero_lead": "EMT Canada is proud to offer this remarkable, interactive, and comprehensive preparatory program for individuals interested in pursuing a career in Paramedicine, Nursing, or Medical Sciences, including Medical School.",
+  "glance": [
+    { "label": "Length", "value": "150 hours" },
+    { "label": "Class size", "value": "Capped at 10 participants" },
+    { "label": "Certifications", "value": "Intermediate First Aid and CPR-BLS, AED, oxygen administration, Emergency Medical Responder (2020 NOCP), EMT-Basic, and a program attendance certificate" },
+    { "label": "For", "value": "Paramedic, nursing and medical school applicants, firefighters and industrial responders" },
+    { "label": "Track record", "value": "100% of graduates who went on to paramedic programs since 2020 completed them" },
+    { "label": "Register", "value": "Through Kitchener First Aid and CPR Training" },
+    { "label": "Note", "value": "A preparatory program: it does not qualify you to work as a paramedic" }
+  ],
+  "certifications": [
+    "Intermediate First Aid & CPR-BLS (formerly Standard First Aid)",
+    "Automated External Defibrillation",
+    "Oxygen Administration",
+    "Emergency Medical Responder (2020 NOCP, Paramedic Association of Canada)",
+    "Emergency Medical Technician (EMT-Basic)",
+    "Preparamedicine Program Attendance Certificate"
+  ],
+  "testimonials": [
+    { "quote": "An absolutely incredible learning experience with an amazing teacher!! Jeff is an engaging and entertaining teacher who uses his acting skills to put on the best realistic scenarios for training. He ensures everyone understands the content and explains the ‘why’ for everything we do so we understand the logic around first aid skills. I went into the pre-paramedicine program shy and with minimal skills and came out with confidence, a passion for paramedicine, and some great friends. By far the most valued and highest quality of first aid training I have ever received!", "name": "Rachel, Preparamedicine Program Participant" },
+    { "quote": "There are fast-food first aid training providers, and there are high end boutique oriented training providers. EMT Canada is definitely on the high end. I have taken courses from over 6 providers over the years (including National Lifesaving, St John’s Ambulance, and Red Cross certified providers) and the quality of the experience has varied enormously. EMT Canada’s training not only meets the same required WSIB standard but provides a level of training far superior to any other provider I have used. Instructor dedication to teaching is so high that time is always available to answer any and all questions even after a course is over. Ongoing support and continuous learning options make a course with EMT Canada not a stand-alone event, but an ongoing partnership.", "name": "Stephen, Preparamedicine Program Participant" }
+  ],
+  "faq": [
+    { "question": "Does this program let me work as a paramedic?", "answer": "<p>No. The Pre-Paramedicine Program is a preparatory course, not a stand-alone paramedic program. Completing it does not qualify you to work as a paramedic. It is designed to strengthen your application and prepare you for a college paramedic program.</p>" },
+    { "question": "What certifications does the program include?", "answer": "<p>Intermediate First Aid and CPR-BLS, Automated External Defibrillation, Oxygen Administration, Emergency Medical Responder (2020 NOCP), Emergency Medical Technician (EMT-Basic), and a Preparamedicine Program Attendance Certificate. All content is taught in full. Nothing is glossed over.</p>" },
+    { "question": "Can I take the program more than once?", "answer": "<p>Yes, and at no extra cost. If you complete the Pre-Paramedicine Program and want to take it again, or take any eligible EMT Canada course again, you never pay a second time. Review, refresh, and reinforce as many times as you need.</p>" }
+  ]
+}

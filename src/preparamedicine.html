@@ -36,9 +36,9 @@
   <div class="container grid">
     <div class="span-6 prep-hero__text">
       <h1 id="hero-title">Ontario&rsquo;s first paramedic preparatory program</h1>
-      <p class="lead">EMT Canada is proud to offer this remarkable, interactive, and comprehensive preparatory program for individuals interested in pursuing a career in Paramedicine, Nursing, or Medical Sciences, including Medical School.</p>
+      <p class="lead">{{ preparamedicine.hero_lead | e }}</p>
       <div class="actions">
-        <a class="btn" href="https://www.kitchenerfirstaid.com/pages/winter-2024-pre-paramedicine">Register with our partner</a>
+        <a class="btn" href="{{ preparamedicine.registration_url }}">Register with our partner</a>
         <a class="btn btn--quiet" href="#program">See what the program covers</a>
       </div>
     </div>
@@ -52,13 +52,9 @@
   <div class="container grid">
     <h2 class="span-4" id="glance-title">At a glance</h2>
     <dl class="facts start-5 span-8">
-        <div><dt>Length</dt><dd>150 hours</dd></div>
-        <div><dt>Class size</dt><dd>Capped at 10 participants</dd></div>
-        <div><dt>Certifications</dt><dd>Intermediate First Aid and CPR-BLS, AED, oxygen administration, Emergency Medical Responder (2020 NOCP), EMT-Basic, and a program attendance certificate</dd></div>
-        <div><dt>For</dt><dd>Paramedic, nursing and medical school applicants, firefighters and industrial responders</dd></div>
-        <div><dt>Track record</dt><dd>100% of graduates who went on to paramedic programs since 2020 completed them</dd></div>
-        <div><dt>Register</dt><dd>Through Kitchener First Aid and CPR Training</dd></div>
-        <div><dt>Note</dt><dd>A preparatory program: it does not qualify you to work as a paramedic</dd></div>
+{%- for f in preparamedicine.glance %}
+        <div><dt>{{ f.label | e }}</dt><dd>{{ f.value | e }}</dd></div>
+{%- endfor %}
     </dl>
   </div>
 </section>
@@ -99,7 +95,7 @@
         <p>Upgrade your emergency medical response skills to paramedic level alongside your existing certifications.</p>
       </li>
     </ul>
-    <p class="prep-who__link"><a class="textlink" href="https://www.kitchenerfirstaid.com/pages/winter-2024-pre-paramedicine">Connect with our local partner</a></p>
+    <p class="prep-who__link"><a class="textlink" href="{{ preparamedicine.registration_url }}">Connect with our local partner</a></p>
   </div>
 </section>
 
@@ -115,12 +111,9 @@
       <div><dt>What you walk away with</dt><dd>
         <p>We are proud to offer extra certifications for content that is included within the EMT Pre-Paramedicine Program. All of the content from each certification is taught in its entirety. Nothing is glossed over.</p>
         <ul class="prep-certs">
-          <li>Intermediate First Aid &amp; CPR-BLS (formerly Standard First Aid)</li>
-          <li>Automated External Defibrillation</li>
-          <li>Oxygen Administration</li>
-          <li>Emergency Medical Responder (2020 NOCP, Paramedic Association of Canada)</li>
-          <li>Emergency Medical Technician (EMT-Basic)</li>
-          <li>Preparamedicine Program Attendance Certificate</li>
+{%- for c in preparamedicine.certifications %}
+          <li>{{ c | e }}</li>
+{%- endfor %}
         </ul>
       </dd></div>
     </dl>
@@ -175,17 +168,15 @@
 <section class="section" aria-labelledby="reviews-title">
   <div class="container">
     <div class="head">
-      <h2 id="reviews-title">Two Preparamedicine participants, in their words</h2>
+      <h2 id="reviews-title">Preparamedicine participants, in their words</h2>
     </div>
     <div class="grid prep-reviews">
-      <blockquote class="span-6">
-        <p>An absolutely incredible learning experience with an amazing teacher!! Jeff is an engaging and entertaining teacher who uses his acting skills to put on the best realistic scenarios for training. He ensures everyone understands the content and explains the &lsquo;why&rsquo; for everything we do so we understand the logic around first aid skills. I went into the pre-paramedicine program shy and with minimal skills and came out with confidence, a passion for paramedicine, and some great friends. By far the most valued and highest quality of first aid training I have ever received!</p>
-        <footer>Rachel, Preparamedicine Program Participant</footer>
+{%- for t in preparamedicine.testimonials %}
+      <blockquote class="{{ 'start-7' if loop.index is even else 'span-6' }}">
+        <p>{{ t.quote | e }}</p>
+        <footer>{{ t.name | e }}</footer>
       </blockquote>
-      <blockquote class="start-7">
-        <p>There are fast-food first aid training providers, and there are high end boutique oriented training providers. EMT Canada is definitely on the high end. I have taken courses from over 6 providers over the years (including National Lifesaving, St John&rsquo;s Ambulance, and Red Cross certified providers) and the quality of the experience has varied enormously. EMT Canada&rsquo;s training not only meets the same required WSIB standard but provides a level of training far superior to any other provider I have used. Instructor dedication to teaching is so high that time is always available to answer any and all questions even after a course is over. Ongoing support and continuous learning options make a course with EMT Canada not a stand-alone event, but an ongoing partnership.</p>
-        <footer>Stephen, Preparamedicine Program Participant</footer>
-      </blockquote>
+{%- endfor %}
     </div>
   </div>
 </section>
@@ -195,24 +186,18 @@
     <div class="span-5 prep-register">
       <h2 id="register-title">Ready to register for Preparamedicine?</h2>
       <p>We are thrilled to partner with Kitchener First Aid and CPR Training to offer this unique, one-of-a-kind program. Use the link below to find further program details including tuition and upcoming course dates.</p>
-      <div class="actions"><a class="btn" href="https://www.kitchenerfirstaid.com/pages/winter-2024-pre-paramedicine">Register with our partner</a></div>
+      <div class="actions"><a class="btn" href="{{ preparamedicine.registration_url }}">Register with our partner</a></div>
       <p class="prep-ready"><a class="textlink" href="prepare-for-paramedic-school-ontario.html#ready">Not sure you’re ready? Take the six-question check</a></p>
     </div>
     <div class="start-7">
       <h3 class="prep-faq__title">About the program</h3>
       <div class="faq">
-        <details open>
-          <summary>Does this program let me work as a paramedic?</summary>
-          <p>No. The Pre-Paramedicine Program is a preparatory course, not a stand-alone paramedic program. Completing it does not qualify you to work as a paramedic. It is designed to strengthen your application and prepare you for a college paramedic program.</p>
+{%- for q in preparamedicine.faq %}
+        <details{% if loop.first %} open{% endif %}>
+          <summary>{{ q.question | e }}</summary>
+          {{ q.answer | safe }}
         </details>
-        <details>
-          <summary>What certifications does the program include?</summary>
-          <p>Intermediate First Aid and CPR-BLS, Automated External Defibrillation, Oxygen Administration, Emergency Medical Responder (2020 NOCP), Emergency Medical Technician (EMT-Basic), and a Preparamedicine Program Attendance Certificate. All content is taught in full. Nothing is glossed over.</p>
-        </details>
-        <details>
-          <summary>Can I take the program more than once?</summary>
-          <p>Yes, and at no extra cost. If you complete the Pre-Paramedicine Program and want to take it again, or take any eligible EMT Canada course again, you never pay a second time. Review, refresh, and reinforce as many times as you need.</p>
-        </details>
+{%- endfor %}
       </div>
     </div>
   </div>

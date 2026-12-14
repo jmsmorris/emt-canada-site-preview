@@ -30,7 +30,7 @@
   <div class="container grid">
     <div class="span-7">
       <h1 id="hero-title">Advanced and Professional First Aid Courses</h1>
-      <p class="lead">For first responders, medical professionals and anyone with a first aid foundation who wants to go further: into remote-setting care, paramedic-level preparation, and advanced clinical skills.</p>
+      <p class="lead">{{ advanced.hero_lead | e }}</p>
       <div class="actions">
         <a class="btn" href="contact.html">Contact Us</a>
         <a class="btn btn--quiet" href="basic-courses.html">View Basic Courses</a>
@@ -45,9 +45,9 @@
       <img src="images/spinal-board.jpg" width="1024" height="576" alt="Two instructors in masks and gloves hold a casualty’s head still and bring a yellow spine board to a man lying on the floor" fetchpriority="high" sizes="(min-width: 60rem) 52vw, 100vw">
     </figure>
     <div class="start-8 split__text">
-      <h2 id="afa-title">Advanced First Aid, coming soon</h2>
-      <p>Our next-level program for first responders and medical professionals is in development. We’d rather take the time to build it properly than rush it out the door. Join the waitlist and we’ll reach out the moment registration opens.</p>
-      <div class="actions"><a class="btn btn--quiet" href="contact.html">Join the Waitlist</a></div>
+      <h2 id="afa-title">{{ advanced.afa_title | e }}</h2>
+      <p>{{ advanced.afa_text | e }}</p>
+      <div class="actions"><a class="btn btn--quiet" href="contact.html">{{ advanced.afa_button | e }}</a></div>
     </div>
   </div>
 </section>
@@ -72,17 +72,15 @@
     <div class="grid wild-head">
       <h2 id="wild-title" class="span-5">Wilderness First Aid</h2>
       <div class="start-7 prose">
-        <p>The Basic Wilderness First Aid course is designed for anyone who may have to render care to an ill or injured casualty in a rural or wilderness setting. EMT instructors will teach you all that you need to know about the basics of packaging and transporting injured patients, as well as managing life and limb threats in remote environments.</p>
+        {{ advanced.wilderness_description | safe }}
         <p><a class="textlink" href="contact.html">Ask about Wilderness First Aid</a></p>
       </div>
     </div>
     <h3 class="wild-for">Ideal for</h3>
     <ul class="names">
-      <li>Outdoor educators</li>
-      <li>Canoe and hiking guides</li>
-      <li>Remote-site workers</li>
-      <li>Hunters and anglers</li>
-      <li>Anyone who spends serious time outside cell service</li>
+{%- for w in advanced.wilderness_for %}
+      <li>{{ w | e }}</li>
+{%- endfor %}
     </ul>
   </div>
 </section>
