@@ -1,22 +1,58 @@
 {
-  "hero_title": "First aid taught by working paramedics",
+  "hero_title": "First aid taught by working field paramedics",
   "hero_lead": "WSIB-approved first aid and CPR courses across Ontario.",
   "courses_title": "From one-day CPR to paramedic prep",
   "courses_lead": "Every course is built and taught by paramedics, flight medics and ER nurses.",
   "courses": [
-    { "name": "Basic First Aid & CPR", "description": "For school, workplace and home. WSIB-approved, done in as little as a day.", "link": "basic-courses.html" },
-    { "name": "Intermediate First Aid", "description": "The deeper workplace program, adding trauma and environmental emergencies.", "link": "basic-courses.html#intermediate" },
-    { "name": "Advanced Courses", "description": "For first responders and medical professionals, including wilderness first aid.", "link": "advanced-courses.html" },
-    { "name": "Preparamedicine", "description": "Ontario’s first intensive prep program for paramedic, nursing and medical students.", "link": "preparamedicine.html" },
-    { "name": "Corporate Training", "description": "On-site programs for workplace groups, industry and field crews.", "link": "corporate-training.html" },
-    { "name": "Teach Our Courses", "description": "Become an authorized provider and run EMT Canada programs yourself.", "link": "become-a-provider.html" }
+    {
+      "name": "Basic First Aid & CPR",
+      "description": "For school, workplace and home. WSIB-approved, done in as little as a day.",
+      "link": "basic-courses.html"
+    },
+    {
+      "name": "Intermediate First Aid",
+      "description": "The deeper workplace program, adding trauma and environmental emergencies.",
+      "link": "basic-courses.html#intermediate"
+    },
+    {
+      "name": "Advanced Courses",
+      "description": "For first responders and medical professionals, including wilderness first aid.",
+      "link": "advanced-courses.html"
+    },
+    {
+      "name": "Preparamedicine",
+      "description": "Ontario’s first intensive prep program for paramedic, nursing and medical students.",
+      "link": "preparamedicine.html"
+    },
+    {
+      "name": "Corporate Training",
+      "description": "On-site programs for workplace groups, industry and field crews.",
+      "link": "corporate-training.html"
+    },
+    {
+      "name": "Teach Our Courses",
+      "description": "Become an authorized provider and run EMT Canada programs yourself.",
+      "link": "become-a-provider.html"
+    }
   ],
   "record_title": "Thirty years of Ontario classrooms",
   "stats": [
-    { "figure": "50,000+", "label": "certified learners" },
-    { "figure": "30+", "label": "years training Ontario" },
-    { "figure": "100%", "label": "of Preparamedicine grads who went on to paramedic school since 2020 completed it" },
-    { "figure": "WSIB", "label": "Ontario approved first aid training provider" }
+    {
+      "figure": "50,000+",
+      "label": "certified learners"
+    },
+    {
+      "figure": "30+",
+      "label": "years training Ontario"
+    },
+    {
+      "figure": "100%",
+      "label": "of Preparamedicine grads who went on to paramedic school since 2020 completed it"
+    },
+    {
+      "figure": "WSIB",
+      "label": "Ontario approved first aid training provider"
+    }
   ],
   "clients_title": "Who trains with us",
   "clients_lead": "Universities, school boards, parks and field crews across the province.",
