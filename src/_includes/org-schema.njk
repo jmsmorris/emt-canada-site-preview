@@ -1,0 +1,6 @@
+{#- The organization, once, for every page. Its @id lets course, guide and location
+    markup point back to it. sameAs lists the profiles from the footer menus screen,
+    and the affiliate locations are named so search engines can tie them to the brand. -#}
+<script type="application/ld+json">
+{{ { site: site, menus: menus, providers: providers } | orgSchema | safe }}
+</script>

@@ -12,11 +12,9 @@
 <meta property="og:description" content="{{ meta.description | e }}">
 <meta property="og:image" content="https://www.emtcanada.ca/emt-canada-logo.png">
 <link rel="icon" type="image/png" href="emt-canada-logo.png">
+{% include "org-schema.njk" %}
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"EducationalOrganization","name":"EMT Canada (Emergency Medical Training Canada Inc.)","alternateName":"EMT Canada","url":"https://www.emtcanada.ca/","logo":"https://www.emtcanada.ca/emt-canada-logo.png","description":"Ontario-wide network of WSIB-approved First Aid, CPR/AED, and Pre-Paramedicine training delivered by working paramedics, nurses, and physicians.","address":{"@type":"PostalAddress","streetAddress":"116 Reiner Cres","addressLocality":"Wellesley","addressRegion":"ON","postalCode":"N0B 2T0","addressCountry":"CA"},"telephone":"+1-705-363-0819","areaServed":{"@type":"State","name":"Ontario"}}
-</script>
-<script type="application/ld+json">
-[{"@context": "https://schema.org", "@type": "Course", "name": "Basic First Aid & CPR", "description": "WSIB-recognized Basic First Aid and CPR/AED training for workplaces, schools, and individuals across Ontario, taught by working paramedics.", "provider": {"@type": "EducationalOrganization", "name": "EMT Canada", "sameAs": "https://www.emtcanada.ca/"}}, {"@context": "https://schema.org", "@type": "Course", "name": "Intermediate First Aid & CPR", "description": "WSIB-approved Intermediate First Aid covering trauma, illness, and environmental emergencies for Ontario workplaces, taught by working paramedics.", "provider": {"@type": "EducationalOrganization", "name": "EMT Canada", "sameAs": "https://www.emtcanada.ca/"}}, {{ firstaid.faq | faqSchema | safe }}]
+[{{ { name: "Basic First Aid", alternateName: "Emergency First Aid", description: "WSIB-approved Basic First Aid (formerly Emergency First Aid) and CPR/AED for workplaces, schools and individuals across Ontario, taught by working paramedics.", path: "basic-courses", duration: "PT8H" } | courseSchema(providers) | safe }}, {{ firstaid.faq | faqSchema | safe }}]
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -67,7 +65,7 @@
     </div>
     <ul class="index">
       <li><a href="#basic"><span class="index__name">Basic First Aid</span><span class="index__for">{{ firstaid.basic.summary | e }}</span><svg class="index__go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
-      <li><a href="#intermediate"><span class="index__name">Intermediate First Aid</span><span class="index__for">{{ firstaid.intermediate.summary | e }}</span><svg class="index__go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li><a href="intermediate-first-aid.html"><span class="index__name">Intermediate First Aid</span><span class="index__for">{{ firstaid.intermediate.summary | e }}</span><svg class="index__go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
       <li><a href="#cpr"><span class="index__name">CPR &amp; AED</span><span class="index__for">{{ firstaid.cpr.summary | e }}</span><svg class="index__go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
     </ul>
   </div>
@@ -94,7 +92,7 @@
           <thead><tr><th scope="col">Course</th><th scope="col">Blended Learning, online</th><th scope="col">Blended Learning, in-person</th><th scope="col">Fully In-Person</th></tr></thead>
           <tbody>
             <tr><td><a class="textlink" href="#basic">Basic First Aid</a></td><td>{{ firstaid.basic.online }} (self-paced)</td><td>{{ firstaid.basic.blended_in_person }}</td><td>{{ firstaid.basic.in_person }}</td></tr>
-            <tr><td><a class="textlink" href="#intermediate">Intermediate First Aid</a></td><td>{{ firstaid.intermediate.online }} (self-paced)</td><td>{{ firstaid.intermediate.blended_in_person }}</td><td>{{ firstaid.intermediate.in_person }}</td></tr>
+            <tr><td><a class="textlink" href="intermediate-first-aid.html">Intermediate First Aid</a></td><td>{{ firstaid.intermediate.online }} (self-paced)</td><td>{{ firstaid.intermediate.blended_in_person }}</td><td>{{ firstaid.intermediate.in_person }}</td></tr>
           </tbody>
         </table>
       </div>
@@ -129,7 +127,8 @@
     </div>
     <div class="start-7 course__text">
       <div class="prose">
-        {{ firstaid.intermediate.description | safe }}
+        <p>{{ firstaid.intermediate.summary | e }}</p>
+        <p><a class="textlink" href="intermediate-first-aid.html">Everything the Intermediate course covers</a></p>
       <p class="tool-links">Booking for a workplace? <a class="textlink" href="coverage-planner.html">Check every shift with the coverage planner</a>. Already certified? <a class="textlink" href="first-aid-certificate-expiry-ontario.html#calculator">See when yours expires</a>.</p>
       </div>
       <dl class="facts">
@@ -180,6 +179,7 @@
 {%- for p in providers %}
       <li>
         <h3>{{ p.name | e }}</h3>
+        <p><a class="textlink" href="{{ p | areaSlug }}.html">Courses in {{ p.city | e }}</a></p>
         <p class="providers__addr">{{ p.street }}, {{ p.city }}, ON {{ p.postal_code }}</p>
         <p>{{ p.area | e }}</p>
         <p class="providers__contact"><strong>{{ p.phone }}</strong>{% if p.website %}<br><a class="textlink" href="{{ p.website }}">{{ p.website | hostname }}</a>{% endif %}</p>

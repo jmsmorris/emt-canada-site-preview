@@ -10,7 +10,8 @@
     <h1 class="span-7" id="hero-title">{{ g.title | e }}</h1>
     <div class="start-8">
       <p class="lead">{{ g.lead | e }}</p>
-      <p class="byline">EMT Canada guide, checked against official sources on <time datetime="{{ g.checked }}">{{ g.checked | longDate }}</time>.</p>
+{%- set who = team | teamMember(g.author) %}
+      <p class="byline">{% if g.author %}By {% if who %}<a class="textlink" href="about.html#{{ who.name | slugify }}-title">{{ who.name | e }}</a>, {{ who.role | e }}{% else %}{{ g.author | e }}{% endif %}, EMT Canada. Checked{% else %}EMT Canada guide, checked{% endif %} against official sources on <time datetime="{{ g.checked }}">{{ g.checked | longDate }}</time>.</p>
     </div>
   </div>
 </section>

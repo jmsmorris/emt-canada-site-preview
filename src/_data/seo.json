@@ -66,5 +66,9 @@
   "wsib-first-aid-requirements-ontario": {
     "title": "WSIB First Aid Requirements in Ontario (2026 Update) | EMT Canada",
     "description": "Ontario workplace first aid rules after the June 22, 2026 WSIB update: who needs Basic or Intermediate First Aid, course lengths, renamed certificates, and who pays."
+  },
+  "intermediate-first-aid": {
+    "title": "Intermediate First Aid Courses in Ontario | EMT Canada",
+    "description": "WSIB-approved Intermediate First Aid (formerly Standard First Aid) for Ontario workplaces and child care. Blended or 16 hours in person with paramedic instructors. Book with a provider near you."
   }
 }

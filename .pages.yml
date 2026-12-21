@@ -86,7 +86,7 @@ content:
             options:
               values:
                 - { value: basic-courses.html, label: First Aid & CPR }
-                - { value: basic-courses.html#intermediate, label: First Aid & CPR (Intermediate section) }
+                - { value: intermediate-first-aid.html, label: Intermediate First Aid }
                 - { value: advanced-courses.html, label: Advanced Courses }
                 - { value: preparamedicine.html, label: Preparamedicine }
                 - { value: corporate-training.html, label: Corporate Training }
@@ -606,6 +606,18 @@ content:
             label: "Description in search results"
             type: text
             description: "Aim for 120 to 160 characters."
+      - name: intermediate-first-aid
+        label: "Intermediate First Aid"
+        type: object
+        fields:
+          - name: title
+            label: "Title in search results and browser tabs"
+            type: string
+            description: "Aim for under 60 characters."
+          - name: description
+            label: "Description in search results"
+            type: text
+            description: "Aim for 120 to 160 characters."
       - name: advanced-courses
         label: "Advanced Courses"
         type: object
@@ -802,6 +814,10 @@ content:
         label: "Date checked against official sources"
         type: date
         description: "Update this whenever you re-check the rules."
+      - name: author
+        label: "Written or reviewed by"
+        type: string
+        description: "The instructor who stands behind this guide, spelled exactly as on the Team screen (for example Jeff Frenette). Their role and a link to their bio are added for you. Leave empty to sign it as EMT Canada."
       - name: list_name
         label: "Name in guide lists"
         type: string

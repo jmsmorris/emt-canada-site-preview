@@ -1,0 +1,136 @@
+---
+pagination:
+  data: providers
+  size: 1
+  alias: p
+permalink: "{{ p | areaSlug }}.html"
+---
+{#- One page per provider location, built from the Training providers screen.
+    Everything here comes from that screen, the course times and the towns list,
+    so a new provider gets its own page as soon as it is added. -#}
+{%- set slug = p | areaSlug -%}
+{%- set title = "First Aid Courses in " + p.city + " | EMT Canada" -%}
+{%- set description = "WSIB-approved Basic and Intermediate First Aid and CPR in " + p.city + ", taught by paramedic instructors at " + p.name + ", " + p.street + ". Blended or fully in person." -%}
+{%- set nearby = towns | townsServed(p, providers) -%}
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ title | e }}</title>
+<meta name="description" content="{{ description | e }}">
+<link rel="canonical" href="https://www.emtcanada.ca/{{ slug }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="EMT Canada">
+<meta property="og:title" content="{{ title | e }}">
+<meta property="og:description" content="{{ description | e }}">
+<meta property="og:image" content="https://www.emtcanada.ca/emt-canada-logo.png">
+<link rel="icon" type="image/png" href="emt-canada-logo.png">
+{% include "org-schema.njk" %}
+<script type="application/ld+json">
+{{ p | placeSchema | safe }}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@87.5..100,400;87.5..100,600;87.5..100,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="pages/basic-courses.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+{% include "header.njk" %}
+<main id="main">
+
+<section class="hero-banner" aria-labelledby="hero-title">
+  <div class="container grid">
+    <h1 id="hero-title" class="span-7">First aid courses in {{ p.city | e }}</h1>
+    <div class="start-8">
+      <p class="lead">WSIB-approved Basic and Intermediate First Aid and CPR, taught by paramedic instructors at {{ p.name | e }}.</p>
+      <div class="actions"><a class="btn" href="#courses">Book a course</a><a class="btn btn--quiet" href="tel:{{ p.phone | digits }}">Call {{ p.phone }}</a></div>
+    </div>
+  </div>
+</section>
+
+{% include "trust.njk" %}
+
+<section class="section section--s glance" aria-labelledby="where-title">
+  <div class="container grid">
+    <h2 class="span-4" id="where-title">Where and who</h2>
+    <dl class="facts start-5 span-8">
+        <div><dt>Provider</dt><dd>{{ p.name | e }}, an EMT Canada affiliate training provider</dd></div>
+        <div><dt>Address</dt><dd>{{ p.street }}, {{ p.city }}, ON {{ p.postal_code }}. <a class="textlink" href="https://www.google.com/maps/search/?api=1&amp;query={{ (p.name + ', ' + p.street + ', ' + p.city + ', ON ' + p.postal_code) | urlencode }}">Directions</a></dd></div>
+        <div><dt>Phone</dt><dd><a class="textlink" href="tel:{{ p.phone | digits }}">{{ p.phone }}</a></dd></div>
+{%- if p.website %}
+        <div><dt>Website</dt><dd><a class="textlink" href="{{ p.website }}">{{ p.website | hostname }}</a></dd></div>
+{%- endif %}
+{%- if p.area %}
+        <div><dt>Area served</dt><dd>{{ p.area | e }}</dd></div>
+{%- endif %}
+    </dl>
+  </div>
+</section>
+
+<section class="section" id="courses" aria-labelledby="courses-title">
+  <div class="container">
+    <div class="head">
+      <h2 id="courses-title">Courses in {{ p.city | e }}</h2>
+      <p class="lead">Book directly with {{ p.name | e }}. Dates and prices are on their booking pages.</p>
+    </div>
+    <div class="table-wrap">
+      <table class="plain area-courses">
+        <thead><tr><th scope="col">Course</th><th scope="col">Blended Learning</th><th scope="col">Fully In-Person</th><th scope="col"><span class="visually-hidden">Book</span></th></tr></thead>
+        <tbody>
+{%- set rows = [
+  { key: "basic", name: "Basic First Aid", page: "basic-courses.html#basic", times: firstaid.basic },
+  { key: "intermediate", name: "Intermediate First Aid", page: "intermediate-first-aid.html", times: firstaid.intermediate },
+  { key: "cpr", name: "CPR & AED", page: "basic-courses.html#cpr", times: null }
+] %}
+{%- for r in rows %}
+{%- set direct = p.booking and p.booking[r.key] %}
+{%- set url = direct or p.website %}
+          <tr>
+            <th scope="row"><a class="textlink" href="{{ r.page }}">{{ r.name }}</a></th>
+{%- if r.times %}
+            <td data-label="Blended Learning">{{ r.times.online }} online, then {{ r.times.blended_in_person }} in person</td>
+            <td data-label="Fully In-Person">{{ r.times.in_person }}</td>
+{%- else %}
+            <td colspan="2" data-label="Levels">Level A, Level C or BLS, with first aid or on its own</td>
+{%- endif %}
+            <td>{% if url %}<a class="btn btn--quiet" href="{{ url }}" data-track="Book with provider" data-provider="{{ p.name | e }}" data-course="{{ r.name }}">{{ "See dates and book" if direct else "Book on their website" }}<span class="visually-hidden">, {{ r.name }}</span></a>{% else %}<a class="textlink" href="#request" data-seat="{{ r.name }}">Request a seat</a>{% endif %}</td>
+          </tr>
+{%- endfor %}
+        </tbody>
+      </table>
+    </div>
+    <p class="tool-links">Not sure which one? <a class="textlink" href="course-finder.html">Answer two questions</a>. Training a team on site? <a class="textlink" href="corporate-training.html#contact">Get a group quote</a>.</p>
+  </div>
+</section>
+
+{%- if nearby.length %}
+<section class="section section--well" id="nearby" aria-labelledby="nearby-title">
+  <div class="container grid">
+    <div class="head span-5">
+      <h2 id="nearby-title">Closest location for</h2>
+      <p class="lead">Of our locations, {{ p.city | e }} is the nearest for these towns.</p>
+    </div>
+    <ul class="names start-7">
+{%- for t in nearby %}
+      <li>{{ t | e }}</li>
+{%- endfor %}
+    </ul>
+  </div>
+</section>
+{%- endif %}
+
+{%- set skipLocation = p.name %}{% set locationsTitle = "Other locations" %}
+{% include "locations.njk" %}
+
+{%- set seatCourse = "" %}{% set seatPlain = false %}
+{% include "request-seat.njk" %}
+
+</main>
+{%- set bar = { label: "Book a course", href: "#courses" } %}
+{% include "action-bar.njk" %}
+{% include "footer.njk" %}
+<script src="site.js" defer></script>
+</body>
+</html>

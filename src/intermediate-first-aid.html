@@ -1,0 +1,116 @@
+{%- set meta = seo[page.fileSlug] -%}
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ meta.title | e }}</title>
+<meta name="description" content="{{ meta.description | e }}">
+<link rel="canonical" href="https://www.emtcanada.ca/intermediate-first-aid">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="EMT Canada">
+<meta property="og:title" content="{{ meta.title | e }}">
+<meta property="og:description" content="{{ meta.description | e }}">
+<meta property="og:image" content="https://www.emtcanada.ca/emt-canada-logo.png">
+<link rel="icon" type="image/png" href="emt-canada-logo.png">
+{% include "org-schema.njk" %}
+<script type="application/ld+json">
+{{ { name: "Intermediate First Aid", alternateName: "Standard First Aid", description: "WSIB-approved Intermediate First Aid (formerly Standard First Aid) for Ontario workplaces and child care, covering trauma, illness and environmental emergencies. Taught by paramedic instructors, blended or fully in person.", path: "intermediate-first-aid", duration: "PT16H" } | courseSchema(providers) | safe }}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@87.5..100,400;87.5..100,600;87.5..100,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="pages/basic-courses.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+{% include "header.njk" %}
+<main id="main">
+
+<section class="hero-banner" aria-labelledby="hero-title">
+  <div class="container grid">
+    <h1 id="hero-title" class="span-7">Intermediate First Aid in Ontario</h1>
+    <div class="start-8">
+      <p class="lead">{{ firstaid.intermediate.lead | e }} Taught by paramedic instructors, blended or fully in person.</p>
+      <div class="actions"><a class="btn" href="#book-intermediate">Book a course</a></div>
+    </div>
+  </div>
+</section>
+
+{% include "trust.njk" %}
+
+<section class="section section--s glance" aria-labelledby="glance-title">
+  <div class="container grid">
+    <h2 class="span-4" id="glance-title">At a glance</h2>
+    <dl class="facts start-5 span-8">
+        <div><dt>Also called</dt><dd>Standard First Aid, its name until June 22, 2026</dd></div>
+        <div><dt>Who needs it</dt><dd>At least one person on every Ontario shift of 6 or more, and child care staff counted toward ratios. <a class="textlink" href="wsib-first-aid-requirements-ontario.html">WSIB rules explained</a></dd></div>
+        <div><dt>Blended Learning</dt><dd>{{ firstaid.intermediate.online }} online at your own pace, then {{ firstaid.intermediate.blended_in_person }} in person</dd></div>
+        <div><dt>Fully In-Person</dt><dd>{{ firstaid.intermediate.in_person }}</dd></div>
+        <div><dt>CPR</dt><dd>Chosen when you register: Level A, Level C or BLS. Child care needs Level C. <a class="textlink" href="basic-courses.html#cpr">Compare CPR levels</a></dd></div>
+        <div><dt>Certificate</dt><dd>Generally valid for 3 years, and can be recertified once before it expires. <a class="textlink" href="first-aid-certificate-expiry-ontario.html#calculator">See when yours expires</a></dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="section" id="course" aria-labelledby="course-title">
+  <div class="container grid course">
+    <div class="head span-5">
+      <h2 id="course-title">What the course covers</h2>
+    </div>
+    <div class="start-7 course__text">
+      <div class="prose">
+        {{ firstaid.intermediate.description | safe }}
+      </div>
+{%- set bookCourse = "intermediate" %}{% set bookName = "Intermediate First Aid" %}{% set bookFallback = true %}
+{% include "book-with.njk" %}
+    </div>
+  </div>
+</section>
+
+<section class="section section--well" id="delivery" aria-labelledby="delivery-title">
+  <div class="container">
+    <div class="head">
+      <h2 id="delivery-title">Two ways to take it</h2>
+    </div>
+    <div class="grid delivery">
+      <div class="span-6">
+        <h3>Blended Learning</h3>
+        <p><strong>Our most popular option.</strong> Theory online at your own pace, about {{ firstaid.intermediate.online }}, then {{ firstaid.intermediate.blended_in_person }} in person with a paramedic instructor to practise and show your skills.</p>
+      </div>
+      <div class="start-7">
+        <h3>Fully In-Person</h3>
+        <p>Theory and practice together in the classroom, {{ firstaid.intermediate.in_person }} with one of our paramedic instructors.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="who" aria-labelledby="who-title">
+  <div class="container grid">
+    <div class="head span-5">
+      <h2 id="who-title">Is Intermediate the right one?</h2>
+    </div>
+    <div class="start-7 course__text">
+      <ul class="index">
+        <li><a href="basic-vs-intermediate-first-aid.html"><span class="index__name">Basic or Intermediate?</span><span class="index__for">The difference in hours, content and who needs which.</span><svg class="index__go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+        <li><a href="childcare-first-aid-requirements-ontario.html"><span class="index__name">Child care staff</span><span class="index__for">Who needs what under Ontario’s child care regulation.</span><svg class="index__go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+        <li><a href="coverage-planner.html"><span class="index__name">Whole workplaces</span><span class="index__for">Check every shift with the coverage planner.</span><svg class="index__go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      </ul>
+      <p class="tool-links">Training a team on site? <a class="textlink" href="corporate-training.html#contact">Get a group quote</a>.</p>
+    </div>
+  </div>
+</section>
+
+{% include "locations.njk" %}
+
+{%- set seatCourse = "Intermediate First Aid" %}{% set seatPlain = false %}
+{% include "request-seat.njk" %}
+
+</main>
+{%- set bar = { label: "Book a course", href: "#book-intermediate" } %}
+{% include "action-bar.njk" %}
+{% include "footer.njk" %}
+<script src="site.js" defer></script>
+</body>
+</html>
