@@ -74,7 +74,7 @@
       <h2 id="wild-title" class="span-5">Wilderness First Aid</h2>
       <div class="start-7 prose">
         {{ advanced.wilderness_description | safe }}
-        <p><a class="textlink" href="contact.html">Ask about Wilderness First Aid</a></p>
+        <p><a class="textlink" href="#request" data-seat="Wilderness First Aid">Ask about Wilderness First Aid</a></p>
       </div>
     </div>
     <h3 class="wild-for">Ideal for</h3>
@@ -83,8 +83,13 @@
       <li>{{ w | e }}</li>
 {%- endfor %}
     </ul>
+{%- set bookCourse = "wilderness" %}{% set bookName = "Wilderness First Aid" %}{% set bookFallback = false %}
+{% include "book-with.njk" %}
   </div>
 </section>
+
+{%- set seatCourse = "Wilderness First Aid" %}{% set seatPlain = true %}
+{% include "request-seat.njk" %}
 
 <section class="section" aria-labelledby="help-title">
   <div class="container grid help">
@@ -104,6 +109,8 @@
 </section>
 
 </main>
+{%- set bar = { label: "Request a seat", href: "#request" } %}
+{% include "action-bar.njk" %}
 {% include "footer.njk" %}
 <script src="site.js" defer></script>
 </body>

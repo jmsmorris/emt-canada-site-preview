@@ -39,7 +39,18 @@
   </div>
 </section>
 
-<section class="section" id="courses" aria-labelledby="courses-title">
+<section class="section section--s start" aria-labelledby="start-title">
+  <div class="container">
+    <h2 class="start__title" id="start-title">{{ home.start_title | e }}</h2>
+    <ul class="doors">
+{%- for d in home.doors %}
+      <li><a href="{{ d.link | e }}" data-track="Start: {{ d.title | e }}"><span class="doors__title">{{ d.title | e }}</span><span class="doors__text">{{ d.text | e }}</span><span class="doors__go">{{ d.link_label | e }}</span></a></li>
+{%- endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="section section--flush-top" id="courses" aria-labelledby="courses-title">
   <div class="container">
     <div class="head">
       <h2 id="courses-title">{{ home.courses_title | e }}</h2>
@@ -132,6 +143,8 @@
 </section>
 
 </main>
+{%- set bar = { label: "Find your course", href: "course-finder.html" } %}
+{% include "action-bar.njk" %}
 {% include "footer.njk" %}
 <script src="site.js" defer></script>
 </body>

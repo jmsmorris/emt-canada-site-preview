@@ -1,0 +1,19 @@
+{#- Booking links for one course. Set before including:
+    bookCourse   basic, intermediate, cpr or wilderness
+    bookName     the course name visitors see, such as "Basic First Aid"
+    bookFallback true to use a provider's website when it has no link for this course -#}
+{%- set rows = providers | bookingRows(bookCourse, bookFallback) %}
+<div class="book" id="book-{{ bookCourse }}">
+  <h3 class="book__title">Book {{ bookName }} near you</h3>
+{%- if rows.length %}
+  <ul class="book__list">
+{%- for r in rows %}
+    <li>
+      <p class="book__where"><strong>{{ r.city | e }}</strong> {{ r.name | e }}</p>
+      <a class="btn btn--quiet" href="{{ r.url | e }}" data-track="Book with provider" data-provider="{{ r.name | e }}" data-course="{{ bookName | e }}">{{ "See dates and book" if r.direct else "Book on their website" }}<span class="visually-hidden">, {{ r.name | e }}</span></a>
+    </li>
+{%- endfor %}
+  </ul>
+{%- endif %}
+  <p class="book__else">{% if rows.length %}Not near any of these, or want us to find a date?{% else %}Our providers book {{ bookName }} by request.{% endif %} <a class="textlink" href="#request" data-seat="{{ bookName | e }}">Request a seat</a></p>
+</div>

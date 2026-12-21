@@ -34,7 +34,7 @@
     <h1 id="hero-title" class="span-7">Basic First Aid &amp; CPR Courses</h1>
     <div class="start-8">
       <p class="lead">{{ firstaid.hero_lead | e }}</p>
-      <div class="actions"><a class="btn" href="contact.html">Find Your Local Provider</a></div>
+      <div class="actions"><a class="btn" href="#courses">Book a course</a></div>
     </div>
   </div>
   <div class="container hero-banner__photo">
@@ -43,6 +43,8 @@
     </figure>
   </div>
 </section>
+
+{% include "trust.njk" %}
 
 <section class="section section--s glance" aria-labelledby="glance-title">
   <div class="container grid">
@@ -53,7 +55,7 @@
         <div><dt>Intermediate First Aid</dt><dd>{{ firstaid.intermediate.online }} online, then {{ firstaid.intermediate.blended_in_person }} in person; or {{ firstaid.intermediate.in_person }} fully in person</dd></div>
         <div><dt>Which one</dt><dd>Basic for workplaces with 5 or fewer people per shift; Intermediate for 6 or more, and for Ontario child care staff. <a class="textlink" href="course-finder.html">Course finder</a></dd></div>
         <div><dt>Taught by</dt><dd>Paramedic instructors, through local training providers across Ontario</dd></div>
-        <div><dt>Book</dt><dd>Through a local provider: <a class="textlink" href="contact.html#providers">see providers</a></dd></div>
+        <div><dt>Book</dt><dd>Directly with a local provider: <a class="textlink" href="#book-basic">Basic</a>, <a class="textlink" href="#book-intermediate">Intermediate</a> or <a class="textlink" href="#book-cpr">CPR</a></dd></div>
     </dl>
   </div>
 </section>
@@ -110,7 +112,8 @@
         <div><dt>Blended Learning, in-person</dt><dd>{{ firstaid.basic.blended_in_person }}</dd></div>
         <div><dt>Fully In-Person</dt><dd>{{ firstaid.basic.in_person }}</dd></div>
       </dl>
-      <div class="actions"><a class="btn" href="contact.html">Find Your Local Provider</a></div>
+{%- set bookCourse = "basic" %}{% set bookName = "Basic First Aid" %}{% set bookFallback = true %}
+{% include "book-with.njk" %}
     </div>
     <figure class="photo photo--landscape start-7" data-slot="basic" data-alt="Two instructors practising airway and assessment on a manikin">
       <img src="images/manikin-practice.jpg" width="1024" height="768" alt="Two men in scrubs practise on a full-body manikin, one tilting the head to open the airway while the other places a hand on the chest" loading="lazy" sizes="(min-width: 60rem) 45vw, 100vw">
@@ -134,7 +137,8 @@
         <div><dt>Blended Learning, in-person</dt><dd>{{ firstaid.intermediate.blended_in_person }}</dd></div>
         <div><dt>Fully In-Person</dt><dd>{{ firstaid.intermediate.in_person }}</dd></div>
       </dl>
-      <div class="actions"><a class="btn" href="contact.html">Find Your Local Provider</a></div>
+{%- set bookCourse = "intermediate" %}{% set bookName = "Intermediate First Aid" %}{% set bookFallback = true %}
+{% include "book-with.njk" %}
     </div>
   </div>
 </section>
@@ -156,8 +160,9 @@
           </tbody>
         </table>
       </div>
+{%- set bookCourse = "cpr" %}{% set bookName = "CPR & AED" %}{% set bookFallback = true %}
+{% include "book-with.njk" %}
       <div class="actions cpr__after">
-        <a class="btn" href="contact.html">Find Your Local Provider</a>
         <p>Uncertain which level you need? <a class="textlink" href="contact.html">Reach out</a>: we’ll help you match it.</p>
       <p><a class="textlink" href="cpr-rhythm-trainer.html">Try the CPR rhythm trainer</a></p>
       </div>
@@ -185,6 +190,9 @@
   </div>
 </section>
 
+{%- set seatCourse = "" %}
+{% include "request-seat.njk" %}
+
 <section class="section" id="faq" aria-labelledby="faq-title">
   <div class="container grid">
     <div class="head faq__head">
@@ -202,6 +210,8 @@
 </section>
 
 </main>
+{%- set bar = { label: "Book a course", href: "#book-basic", next: true } %}
+{% include "action-bar.njk" %}
 {% include "footer.njk" %}
 <script src="site.js" defer></script>
 </body>

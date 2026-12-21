@@ -1,12 +1,58 @@
 /* EMT Canada · shared interactions. Every tool works as plain content without this file. */
 document.documentElement.classList.add('js');
 
+/* ---------- Shared helpers ---------- */
+// Click and form events. Sent to Google Analytics once its tag is on the page, and to
+// Vercel Web Analytics only when its custom events are switched on (they need a Pro plan).
+const emtTrack = (name, data) => {
+  const d = { page: location.pathname, ...data };
+  try { if (typeof window.gtag === 'function') window.gtag('event', name.toLowerCase().replace(/[^a-z0-9]+/g, '_'), d); } catch (e) { /* analytics blocked */ }
+  try { if (window.emtVercelEvents && window.va) window.va('event', { name, data: d }); } catch (e) { /* analytics blocked */ }
+};
+// Straight-line distance in km between two [lat, lng] points.
+const emtKm = (a, b) => { const r = Math.PI / 180, dLa = (b[0] - a[0]) * r, dLo = (b[1] - a[1]) * r; const h = Math.sin(dLa / 2) ** 2 + Math.cos(a[0] * r) * Math.cos(b[0] * r) * Math.sin(dLo / 2) ** 2; return 12742 * Math.asin(Math.sqrt(h)); };
+// A town from the list by exact name, then by its start.
+const emtTown = (towns, q) => { q = String(q || '').trim().toLowerCase(); if (!q) return null; return towns.find((t) => t[0].toLowerCase() === q) || towns.find((t) => t[0].toLowerCase().startsWith(q)) || null; };
+const emtDistance = (d) => (d < 5 ? 'under 5 km' : `about ${Math.round(d / 5) * 5} km`);
+const emtScroll = (el, block) => el.scrollIntoView({ block, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+// The course a "Request a seat" link asked for, carried to the form on this or the next page.
+const emtSeat = (course) => { const sel = document.querySelector('[data-seat-course]'); if (sel && course) sel.value = course; try { sessionStorage.setItem('emt-seat', course); } catch (e) { /* storage blocked */ } };
+
 /* ---------- Course finder ---------- */
 document.querySelectorAll('[data-finder]').forEach((finder) => {
   const results = finder.querySelectorAll('[data-result]');
   const steps = finder.querySelectorAll('[data-step]');
   const live = finder.querySelector('[data-finder-live]');
   const empty = finder.querySelector('[data-finder-empty]');
+  const dataEl = finder.querySelector('[data-finder-data]');
+  const data = dataEl ? JSON.parse(dataEl.textContent) : null;
+  const town = finder.querySelector('input[name="town"]');
+  const wide = matchMedia('(min-width: 60.01rem)');
+  let lastKey = '';
+  // Under the answer: the nearest provider and a way to book with them.
+  const book = (result) => {
+    let box = result.querySelector('[data-book]');
+    const t = data && town && emtTown(data.towns, town.value);
+    const primary = result.querySelector(':scope > .actions .btn');
+    if (!t || !result.dataset.course) { if (box) box.hidden = true; if (primary) primary.classList.remove('btn--quiet'); return; }
+    if (!box) { box = document.createElement('div'); box.className = 'result__book'; box.dataset.book = ''; box.innerHTML = '<p></p><div class="actions"><a class="btn"></a><a class="textlink"></a></div>'; result.querySelector('.actions').before(box); }
+    const course = result.dataset.course, name = result.dataset.courseName;
+    const p = data.providers.map((x) => ({ ...x, d: emtKm([t[1], t[2]], x.at) })).sort((a, b) => a.d - b.d)[0];
+    const direct = (p.booking && p.booking[course]) || '';
+    const url = direct || (course === 'wilderness' ? '' : p.website);
+    const seatPage = (course === 'wilderness' ? 'advanced-courses.html' : 'basic-courses.html') + '#request';
+    box.querySelector('p').textContent = `Nearest to ${t[0]}: ${p.name} in ${p.city}, ${emtDistance(p.d)} away.` + (url ? '' : ` They book ${name} by request.`);
+    const btn = box.querySelector('.btn'), alt = box.querySelector('.textlink');
+    btn.textContent = direct ? 'See dates and book' : url ? 'Book on their website' : 'Request a seat';
+    btn.href = url || seatPage;
+    btn.dataset.track = url ? 'Book with provider' : 'Request a seat link';
+    btn.dataset.provider = p.name; btn.dataset.course = name; btn.dataset.seat = url ? '' : name;
+    alt.textContent = url ? 'Or ask us to find you a seat' : `Call ${p.phone}`;
+    alt.href = url ? seatPage : 'tel:' + p.phone.replace(/\D/g, '');
+    alt.dataset.seat = url ? name : '';
+    box.hidden = false;
+    if (primary) primary.classList.add('btn--quiet');
+  };
   const value = (name) => { const el = finder.querySelector(`input[name="${name}"]:checked`); return el ? el.value : ''; };
   const sync = () => {
     const need = value('need'), shift = value('shift'), held = value('held');
@@ -18,9 +64,22 @@ document.querySelectorAll('[data-finder]').forEach((finder) => {
     results.forEach((r) => { const on = key !== '' && r.dataset.result === key; r.hidden = !on; if (on) shown++; });
     finder.querySelectorAll('[data-recert]').forEach((n) => { n.hidden = !(held === 'yes' && (key === 'work-intermediate' || key === 'childcare')); });
     if (empty) empty.hidden = shown > 0;
-    if (live) { const r = finder.querySelector('[data-result]:not([hidden]) h3'); live.textContent = r ? 'Recommended: ' + r.textContent : ''; }
+    const shownResult = finder.querySelector('[data-result]:not([hidden])');
+    if (shownResult) book(shownResult);
+    if (live) { const r = shownResult && shownResult.querySelector('h3'); live.textContent = r ? 'Recommended: ' + r.textContent : ''; }
+    if (key && key !== lastKey) emtTrack('Course finder answer', { result: key });
+    lastKey = key;
   };
-  finder.addEventListener('change', sync);
+  // On a phone, bring the next question, then the answer, into view.
+  const follow = () => {
+    const next = [...steps].find((s) => !s.hidden && !s.hasAttribute('data-optional') && !s.querySelector('input:checked'));
+    if (next) { if (next.getBoundingClientRect().bottom > innerHeight) emtScroll(next, 'nearest'); return; }
+    if (wide.matches) return;
+    const target = finder.querySelector('[data-result]:not([hidden])');
+    if (target && target.getBoundingClientRect().top > innerHeight * 0.6) emtScroll(target, 'start');
+  };
+  finder.addEventListener('change', (e) => { sync(); if (e.target.type === 'radio' || e.target === town) follow(); });
+  if (town) town.addEventListener('input', sync);
   sync();
 });
 
@@ -58,9 +117,16 @@ document.querySelectorAll('form[data-endpoint]').forEach((form) => {
     form.querySelectorAll('[aria-invalid]').forEach((el) => el.removeAttribute('aria-invalid'));
     if (bad) { bad.setAttribute('aria-invalid', 'true'); help.textContent = (bad.labels && bad.labels[0] ? bad.labels[0].textContent.replace('*', '').trim() : 'A field') + ' needs a value before this can be sent.'; bad.focus(); return; }
     if (!form.dataset.endpoint) { help.textContent = 'Nothing was sent: this form is not connected yet. Email info@emtcanada.ca or call (705) 363-0819 instead.'; return; }
+    const btn = form.querySelector('[type="submit"]');
+    if (btn) { btn.disabled = true; btn.setAttribute('aria-busy', 'true'); }
+    help.textContent = 'Sending…';
     fetch(form.dataset.endpoint, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } })
-      .then((r) => { help.textContent = r.ok ? 'Thanks. We have it and will reply by email.' : 'That did not go through. Try again in a minute.'; })
-      .catch(() => { help.textContent = 'That did not go through. Try again in a minute.'; });
+      .then((r) => {
+        help.textContent = r.ok ? 'Thanks. We have it and will reply by email.' : 'That did not go through. Try again in a minute.';
+        if (r.ok) { emtTrack('Form sent', { form: form.dataset.formName || '' }); form.reset(); }
+      })
+      .catch(() => { help.textContent = 'That did not go through. Try again in a minute.'; })
+      .finally(() => { if (btn) { btn.disabled = false; btn.removeAttribute('aria-busy'); } });
   });
 });
 
@@ -310,13 +376,12 @@ document.querySelectorAll('[data-cpr]').forEach((tool) => {
 document.querySelectorAll('[data-near]').forEach((tool) => {
   const data = JSON.parse(tool.querySelector('script[type="application/json"]').textContent);
   const input = tool.querySelector('input'), list = tool.querySelector('[data-near-out]'), help = tool.querySelector('[data-near-help]'), locBtn = tool.querySelector('[data-near-locate]');
-  const km = (a, b) => { const r = Math.PI / 180, dLa = (b[0] - a[0]) * r, dLo = (b[1] - a[1]) * r; const h = Math.sin(dLa / 2) ** 2 + Math.cos(a[0] * r) * Math.cos(b[0] * r) * Math.sin(dLo / 2) ** 2; return 12742 * Math.asin(Math.sqrt(h)); };
   const show = (pt, label) => {
-    const ranked = data.providers.map((p) => ({ ...p, d: km(pt, p.at) })).sort((a, b) => a.d - b.d);
+    const ranked = data.providers.map((p) => ({ ...p, d: emtKm(pt, p.at) })).sort((a, b) => a.d - b.d);
     list.innerHTML = '';
     ranked.forEach((p, i) => {
       const li = document.createElement('li'); if (i === 0) li.className = 'is-nearest';
-      const d = p.d < 5 ? 'under 5 km' : `about ${Math.round(p.d / 5) * 5} km`;
+      const d = emtDistance(p.d);
       li.innerHTML = `<h3></h3><p class="near__dist"></p><p class="near__area"></p><p class="near__contact"><a class="textlink"></a></p>`;
       li.querySelector('h3').textContent = p.name;
       li.querySelector('.near__dist').textContent = `${d} from ${label}, in a straight line. ${p.address}`;
@@ -327,8 +392,8 @@ document.querySelectorAll('[data-near]').forEach((tool) => {
     help.textContent = `Closest to ${label}: ${ranked[0].name}.`;
   };
   const lookup = () => {
-    const q = input.value.trim().toLowerCase(); if (!q) { help.textContent = 'Type a town or city in Ontario.'; return; }
-    const town = data.towns.find((t) => t[0].toLowerCase() === q) || data.towns.find((t) => t[0].toLowerCase().startsWith(q));
+    if (!input.value.trim()) { help.textContent = 'Type a town or city in Ontario.'; return; }
+    const town = emtTown(data.towns, input.value);
     if (!town) { help.textContent = `We don’t have “${input.value.trim()}” in the list yet. Try the nearest larger town, or use your location.`; list.innerHTML = ''; return; }
     show([town[1], town[2]], town[0]);
   };
@@ -342,4 +407,44 @@ document.querySelectorAll('[data-near]').forEach((tool) => {
     });
   }
   tool.querySelector('[data-near-live]').hidden = false;
+});
+
+/* ---------- Request a seat ---------- */
+(() => {
+  const sel = document.querySelector('[data-seat-course]');
+  if (sel) { let v = null; try { v = sessionStorage.getItem('emt-seat'); sessionStorage.removeItem('emt-seat'); } catch (e) { /* storage blocked */ } if (v && [...sel.options].some((o) => o.text === v)) sel.value = v; }
+  document.addEventListener('click', (e) => { const a = e.target.closest('[data-seat]'); if (a && a.dataset.seat) emtSeat(a.dataset.seat); });
+})();
+
+/* ---------- Phone action bar ---------- */
+document.querySelectorAll('[data-action-bar]').forEach((bar) => {
+  const phone = matchMedia('(max-width: 40rem)');
+  const hero = document.querySelector('.hero-poster, .hero-banner');
+  const foot = document.querySelector('.site-footer');
+  let heroGone = !hero, footOn = false, typing = false;
+  const set = () => { bar.hidden = !(phone.matches && heroGone && !footOn && !typing); };
+  if (hero) new IntersectionObserver(([en]) => { heroGone = !en.isIntersecting; set(); }).observe(hero);
+  if (foot) new IntersectionObserver(([en]) => { footOn = en.isIntersecting; set(); }).observe(foot);
+  phone.addEventListener('change', set);
+  // Out of the way while the on-screen keyboard is up.
+  document.addEventListener('focusin', (e) => { typing = e.target.matches('input, select, textarea'); set(); });
+  document.addEventListener('focusout', () => { typing = false; set(); });
+  // "Book a course" goes to the next booking list below, or the last one above.
+  const next = bar.querySelector('[data-bar-next]');
+  if (next) next.addEventListener('click', (e) => {
+    const lists = [...document.querySelectorAll('.book')];
+    const target = lists.find((l) => l.getBoundingClientRect().top > 80) || lists[lists.length - 1];
+    if (target) { e.preventDefault(); emtScroll(target, 'start'); }
+  });
+  set();
+});
+
+/* ---------- What visitors click ---------- */
+document.addEventListener('click', (e) => {
+  const a = e.target.closest('a, button'); if (!a) return;
+  const href = a.getAttribute('href') || '';
+  if (a.dataset.track) emtTrack(a.dataset.track, { provider: a.dataset.provider || '', course: a.dataset.course || '' });
+  else if (href.startsWith('tel:')) emtTrack('Call', {});
+  else if (href.startsWith('mailto:')) emtTrack('Email', {});
+  else if (a.host && a.host !== location.host && /^https?:/.test(a.protocol)) emtTrack('Outbound link', { to: a.host });
 });

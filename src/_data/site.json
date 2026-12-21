@@ -2,5 +2,11 @@
   "phone": "(705) 363-0819",
   "email": "info@emtcanada.ca",
   "address_line_1": "116 Reiner Cres.",
-  "address_line_2": "Wellesley, Ontario N0B 2T0"
+  "address_line_2": "Wellesley, Ontario N0B 2T0",
+  "form_endpoint": "",
+  "google_rating": "",
+  "google_review_count": "",
+  "google_reviews_url": "",
+  "analytics": true,
+  "analytics_events": false
 }

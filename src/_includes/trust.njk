@@ -1,0 +1,14 @@
+{#- Proof beside the booking buttons. The Google rating shows only once the three
+    Google fields on the Contact details screen are filled in. -#}
+<section class="section section--s trust" aria-label="Why book with EMT Canada">
+  <div class="container">
+    <ul class="trust__row">
+      <li class="trust__badge"><img src="images/wsib-approved-training-provider.png" width="512" height="374" alt="WSIB Ontario First Aid Program Approved Training Provider badge" loading="lazy"></li>
+{%- if site.google_rating and site.google_review_count %}
+      <li><strong>{{ site.google_rating }} on Google</strong><span>From {{ site.google_review_count }} reviews{% if site.google_reviews_url %}. <a class="textlink" href="{{ site.google_reviews_url | e }}" data-track="Read Google reviews">Read them</a>{% endif %}</span></li>
+{%- endif %}
+      <li><strong>{{ home.stats[0].figure }} {{ home.stats[0].label }}</strong><span>{{ home.stats[1].figure }} {{ home.stats[1].label }}</span></li>
+      <li><strong>Lifetime Skills Guarantee</strong><span>Retake eligible courses at no extra cost</span></li>
+    </ul>
+  </div>
+</section>

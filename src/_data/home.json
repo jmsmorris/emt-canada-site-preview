@@ -1,6 +1,27 @@
 {
   "hero_title": "First aid taught by working paramedics",
   "hero_lead": "WSIB-approved first aid and CPR courses across Ontario.",
+  "start_title": "Where do you want to start?",
+  "doors": [
+    {
+      "title": "I need a certificate",
+      "text": "For work, school, child care or a CPR renewal.",
+      "link_label": "Find my course",
+      "link": "course-finder.html"
+    },
+    {
+      "title": "I’m training a team",
+      "text": "On-site groups, crews and whole workplaces, anywhere in Ontario.",
+      "link_label": "Get a group quote",
+      "link": "corporate-training.html#contact"
+    },
+    {
+      "title": "I’m heading to paramedic school",
+      "text": "Preparamedicine, an intensive prep program capped at 10 people.",
+      "link_label": "See Preparamedicine",
+      "link": "preparamedicine.html"
+    }
+  ],
   "courses_title": "From one-day CPR to paramedic prep",
   "courses_lead": "Every course is built and taught by paramedics, flight medics and ER nurses.",
   "courses": [
@@ -47,7 +68,7 @@
     },
     {
       "figure": "100%",
-      "label": "of Preparamedicine grads who went on to paramedic school since 2020 completed it"
+      "label": "of Preparamedicine graduates since 2020 who started a paramedic program finished it"
     },
     {
       "figure": "WSIB",

@@ -38,6 +38,7 @@
   <div class="container">
     <h2 class="visually-hidden" id="finder-title">Course finder</h2>
   <div class="grid" data-finder>
+    <script type="application/json" data-finder-data>{"providers": {{ providers | nearProviders | safe }}, "towns": {{ towns | dump | safe }}}</script>
     <form class="span-6" action="#finder-results" onsubmit="return false;" aria-label="Course finder">
       <fieldset class="choices">
         <legend>What do you need first aid for?</legend>
@@ -66,38 +67,42 @@
           <input type="radio" name="held" id="held-no" value="no"><label for="held-no">No</label>
         </div>
       </fieldset>
+      <fieldset class="choices choices--text" data-step data-when="work childcare home healthcare remote" data-optional>
+        <legend>Where do you want to take it?</legend>
+        <div class="field finder__town"><label for="finder-town">Town or city, to show the nearest provider</label><input id="finder-town" name="town" type="text" list="finder-towns" autocomplete="address-level2"><datalist id="finder-towns">{% for t in towns %}<option value="{{ t[0] }}"></option>{% endfor %}</datalist></div>
+      </fieldset>
     </form>
     <div class="start-8 finder__results" id="finder-results">
       <p class="finder__intro-nojs muted">Every route is listed below. With scripting on, your answers narrow it to one.</p>
       <p class="muted" data-finder-empty>Answer the questions and your course appears here.</p>
       <p class="visually-hidden finder__live" aria-live="polite" data-finder-live></p>
-        <article class="result" data-result="work-basic">
+        <article class="result" data-result="work-basic" data-course="basic" data-course-name="Basic First Aid">
           <h3>{{ finder.results.work_basic.title | e }}</h3>
           <p>{{ finder.results.work_basic.text | courseTimes(firstaid) | e }}</p>
           <p class="result__note">Booking for a whole workplace? <a class="textlink" href="coverage-planner.html">Check every shift with the coverage planner</a>.</p>
           
           <div class="actions"><a class="btn" href="basic-courses.html#basic">See Basic First Aid</a><a class="btn btn--quiet" href="wsib-first-aid-requirements-ontario.html">WSIB rules explained</a></div>
         </article>
-        <article class="result" data-result="work-intermediate">
+        <article class="result" data-result="work-intermediate" data-course="intermediate" data-course-name="Intermediate First Aid">
           <h3>{{ finder.results.work_intermediate.title | e }}</h3>
           <p>{{ finder.results.work_intermediate.text | courseTimes(firstaid) | e }}</p>
           <p class="result__note" data-recert hidden>Already hold an Intermediate certificate that hasn&rsquo;t expired? You can recertify it once, before it expires, with any WSIB-approved provider. <a class="textlink" href="first-aid-certificate-expiry-ontario.html">How recertification works</a></p>
           <p class="result__note">Booking for a whole workplace? <a class="textlink" href="coverage-planner.html">Check every shift with the coverage planner</a>.</p>
           <div class="actions"><a class="btn" href="basic-courses.html#intermediate">See Intermediate First Aid</a><a class="btn btn--quiet" href="wsib-first-aid-requirements-ontario.html">WSIB rules explained</a></div>
         </article>
-        <article class="result" data-result="childcare">
+        <article class="result" data-result="childcare" data-course="intermediate" data-course-name="Intermediate First Aid">
           <h3>{{ finder.results.childcare.title | e }}</h3>
           <p>{{ finder.results.childcare.text | courseTimes(firstaid) | e }}</p>
           <p class="result__note" data-recert hidden>Already hold an Intermediate certificate that hasn&rsquo;t expired? You can recertify it once, before it expires, with any WSIB-approved provider. <a class="textlink" href="first-aid-certificate-expiry-ontario.html">How recertification works</a></p>
           <div class="actions"><a class="btn" href="basic-courses.html#intermediate">See Intermediate First Aid</a><a class="btn btn--quiet" href="childcare-first-aid-requirements-ontario.html">Childcare rules explained</a></div>
         </article>
-        <article class="result" data-result="home">
+        <article class="result" data-result="home" data-course="basic" data-course-name="Basic First Aid">
           <h3>{{ finder.results.home.title | e }}</h3>
           <p>{{ finder.results.home.text | courseTimes(firstaid) | e }}</p>
           
           <div class="actions"><a class="btn" href="basic-courses.html#basic">See Basic First Aid</a><a class="btn btn--quiet" href="basic-courses.html#cpr">Compare CPR levels</a></div>
         </article>
-        <article class="result" data-result="healthcare">
+        <article class="result" data-result="healthcare" data-course="cpr" data-course-name="CPR & AED">
           <h3>{{ finder.results.healthcare.title | e }}</h3>
           <p>{{ finder.results.healthcare.text | courseTimes(firstaid) | e }}</p>
           
@@ -109,7 +114,7 @@
           
           <div class="actions"><a class="btn" href="preparamedicine.html">See Preparamedicine</a><a class="btn btn--quiet" href="prepare-for-paramedic-school-ontario.html#ready">Am I ready?</a></div>
         </article>
-        <article class="result" data-result="remote">
+        <article class="result" data-result="remote" data-course="wilderness" data-course-name="Wilderness First Aid">
           <h3>{{ finder.results.remote.title | e }}</h3>
           <p>{{ finder.results.remote.text | courseTimes(firstaid) | e }}</p>
           

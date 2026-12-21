@@ -51,6 +51,8 @@
   </div>
 </section>
 
+{% include "trust.njk" %}
+
 <section class="section section--s glance" aria-labelledby="glance-title">
   <div class="container grid">
     <h2 class="span-4" id="glance-title">At a glance</h2>
@@ -159,13 +161,14 @@
       <p class="lead">{{ corporate.contact_lead | e }}</p>
       {{ corporate.contact_text | safe }}
     </div>
-    <form class="form start-7" onsubmit="event.preventDefault();alert('This is a demo — the live site connects this to email.');">
+    <form class="form start-7" data-endpoint="{{ site.form_endpoint }}" data-form-name="Group quote" novalidate>
+      <input type="hidden" name="form" value="Group quote">
       <div class="form__row">
-        <div class="field"><label for="fn">First name *</label><input id="fn" type="text" autocomplete="given-name" required></div>
-        <div class="field"><label for="ln">Last name</label><input id="ln" type="text" autocomplete="family-name"></div>
+        <div class="field"><label for="fn">First name *</label><input id="fn" name="first_name" type="text" autocomplete="given-name" required></div>
+        <div class="field"><label for="ln">Last name</label><input id="ln" name="last_name" type="text" autocomplete="family-name"></div>
       </div>
       <div class="form__row">
-        <div class="field"><label for="em">Email *</label><input id="em" type="email" autocomplete="email" required></div>
+        <div class="field"><label for="em">Email *</label><input id="em" name="email" type="email" autocomplete="email" required></div>
         <div class="field"><label for="q-phone">Phone</label><input id="q-phone" name="phone" type="tel" autocomplete="tel"></div>
       </div>
       <div class="form__row">
@@ -177,13 +180,16 @@
         <div class="field"><label for="q-course">Course</label><select id="q-course" name="course"><option value="">Not sure yet</option><option>Basic First Aid</option><option>Intermediate First Aid</option><option>Intermediate First Aid recertification</option><option>CPR &amp; AED only</option><option>Childcare (Intermediate with CPR Level C)</option><option>Wilderness First Aid</option></select></div>
       </div>
       <div class="field"><label for="q-when">Preferred timing</label><select id="q-when" name="timing"><option value="">Flexible</option><option>Within a month</option><option>In 1 to 3 months</option><option>Later this year</option></select></div>
-      <div class="field"><label for="msg">Anything else we should know?</label><textarea id="msg" rows="4"></textarea></div>
+      <div class="field"><label for="msg">Anything else we should know?</label><textarea id="msg" name="message" rows="4"></textarea></div>
       <div class="actions"><button class="btn" type="submit">Request a group quote</button></div>
+      <p class="form__help" data-form-help aria-live="polite"></p>
     </form>
   </div>
 </section>
 
 </main>
+{%- set bar = { label: "Get a group quote", href: "#contact" } %}
+{% include "action-bar.njk" %}
 {% include "footer.njk" %}
 <script src="site.js" defer></script>
 </body>

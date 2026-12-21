@@ -205,7 +205,8 @@
 </section>
 
 </main>
-
+{%- set bar = { label: "Register", href: preparamedicine.registration_url } %}
+{% include "action-bar.njk" %}
 {% include "footer.njk" %}
 <script src="site.js" defer></script>
 </body>

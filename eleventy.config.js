@@ -66,8 +66,22 @@ export default function (eleventyConfig) {
         at: [Number(p.latitude), Number(p.longitude)],
         area: p.area,
         phone: p.phone,
+        city: p.city,
+        website: p.website || "",
+        booking: p.booking || {},
       }))
     ).replace(/</g, "\\u003c")
+  );
+
+  // Booking links for one course ("basic", "intermediate", "cpr" or "wilderness").
+  // A provider's own link for that course wins; with fallback on, its website stands in.
+  eleventyConfig.addFilter("bookingRows", (providers, course, fallback) =>
+    (providers || [])
+      .map((p) => {
+        const direct = (p.booking && p.booking[course]) || "";
+        return { name: p.name, city: p.city, url: direct || (fallback ? p.website || "" : ""), direct: Boolean(direct) };
+      })
+      .filter((r) => r.url)
   );
 
   return {

@@ -2,12 +2,15 @@
   <div class="container">
     <div class="pill">
       <a class="brand" href="index.html" aria-label="EMT Canada home"><img src="images/emt-canada-logo.png" width="405" height="180" alt="EMT Canada, Emergency Medical Training"></a>
-      <button class="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" onclick="this.setAttribute('aria-expanded', document.querySelector('nav.primary').classList.toggle('open'));"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menu</button>
+{%- set cta = menus.header_button %}
+      <div class="pill__end">
+        <a class="pill-cta" href="{{ cta.link | e }}">{{ cta.label | e }}</a>
+        <button class="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" onclick="this.setAttribute('aria-expanded', document.querySelector('nav.primary').classList.toggle('open'));"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menu</button>
+      </div>
       <nav class="primary" aria-label="Primary">
 {%- for item in menus.header %}
         <a href="{{ item.link | e }}"{% if page.url == "/" + item.link %} class="current" aria-current="page"{% endif %}>{{ item.label | e }}</a>
 {%- endfor %}
-{%- set cta = menus.header_button %}
         <a href="{{ cta.link | e }}" class="nav-cta{% if page.url == '/' + cta.link %} current" aria-current="page{% endif %}">{{ cta.label | e }}</a>
       </nav>
     </div>

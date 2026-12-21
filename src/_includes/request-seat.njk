@@ -1,0 +1,29 @@
+{#- "Request a seat": a short form that goes to head office, who pass it to the nearest provider.
+    Set seatCourse before including to pick the course in the list, and seatPlain
+    to true when the section above already sits on the darker well. -#}
+{%- set seatCourses = ["Basic First Aid", "Intermediate First Aid", "Intermediate First Aid recertification", "CPR & AED only", "Wilderness First Aid"] %}
+<section class="section{% if not seatPlain %} section--well{% endif %}" id="request" aria-labelledby="request-title">
+  <div class="container grid">
+    <div class="span-5 split__text form-intro">
+      <h2 id="request-title">Ask us to find a seat</h2>
+      <p class="lead">Tell us the course, your town and roughly when. We pass it to the provider nearest you, who replies by email with dates.</p>
+    </div>
+    <form class="form start-7" data-endpoint="{{ site.form_endpoint }}" data-form-name="Request a seat" novalidate>
+      <input type="hidden" name="form" value="Request a seat">
+      <div class="form__row">
+        <div class="field"><label for="rs-name">Name *</label><input id="rs-name" name="name" type="text" autocomplete="name" required></div>
+        <div class="field"><label for="rs-email">Email *</label><input id="rs-email" name="email" type="email" autocomplete="email" required></div>
+      </div>
+      <div class="form__row">
+        <div class="field"><label for="rs-town">Town or city *</label><input id="rs-town" name="town" type="text" list="seat-towns" autocomplete="address-level2" required><datalist id="seat-towns">{% for t in towns %}<option value="{{ t[0] }}"></option>{% endfor %}</datalist></div>
+        <div class="field"><label for="rs-phone">Phone</label><input id="rs-phone" name="phone" type="tel" autocomplete="tel"></div>
+      </div>
+      <div class="form__row">
+        <div class="field"><label for="rs-course">Course</label><select id="rs-course" name="course" data-seat-course><option value="">Not sure yet</option>{% for c in seatCourses %}<option{% if c == seatCourse %} selected{% endif %}>{{ c }}</option>{% endfor %}</select></div>
+        <div class="field"><label for="rs-when">When</label><select id="rs-when" name="timing"><option value="">Flexible</option><option>Within 2 weeks</option><option>Within a month</option><option>In 1 to 3 months</option></select></div>
+      </div>
+      <div class="actions"><button class="btn" type="submit">Request a seat</button></div>
+      <p class="form__help" data-form-help aria-live="polite"></p>
+    </form>
+  </div>
+</section>

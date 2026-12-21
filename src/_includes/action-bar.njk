@@ -1,0 +1,7 @@
+{#- Phone-only bar with Call and one main action. Shown by site.js once the hero has
+    scrolled away, and hidden again over the footer. Set bar = { label, href } before
+    including; add next: true to jump to the nearest booking list on the page. -#}
+<div class="action-bar" data-action-bar hidden>
+  <a class="btn btn--quiet" href="tel:{{ site.phone | digits }}" data-track="Call">Call</a>
+  <a class="btn" href="{{ bar.href | e }}" data-track="{{ bar.label | e }}"{% if bar.next %} data-bar-next{% endif %}>{{ bar.label | e }}</a>
+</div>

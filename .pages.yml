@@ -19,6 +19,45 @@ content:
       - name: hero_lead
         label: Line under the headline
         type: string
+      - name: start_title
+        label: Where-to-start heading
+        type: string
+        description: The short line above the three starting choices under the headline.
+      - name: doors
+        label: Starting choices
+        type: object
+        list:
+          min: 3
+          max: 3
+          collapsible:
+            collapsed: true
+            summary: '{fields.title}'
+        fields:
+          - name: title
+            label: Choice, in the visitor's words
+            type: string
+            required: true
+            description: For example I need a certificate
+          - name: text
+            label: One line under it
+            type: string
+          - name: link_label
+            label: Link text
+            type: string
+            description: Names where it goes, for example Find my course
+          - name: link
+            label: Page it opens
+            type: select
+            options:
+              values:
+                - { value: course-finder.html, label: Course finder }
+                - { value: basic-courses.html, label: First Aid & CPR }
+                - { value: advanced-courses.html, label: Advanced Courses }
+                - { value: preparamedicine.html, label: Preparamedicine }
+                - { value: corporate-training.html, label: Corporate Training }
+                - { value: corporate-training.html#contact, label: Corporate Training (group quote form) }
+                - { value: become-a-provider.html, label: Teach Our Courses }
+                - { value: contact.html, label: Contact }
       - name: courses_title
         label: Courses section heading
         type: string
@@ -166,6 +205,30 @@ content:
         label: Address, second line
         type: string
         description: Town, province and postal code
+      - name: form_endpoint
+        label: Form delivery address
+        type: string
+        description: The address of the EMT CRM's form inbox, once the CRM is ready. The contact, group quote and request-a-seat forms send here. Leave empty and the forms tell visitors to email or call instead.
+      - name: google_rating
+        label: Google rating
+        type: string
+        description: Your star rating as Google shows it, for example 4.9. Leave empty to hide the rating.
+      - name: google_review_count
+        label: Number of Google reviews
+        type: string
+        description: The rating shows only when this and the rating are both filled in.
+      - name: google_reviews_url
+        label: Link to your Google reviews
+        type: string
+        description: Full link, starting with https://
+      - name: analytics
+        label: Count visits and clicks
+        type: boolean
+        description: Counts page views and visitors with Vercel Web Analytics (switched on for this project; free up to 50,000 events a month).
+      - name: analytics_events
+        label: Also count clicks and form sends in Vercel
+        type: boolean
+        description: Needs a paid Vercel Pro plan. Leave off on the free plan. Google Analytics picks these up on its own once it is added.
 
   - name: menus
     label: Header & footer menus
@@ -488,6 +551,23 @@ content:
         label: Website
         type: string
         description: Full link, starting with http:// or https://
+      - name: booking
+        label: Booking links
+        type: object
+        description: The page on their own site where people pick a date for each course. Leave one empty and the course pages link to their website instead (or, for Wilderness, leave them off the list).
+        fields:
+          - name: basic
+            label: Basic First Aid
+            type: string
+          - name: intermediate
+            label: Intermediate First Aid
+            type: string
+          - name: cpr
+            label: CPR & AED
+            type: string
+          - name: wilderness
+            label: Wilderness First Aid
+            type: string
       - name: latitude
         label: Latitude
         type: number

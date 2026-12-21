@@ -8,7 +8,13 @@
     "phone": "(705) 363-0819",
     "website": "http://www.kitchenerfirstaid.com",
     "latitude": 43.468,
-    "longitude": -80.458
+    "longitude": -80.458,
+    "booking": {
+      "basic": "",
+      "intermediate": "",
+      "cpr": "",
+      "wilderness": ""
+    }
   },
   {
     "name": "Para CPR & First Aid",
@@ -19,7 +25,13 @@
     "phone": "(647) 828-6993",
     "website": "http://www.mississaugafirstaid.ca",
     "latitude": 43.64,
-    "longitude": -79.621
+    "longitude": -79.621,
+    "booking": {
+      "basic": "",
+      "intermediate": "",
+      "cpr": "",
+      "wilderness": ""
+    }
   },
   {
     "name": "Canada’s Premier Training",
@@ -30,6 +42,12 @@
     "phone": "(416) 317-9211",
     "website": "http://www.canadastraining.ca",
     "latitude": 43.7,
-    "longitude": -79.556
+    "longitude": -79.556,
+    "booking": {
+      "basic": "",
+      "intermediate": "",
+      "cpr": "",
+      "wilderness": ""
+    }
   }
 ]

@@ -40,3 +40,7 @@
     </div>
   </div>
 </footer>
+{%- if site.analytics %}
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };{% if site.analytics_events %} window.emtVercelEvents = true;{% endif %}</script>
+<script defer src="/_vercel/insights/script.js"></script>
+{%- endif %}
