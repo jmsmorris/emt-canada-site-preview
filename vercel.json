@@ -3,6 +3,68 @@
   "outputDirectory": "_site",
   "cleanUrls": true,
   "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/blank-1-2",
+      "destination": "/basic-courses",
+      "permanent": true
+    },
+    {
+      "source": "/blank-1-2-1",
+      "destination": "/advanced-courses",
+      "permanent": true
+    },
+    {
+      "source": "/listing",
+      "destination": "/advanced-courses#wilderness",
+      "permanent": true
+    },
+    {
+      "source": "/home-1",
+      "destination": "/preparamedicine",
+      "permanent": true
+    },
+    {
+      "source": "/blank-1-4",
+      "destination": "/corporate-training",
+      "permanent": true
+    },
+    {
+      "source": "/blank-2",
+      "destination": "/become-a-provider",
+      "permanent": true
+    },
+    {
+      "source": "/blank-4",
+      "destination": "/become-a-provider",
+      "permanent": true
+    },
+    {
+      "source": "/blank-3",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/blank",
+      "destination": "/contact#policies",
+      "permanent": true
+    },
+    {
+      "source": "/blank-1",
+      "destination": "/about",
+      "permanent": true
+    },
+    {
+      "source": "/blank-1-1",
+      "destination": "/about",
+      "permanent": true
+    },
+    {
+      "source": "/blank-1-3",
+      "destination": "/preparamedicine",
+      "permanent": true
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",
