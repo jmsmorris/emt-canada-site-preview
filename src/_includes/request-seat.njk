@@ -6,9 +6,9 @@
   <div class="container grid">
     <div class="span-5 split__text form-intro">
       <h2 id="request-title">Ask us to find a seat</h2>
-      <p class="lead">Tell us the course, your town and roughly when. We pass it to the provider nearest you, who replies by email with dates.</p>
+      <p class="lead">Tell us the course, your town and roughly when. We’ll reply with options, or pass it to the provider nearest you.</p>
     </div>
-    <form class="form start-7" data-endpoint="{{ site.form_endpoint }}" data-form-name="Request a seat" novalidate>
+    <form class="form start-7" data-endpoint="{{ site.form_endpoint }}" data-email="{{ site.email }}" data-phone="{{ site.phone }}" data-form-name="Request a seat" novalidate>
       <input type="hidden" name="form" value="Request a seat">
       <div class="form__row">
         <div class="field"><label for="rs-name">Name *</label><input id="rs-name" name="name" type="text" autocomplete="name" required></div>
@@ -22,6 +22,7 @@
         <div class="field"><label for="rs-course">Course</label><select id="rs-course" name="course" data-seat-course><option value="">Not sure yet</option>{% for c in seatCourses %}<option{% if c == seatCourse %} selected{% endif %}>{{ c }}</option>{% endfor %}</select></div>
         <div class="field"><label for="rs-when">When</label><select id="rs-when" name="timing"><option value="">Flexible</option><option>Within 2 weeks</option><option>Within a month</option><option>In 1 to 3 months</option></select></div>
       </div>
+      {% include "form-note.njk" %}
       <div class="actions"><button class="btn" type="submit">Request a seat</button></div>
       <p class="form__help" data-form-help aria-live="polite"></p>
     </form>

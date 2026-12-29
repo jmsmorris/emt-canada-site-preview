@@ -29,10 +29,10 @@
   <div class="container grid">
     <h1 class="span-7" id="hero-title">Find your local training provider</h1>
     <div class="start-8">
-      <p class="lead">We&rsquo;re here to help you find the right training partner, or answer any question about our paramedic-led programs.</p>
+      <p class="lead">We&rsquo;re here to help you find the right training partner, or answer a question about our courses.</p>
       <div class="actions">
         <a class="btn" href="#providers">See our providers</a>
-        <a class="btn btn--quiet" href="#policies">Read our policies</a>
+        <a class="btn btn--quiet" href="policies.html">Read our policies</a>
       </div>
     </div>
   </div>
@@ -46,11 +46,11 @@
         <div><dt>Phone</dt><dd><a href="tel:{{ site.phone | digits }}">{{ site.phone }}</a></dd></div>
         <div><dt>Email</dt><dd><a href="mailto:{{ site.email }}">{{ site.email }}</a></dd></div>
         <div><dt>Head Office</dt><dd>{{ site.address_line_1 }}, {{ site.address_line_2 }}</dd></div>
-        <div><dt>Coverage</dt><dd>Ontario-wide training network</dd></div>
+        <div><dt>Coverage</dt><dd>Local providers in Kitchener, Mississauga and Toronto, with travel for groups by request</dd></div>
       </dl>
     </div>
     <div class="start-7" id="message">
-      <form class="form start-7" data-endpoint="{{ site.form_endpoint }}" data-form-name="Contact" novalidate>
+      <form class="form start-7" data-endpoint="{{ site.form_endpoint }}" data-email="{{ site.email }}" data-phone="{{ site.phone }}" data-form-name="Contact" novalidate>
         <input type="hidden" name="form" value="Contact">
         <div class="form__row">
           <div class="field"><label for="cfn">First name*</label><input id="cfn" name="first_name" type="text" autocomplete="given-name" required></div>
@@ -58,6 +58,7 @@
         </div>
         <div class="field"><label for="cem">Email*</label><input id="cem" name="email" type="email" autocomplete="email" required></div>
         <div class="field"><label for="cmsg">Message</label><textarea id="cmsg" name="message" rows="4"></textarea></div>
+        {% include "form-note.njk" %}
         <div class="actions"><button class="btn" type="submit">Send message</button></div>
         <p class="form__help" data-form-help aria-live="polite"></p>
       </form>
@@ -92,7 +93,7 @@
 {%- for p in providers %}
           <tr>
             <td><h3>{{ p.name | e }}</h3><a class="textlink" href="{{ p | areaSlug }}.html">First aid in {{ p.city | e }}</a></td>
-            <td>{{ p.street }}, {{ p.city }}, ON</td>
+            <td>{{ p.street }}, {{ p.city }}, ON{% if p.note %}<br>{{ p.note | e }}{% endif %}</td>
             <td>{{ p.area | e }}</td>
             <td><a class="textlink" href="tel:{{ p.phone | digits }}">{{ p.phone }}</a></td>
           </tr>
@@ -105,10 +106,15 @@
 
 <section class="section section--band on-dark" id="policies" aria-labelledby="policies-title">
   <div class="container">
-    <div class="head"><h2 id="policies-title">Cancellations, certifications &amp; privacy</h2></div>
-    <div class="grid policies">
-      <p class="policies__main">Our full cancellation, refund, certification-renewal, and privacy policies are being finalized with our legal team for this rebuild and will be published here. In the meantime, our Lifetime Skills Guarantee applies to every eligible course.</p>
-      <p class="start-8 policies__call">Need policy details right away? Call <a class="textlink" href="tel:{{ site.phone | digits }}">{{ site.phone }}</a>.</p>
+    <div class="grid">
+      <div class="head span-5"><h2 id="policies-title">Before you book</h2></div>
+      <dl class="facts start-7">
+        <div><dt>Cancel more than 7 days ahead</dt><dd>Full refund for a fully in-person course, partial refund for a blended one. The amount depends on things like how long ago you bought it</dd></div>
+        <div><dt>Cancel within 7 days, or miss it</dt><dd>No refund</dd></div>
+        <div><dt>Certificates</dt><dd>We aim to issue them within 72 hours of finishing the course and paying in full</dd></div>
+        <div><dt>Local providers</dt><dd>The provider you book with may set its own terms, so check them before you pay</dd></div>
+        <div><dt>In full</dt><dd><a class="textlink" href="policies.html">Booking, certificate and privacy policies</a></dd></div>
+      </dl>
     </div>
   </div>
 </section>

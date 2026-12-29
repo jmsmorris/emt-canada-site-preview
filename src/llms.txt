@@ -1,12 +1,12 @@
 # EMT Canada
 
-> EMT Canada (Emergency Medical Training Canada Inc.) is an Ontario-wide, paramedic-led first aid training network. Its courses are built and taught by working paramedics, flight medics and ER nurses, and delivered through local training providers across Ontario. Head office: 116 Reiner Cres., Wellesley, Ontario N0B 2T0. Phone (705) 363-0819. Email info@emtcanada.ca.
+> EMT Canada (Emergency Medical Training Canada Inc.) is a WSIB-approved first aid training provider in Ontario. Its courses are taught by local affiliate providers in Kitchener, Mississauga and Toronto. Head office: 116 Reiner Cres., Wellesley, Ontario N0B 2T0. Phone (705) 363-0819. Email info@emtcanada.ca.
 
 Key facts:
 - Workplace courses: Basic First Aid (formerly Emergency First Aid) and Intermediate First Aid (formerly Standard First Aid), plus CPR & AED at Level A, Level C and BLS.
-- Formats: blended (theory online, skills in person) or fully in person. Basic: 3 to 5 hours online plus 3.5 hours in person, or 7 to 8 hours in person. Intermediate: 7 to 8 hours online plus 7 to 8 hours in person, or 16 hours in person.
-- Preparamedicine: a 150-hour preparatory program for paramedic, nursing and medical school applicants, capped at 10 participants. It does not qualify anyone to work as a paramedic. 100% of its graduates who went on to paramedic programs since 2020 completed them.
-- More than 50,000 certified learners over 30+ years.
+- Formats: blended (theory online, skills in person), or fully in person. Basic: 4 hours online plus 4 hours in person, or 8 hours in person. Intermediate: 8 hours online plus 8 hours in person, or 16 hours in person.
+- Prices: Basic from $95, Intermediate from $114.99, CPR on its own from $59.99. Each provider sets its own prices.
+- Preparamedicine: a preparatory program for paramedic, nursing and medical school applicants, 128 hours of classes over eight weekends plus exams and online study, capped at 10 participants. It does not qualify anyone to work as a paramedic.
 
 ## Courses
 - [First Aid & CPR courses](https://www.emtcanada.ca/basic-courses): Basic and Intermediate First Aid, CPR & AED levels, blended or in person
@@ -18,7 +18,7 @@ Key facts:
 
 ## Locations
 - [First aid courses in Kitchener](https://www.emtcanada.ca/first-aid-courses-kitchener): Kitchener First Aid & CPR Training, 907 Frederick St Unit 7
-- [First aid courses in Mississauga](https://www.emtcanada.ca/first-aid-courses-mississauga): Para CPR & First Aid, 5045 Orbitor Dr
+- [First aid courses in Mississauga](https://www.emtcanada.ca/first-aid-courses-mississauga): Para CPR & First Aid, 5045 Orbitor Dr, Building 7, Unit 100
 - [First aid courses in Toronto](https://www.emtcanada.ca/first-aid-courses-toronto): Canada’s Premier Training, 178 Kingsview Blvd
 
 ## Guides
@@ -37,4 +37,5 @@ Key facts:
 ## Organization
 - [About the team](https://www.emtcanada.ca/about): Jeff Frenette (Lead Instructor and Head of Program Development) and Anna Rose (Director)
 - [Contact and local providers](https://www.emtcanada.ca/contact)
+- [Booking, certificate and privacy policies](https://www.emtcanada.ca/policies)
 - [Teach our courses](https://www.emtcanada.ca/become-a-provider)

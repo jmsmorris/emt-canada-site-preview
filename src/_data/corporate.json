@@ -4,7 +4,7 @@
   "photo": "/images/trauma-scenario.jpg",
   "photo_alt": "Three students kneel around a classmate on the floor, strapping orange splints to his legs during a trauma scenario",
   "tailored_title": "Tailored for your team",
-  "tailored_text": "Each course is individually tailored to your facility, your client needs, and your staff needs. EMT Canada has more than 30 years of experience delivering just that kind of quality. Why settle for cookie-cutter training when you can have a bespoke first aid learning experience?",
+  "tailored_text": "Each course is individually tailored to your facility, your client needs, and your staff needs. Tell us how your team works and we plan the scenarios, schedule and location around it.",
   "glance": [
     {
       "label": "Courses",
@@ -20,22 +20,22 @@
     },
     {
       "label": "Included",
-      "text": "Digital certification tracking and the Lifetime Skills Guarantee"
+      "text": "Digital certification tracking and the Skills Guarantee"
     }
   ],
-  "promises_title": "Blended, private and guaranteed for life",
+  "promises_title": "Blended, private and backed by refreshers",
   "promises": [
     {
       "title": "Blended Learning, Done Right",
-      "text": "We combine EMT Canada’s blended learning software with our network of Affiliate Providers to offer on-site group courses or individual certifications across Ontario."
+      "text": "We combine EMT Canada’s blended learning software with our network of Affiliate Providers to offer on-site group courses or individual certifications in Ontario."
     },
     {
       "title": "Private or Public, Your Call",
-      "text": "Run a private course at your facility or one of our training locations. Onboarding new staff who missed your group session? We can easily slot them into one of our public courses within the Affiliate Provider Network."
+      "text": "Run a private course at your facility or one of our training locations. Onboarding new staff who missed your group session? Ask us about a place in one of our public courses within the Affiliate Provider Network."
     },
     {
-      "title": "Lifetime Skills Guarantee",
-      "text": "If at any point during the life of your certification you feel you are no longer confident in your skills to deliver First Aid, we will give you a skills refresher at no added cost, for free, for life."
+      "title": "Skills Guarantee",
+      "text": "If, while your certificate is valid, you no longer feel confident in your first aid skills, we give you a skills refresher at no extra cost."
     }
   ],
   "industries_title": "Select your industry",
@@ -43,16 +43,16 @@
   "childcare": {
     "name": "Childcare and Early Childhood Education",
     "summary": "Meet Ontario’s Child Care and Early Years Act requirements with an onboarding pipeline for new staff.",
-    "stat_label": "new childcare spaces added in Ontario as part of the $10/day childcare program",
-    "stat_figure": "86,000+",
+    "stat_label": "is WSIB’s course length for Intermediate First Aid, the level Ontario child care centres need",
+    "stat_figure": "16 hours",
     "title": "Meet your growing staffing needs",
-    "text": "<p>Under Ontario’s Child Care and Early Years Act, all childcare providers and employees must have a valid Intermediate First Aid and CPR certification. With over 86,000 new childcare spaces added in Ontario as part of the $10/day childcare program, there is an increased demand for certified providers.</p><p>EMT Canada helps take the stress out of onboarding new staff by providing a first-aid learning solution: blended online theory with in-person skills evaluation at a convenient location, or a private group session right at your facility.</p>"
+    "text": "<p>Ontario’s child care regulation requires Intermediate (Standard) First Aid with infant and child CPR for centre supervisors, employees who may be counted toward staff ratios, and home child care providers. <a class=\"textlink\" href=\"childcare-first-aid-requirements-ontario.html\">Read the child care rules</a>.</p><p>EMT Canada helps take the stress out of onboarding new staff by providing a first-aid learning solution: blended online theory with in-person skills evaluation at a convenient location, or a private group session right at your facility.</p>"
   },
   "mining": {
     "name": "Mining & Natural Resources",
-    "summary": "Train in-house using your own qualified health and safety experts, saving time, cost, and disruption to operations.",
-    "title": "Embedded instructors. Real savings.",
-    "text": "We combine EMT Canada’s blended learning software with your worksite health and safety experts to deliver a customized, cost-saving solution. Theory is taught online in digestible, interactive modules at each employee’s own pace. Then we train one of your own qualified health and safety experts to evaluate the skills, meaning you only dedicate one day of staff time to in-person training.",
+    "summary": "Train in-house using your own qualified health and safety experts, so skills are evaluated on your own site.",
+    "title": "Your own evaluator, on site",
+    "text": "We combine EMT Canada’s blended learning software with your worksite health and safety experts to deliver training on your site. Theory is taught online in digestible, interactive modules at each employee’s own pace. Then we train one of your own qualified health and safety experts to evaluate the skills. Staff then need one day for in-person training.",
     "we_provide_title": "What EMT Provides",
     "you_provide_title": "What You Provide",
     "we_provide": [
@@ -73,7 +73,7 @@
     "name": "Industrial & Manufacturing",
     "summary": "The same embedded-instructor model, adapted for your production floor, warehouse, or construction site.",
     "title": "The same model. Built for your floor.",
-    "text": "<p>Whether it’s a manufacturing plant or a construction site, the approach is the same: blended online theory paired with your own trained health and safety lead delivering the practical evaluation. One day of staff time. Massive savings potential. No drop in training quality.</p><p>Combining these two cost-saving factors (online theory plus an in-house evaluator) can result in significant savings for your bottom line without diminishing the effectiveness of your staff’s training.</p>"
+    "text": "<p>Whether it’s a manufacturing plant or a construction site, the approach is the same: blended online theory paired with your own trained health and safety lead delivering the practical evaluation. Staff need one day for the in-person part.</p><p>Tell us your headcount and we’ll quote both ways, so you can compare it with sending staff to a class.</p>"
   },
   "tracking_title": "Certification tracking, handled",
   "tracking_lead": "Do you find yourself chasing copies of certifications from your team? Is it difficult to keep track of recertification dates?",

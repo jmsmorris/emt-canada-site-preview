@@ -1,6 +1,6 @@
 {
   "hero_title": "Find the right first aid course",
-  "hero_lead": "Two or three questions, one answer, based on Ontario’s WSIB and child care rules.",
+  "hero_lead": "A few quick questions, one answer, based on Ontario’s WSIB and child care rules.",
   "results": {
     "work_basic": {
       "title": "Basic First Aid",
@@ -12,7 +12,7 @@
     },
     "childcare": {
       "title": "Intermediate First Aid with CPR Level C",
-      "text": "Ontario’s child care regulation requires standard first aid, including infant and child CPR, for centre supervisors, every employee counted in ratios, and home child care providers. Standard First Aid is now called Intermediate First Aid, and CPR Level C covers adults, children and infants."
+      "text": "Ontario’s child care regulation requires standard first aid, including infant and child CPR, for centre supervisors, every employee who may be counted toward ratios, and home child care providers. Standard First Aid is now called Intermediate First Aid, and CPR Level C covers adults, children and infants."
     },
     "home": {
       "title": "Basic First Aid, or CPR & AED on its own",
@@ -24,7 +24,7 @@
     },
     "paramedic": {
       "title": "Preparamedicine",
-      "text": "A 150-hour program that prepares you for the pace and critical thinking of a college paramedic program, with classes capped at 10. It is a preparatory program and does not qualify you to work as a paramedic."
+      "text": "A program with 128 hours of classes over eight weekends, plus exams and online study, that prepares you for the pace of a college paramedic program, with classes capped at 10. It is a preparatory program and does not qualify you to work as a paramedic."
     },
     "remote": {
       "title": "Wilderness First Aid",
@@ -32,11 +32,11 @@
     },
     "team": {
       "title": "Corporate training",
-      "text": "Private or public classes for your team, blended or in person, with certification tracking and a Lifetime Skills Guarantee."
+      "text": "Private or public classes for your team, blended or in person, with certification tracking and a Skills Guarantee."
     },
     "teach": {
       "title": "Teach our courses",
-      "text": "Paramedics, nurses and experienced instructors can join EMT Canada’s Ontario-wide network as Authorized Training Providers."
+      "text": "Paramedics, nurses and experienced instructors can join EMT Canada’s network as Authorized Training Providers."
     }
   },
   "guides_title": "Straight answers, before you book",

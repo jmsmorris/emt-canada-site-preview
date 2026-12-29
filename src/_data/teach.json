@@ -1,6 +1,6 @@
 {
   "hero_title": "Teach Our Courses",
-  "hero_lead": "Become an Authorized Training Provider in EMT Canada’s Ontario-wide network.",
+  "hero_lead": "Become an Authorized Training Provider in EMT Canada’s Ontario network.",
   "hero_button": "Apply to Become a Provider",
   "photo": "/images/cpr-aed-class.jpg",
   "photo_alt": "Two students run a CPR and AED scenario on a training manikin",
@@ -23,7 +23,7 @@
   "provides_title": "What EMT Canada provides",
   "provides_lead": "You bring the expertise. We bring the infrastructure.",
   "provides": [
-    "A complete, field-tested curriculum across our full course catalogue",
+    "A complete curriculum across our full course catalogue",
     "Our blended learning platform for theory delivery",
     "Digital certification issuance and records management",
     "Instructor training and ongoing support from our Lead Instructor",
@@ -35,7 +35,7 @@
     "Relevant clinical, EMS, or instructor credentials",
     "A suitable space and required equipment for in-person sessions",
     "Commitment to EMT Canada’s curriculum and teaching standard",
-    "Willingness to honour our Lifetime Skills Guarantee for your students"
+    "Willingness to honour our Skills Guarantee for your students"
   ],
   "apply_title": "Start the conversation.",
   "apply_text": "Tell us about your background and where you’re based. Our team will follow up about next steps and current openings in your area.",

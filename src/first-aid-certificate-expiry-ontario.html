@@ -31,34 +31,17 @@
   <div class="container grid">
     <div class="head span-5">
       <h2 id="calc-title">When does yours run out?</h2>
-      <p class="lead">Enter the month on your certificate. Nothing leaves your browser.</p>
+      <p class="lead">Enter the date on your certificate. Nothing leaves your browser.</p>
     </div>
     <div class="start-7 form" data-expiry data-months="36">
       <div class="form__row">
-        <div class="field"><label for="issued">Month issued</label><input id="issued" type="month"></div>
+        <div class="field"><label for="issued">Date issued</label><input id="issued" type="date"></div>
         <div class="field"><label for="kind">Certificate</label><select id="kind"><option value="intermediate">Intermediate (Standard) First Aid</option><option value="basic">Basic (Emergency) First Aid</option><option value="other">CPR only, or not sure</option></select></div>
       </div>
-      <p class="tool-out" data-expiry-out aria-live="polite">Pick the month on your certificate to see when it runs out.</p>
+      <p class="tool-out" data-expiry-out aria-live="polite">Pick the issue date on your certificate to see when it runs out.</p>
       <div class="actions"><button class="btn btn--quiet" type="button" data-ics-single disabled>Add a reminder to my calendar</button></div>
-      <p class="small muted">The reminder lands 3 months before expiry, while recertification is still open. Managing a team? Use the <a class="textlink" href="coverage-planner.html">shift coverage planner</a> to download reminders for everyone.</p>
+      <p class="small muted">The reminder lands 3 months before expiry, or tomorrow if that date has passed. Managing a team? Use the <a class="textlink" href="coverage-planner.html">shift coverage planner</a> to download reminders for everyone.</p>
     </div>
-  </div>
-</section>
-
-<section class="section" id="reminder" aria-labelledby="remind-title">
-  <div class="container grid">
-    <div class="head span-5">
-      <h2 id="remind-title">Get a reminder before it expires</h2>
-      <p class="lead">We&rsquo;ll email you three months ahead, while recertification is still open.</p>
-    </div>
-    <form class="form start-7" data-endpoint="" novalidate>
-      <div class="form__row">
-        <div class="field"><label for="r-email">Email*</label><input id="r-email" name="email" type="email" autocomplete="email" required></div>
-        <div class="field"><label for="r-expiry">Expiry month*</label><input id="r-expiry" name="expiry" type="month" required></div>
-      </div>
-      <div class="actions"><button class="btn" type="submit">Remind me</button></div>
-      <p class="form__help" data-form-help aria-live="polite"></p>
-    </form>
   </div>
 </section>
 

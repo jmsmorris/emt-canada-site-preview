@@ -14,7 +14,7 @@
 <link rel="icon" type="image/png" href="emt-canada-logo.png">
 {% include "org-schema.njk" %}
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Course", "name": "EMT Canada Pre-Paramedicine Program", "description": "A 150-hour pre-hospital emergency medical program preparing students for Ontario paramedic, nursing, and medical school programs. Aligned with the Paramedic Association of Canada's 2020 NOCP for Emergency Medical Responder.", "provider": {"@type": "EducationalOrganization", "name": "EMT Canada", "sameAs": "https://www.emtcanada.ca/"}, "occupationalCredentialAwarded": ["Emergency Medical Responder (NOCP)", "EMT-Basic", "CPR-BLS", "Automated External Defibrillation", "Oxygen Administration"], "timeRequired": "PT150H", "educationalCredentialAwarded": "Intermediate First Aid and CPR-BLS, AED, Oxygen Administration, Emergency Medical Responder (2020 NOCP), EMT-Basic, Preparamedicine Program Attendance Certificate"}
+{"@context": "https://schema.org", "@type": "Course", "name": "EMT Canada Preparamedicine program", "description": "A preparatory program with 128 hours of classes over eight weekends, plus exams and online study, for people heading to paramedic, nursing or medical school. It does not qualify anyone to work as a paramedic.", "provider": {"@type": "EducationalOrganization", "name": "EMT Canada", "sameAs": "https://www.emtcanada.ca/"}, "educationalCredentialAwarded": "Course certificates: Intermediate First Aid and CPR-BLS, AED, Oxygen Administration, Emergency Medical Responder, EMT-Basic, Preparamedicine Program Attendance Certificate"}
 </script>
 <script type="application/ld+json">
 {{ preparamedicine.faq | faqSchema | safe }}
@@ -34,7 +34,7 @@
 <section class="hero-banner" aria-labelledby="hero-title">
   <div class="container grid">
     <div class="span-6 prep-hero__text">
-      <h1 id="hero-title">Ontario&rsquo;s first paramedic preparatory program</h1>
+      <h1 id="hero-title">Get ready for paramedic school</h1>
       <p class="lead">{{ preparamedicine.hero_lead | e }}</p>
       <div class="actions">
         <a class="btn" href="{{ preparamedicine.registration_url }}">Register with our partner</a>
@@ -58,40 +58,24 @@
   </div>
 </section>
 
-<section class="section" aria-labelledby="reality-title">
-  <div class="container grid">
-    <div class="span-5 prep-reality">
-      <h2 id="reality-title">More likely to fail than graduate</h2>
-      <p>Ontario paramedic programs have failure rates approaching 60%. Think about that for a moment. More than half of the students who start their dream of becoming a paramedic never finish. We believe it&rsquo;s because a critical piece of training is simply missing before students ever step into the classroom.</p>
-    </div>
-    <div class="start-7">
-      <dl class="figures">
-        <div><dt>of students who start an Ontario paramedic program don&rsquo;t finish it.</dt><dd>~60%</dd></div>
-        <div><dt>of our graduates who attended paramedic programs since 2020 have successfully completed them.</dt><dd>100%</dd></div>
-      </dl>
-      <p class="prep-reality__close">That&rsquo;s not luck. That&rsquo;s preparation.</p>
-    </div>
-  </div>
-</section>
-
 <section class="section section--well" aria-labelledby="who-title">
   <div class="container">
     <div class="head prep-who__head">
       <h2 id="who-title">Is this program right for you?</h2>
-      <p class="lead">The EMT Canada Pre-Paramedicine Program is ideally suited for anyone considering taking a Paramedic Program, a Nursing Program, or Medical School, to boost your application and gain emergency medical training at a Paramedic level. Equally beneficial for Firefighters and Industrial Medical Responders.</p>
+      <p class="lead">The EMT Canada Preparamedicine program is ideally suited for anyone considering taking a Paramedic Program, a Nursing Program, or Medical School, and for firefighters and industrial medical responders.</p>
     </div>
     <ul class="prep-who">
       <li>
         <h3>Paramedic &amp; Nursing Applicants</h3>
-        <p>Bridge the gap between acceptance and success. Enter your program already thinking and working like a medic.</p>
+        <p>Practise the skills and equipment your program will use before you start it.</p>
       </li>
       <li>
         <h3>Medical School Applicants</h3>
-        <p>Build practical prehospital experience and a standout certification suite before your first day of medical school.</p>
+        <p>Get hands-on prehospital practice before your first day of medical school.</p>
       </li>
       <li>
         <h3>Firefighters &amp; Industrial Responders</h3>
-        <p>Upgrade your emergency medical response skills to paramedic level alongside your existing certifications.</p>
+        <p>Add Emergency Medical Responder training to your existing certifications.</p>
       </li>
     </ul>
     <p class="prep-who__link"><a class="textlink" href="{{ preparamedicine.registration_url }}">Connect with our local partner</a></p>
@@ -101,14 +85,13 @@
 <section class="section" id="program" aria-labelledby="program-title">
   <div class="container">
     <div class="head">
-      <h2 id="program-title">150 hours beyond EMT-Basic</h2>
+      <h2 id="program-title">What the program covers</h2>
     </div>
     <dl class="facts prep-facts">
-      <div><dt>The program</dt><dd>The EMT Canada Pre-Paramedicine program is a 150-hour pre-hospital emergency medical program that exceeds the US Department of Transportation Emergency Medical Technician-Basic (EMT-B) program, the entry-level standard for ambulance service employment for many States.</dd></div>
-      <div><dt>Texas</dt><dd>The program has been deemed to meet and exceed the EMT-Basic training curriculum for the State of Texas by the Texas Commission on Fire Protection.</dd></div>
-      <div><dt>Canada</dt><dd>Our program follows the 2020 Paramedic Association of Canada National Occupational Competency Profile (NOCP) for Emergency Medical Responder. In several provinces in Canada, an EMR is the EMS provider entry level of care.</dd></div>
+      <div><dt>The program</dt><dd>128 hours of classes over eight weekends, plus exams, with online study before and during the program.</dd></div>
+      <div><dt>Level</dt><dd>It covers first aid, CPR-BLS and Emergency Medical Responder skills. That is responder-level training, below the paramedic level taught in college.</dd></div>
       <div><dt>What you walk away with</dt><dd>
-        <p>We are proud to offer extra certifications for content that is included within the EMT Pre-Paramedicine Program. All of the content from each certification is taught in its entirety. Nothing is glossed over.</p>
+        <p>You receive a course certificate for each part below. These are certificates of training, not licences.</p>
         <ul class="prep-certs">
 {%- for c in preparamedicine.certifications %}
           <li>{{ c | e }}</li>
@@ -116,7 +99,7 @@
         </ul>
       </dd></div>
     </dl>
-    <p class="prep-notice"><strong>Important:</strong> The EMT / Pre-Paramedicine program is a preparatory program and does not grant a successful candidate the opportunity to work as a Paramedic upon completion.</p>
+    <p class="prep-notice"><strong>Important:</strong> The Preparamedicine program is a preparatory program and does not grant a successful candidate the opportunity to work as a Paramedic upon completion.</p>
   </div>
 </section>
 
@@ -128,8 +111,8 @@
     <div class="start-7 prose">
       <h2 id="sim-title">Simulation that makes the lesson stick</h2>
       <p>Participants are given pre-course reading assignments enriched with in-class discussions and skills practice. You&rsquo;ll enjoy experiential learning and simulation using trained casualty actors and theatrical make-up: immersive, low-stress, and genuinely fun.</p>
-      <p>Our Gaumard High Fidelity Simulators provide a unique opportunity for Simulator Education. HAL is a wireless, tetherless prehospital patient simulator. With no external tubes or wires, HAL can be used in real-world-style accident simulations while you diagnose and treat using real monitoring and resuscitation equipment, controllable from up to 300 metres away.</p>
-      <p>By the end of the program, each participant will have learned how to use every piece of medical and transport equipment they&rsquo;ll encounter during their paramedic program, so when they get there, they can focus on higher-level learning instead of figuring out the gear.</p>
+      <p>Our Gaumard High Fidelity Simulators provide a unique opportunity for Simulator Education. HAL is a wireless, tetherless prehospital patient simulator. With no external tubes or wires, HAL can be used in real-world-style accident simulations while you diagnose and treat using real monitoring and resuscitation equipment.</p>
+      <p>By the end of the program, you will have practised with the kinds of medical and transport equipment used in paramedic programs.</p>
     </div>
   </div>
 </section>
@@ -141,13 +124,13 @@
       <p class="lead">We care more about your success than your tuition.</p>
     </div>
     <div class="start-7 prose">
-      <p>Anyone can apply to a paramedic program. Very few students arrive truly ready for one. Our Pre-Paramedicine Program is designed to bridge the gap between being accepted and being successful, preparing you for the pace, expectations, and critical thinking required so you can hit the ground running while others struggle to keep up.</p>
-      <p>We&rsquo;re not interested in telling every student they&rsquo;re ready. If we believe you need more preparation before entering a paramedic program, we&rsquo;ll tell you honestly, identify your weaknesses, and help you strengthen them. Because we&rsquo;d rather delay your start than watch you become another statistic.</p>
+      <p>Preparamedicine is designed to prepare you for the pace, expectations and critical thinking of a college paramedic program.</p>
+      <p>We&rsquo;re not interested in telling every student they&rsquo;re ready. If we believe you need more preparation before entering a paramedic program, we&rsquo;ll tell you honestly, identify your weaknesses, and help you strengthen them.</p>
     </div>
     <ul class="prep-rows span-12">
       <li>
         <h3>Capped at 10 participants</h3>
-        <p>Compare that to roughly 50 students in a typical college paramedic program. You&rsquo;ll receive maximum personal attention during every session, not just when you flag down an instructor.</p>
+        <p>A small group, so you get time with the instructor in every session.</p>
       </li>
       <li>
         <h3>Extra time, no extra charge</h3>
@@ -156,8 +139,7 @@
       <li>
         <h3>Learn until you&rsquo;re ready</h3>
         <div>
-          <p>Many students choose to take our program more than once to sharpen their knowledge and confidence before applying to college. That&rsquo;s why, if you complete our Pre-Paramedicine Program and want to take it again, you never pay for it a second time. In fact, you never have to pay for any eligible course with us again.</p>
-          <p>Review. Refresh. Reinforce your skills. As many times as you need. Because your success is our mission.</p>
+          <p>Complete the program, and if you want to take it again you don&rsquo;t pay a second time. Some other courses are included too: ask us which ones are eligible.</p>
         </div>
       </li>
     </ul>
@@ -184,7 +166,7 @@
   <div class="container grid">
     <div class="span-5 prep-register">
       <h2 id="register-title">Ready to register for Preparamedicine?</h2>
-      <p>We are thrilled to partner with Kitchener First Aid and CPR Training to offer this unique, one-of-a-kind program. Use the link below to find further program details including tuition and upcoming course dates.</p>
+      <p>Kitchener First Aid and CPR Training runs registration. Their page has the full list of dates and the payment options.</p>
       <div class="actions"><a class="btn" href="{{ preparamedicine.registration_url }}">Register with our partner</a></div>
       <p class="prep-ready"><a class="textlink" href="prepare-for-paramedic-school-ontario.html#ready">Not sure you’re ready? Take the six-question check</a></p>
     </div>

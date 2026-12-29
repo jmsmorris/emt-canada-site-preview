@@ -159,7 +159,7 @@
       <p class="lead">{{ corporate.contact_lead | e }}</p>
       {{ corporate.contact_text | safe }}
     </div>
-    <form class="form start-7" data-endpoint="{{ site.form_endpoint }}" data-form-name="Group quote" novalidate>
+    <form class="form start-7" data-endpoint="{{ site.form_endpoint }}" data-email="{{ site.email }}" data-phone="{{ site.phone }}" data-form-name="Group quote" novalidate>
       <input type="hidden" name="form" value="Group quote">
       <div class="form__row">
         <div class="field"><label for="fn">First name *</label><input id="fn" name="first_name" type="text" autocomplete="given-name" required></div>
@@ -179,6 +179,7 @@
       </div>
       <div class="field"><label for="q-when">Preferred timing</label><select id="q-when" name="timing"><option value="">Flexible</option><option>Within a month</option><option>In 1 to 3 months</option><option>Later this year</option></select></div>
       <div class="field"><label for="msg">Anything else we should know?</label><textarea id="msg" name="message" rows="4"></textarea></div>
+      {% include "form-note.njk" %}
       <div class="actions"><button class="btn" type="submit">Request a group quote</button></div>
       <p class="form__help" data-form-help aria-live="polite"></p>
     </form>

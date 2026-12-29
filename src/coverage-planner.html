@@ -55,8 +55,8 @@
           <button class="btn btn--quiet" type="button" data-add-aider>Add a first aider</button>
           <details class="planner__import">
             <summary>Paste a list from a spreadsheet</summary>
-            <div class="field"><label for="import-text">One person per line: Name, Basic or Intermediate, YYYY-MM (expiry)</label>
-            <textarea id="import-text" rows="4" data-import-text placeholder="Sam Lee, Intermediate, 2027-05"></textarea></div>
+            <div class="field"><label for="import-text">One person per line: Name, Basic or Intermediate, YYYY-MM-DD (expiry)</label>
+            <textarea id="import-text" rows="4" data-import-text placeholder="Sam Lee, Intermediate, 2027-05-14"></textarea></div>
             <button class="btn btn--quiet" type="button" data-import>Add these people</button>
             <p class="form__help" data-import-help aria-live="polite"></p>
           </details>
@@ -85,7 +85,7 @@
       <div class="planner__row planner__row--aider">
         <div class="field"><label data-for="aider-name">Name</label><input data-id="aider-name" name="aider-name" type="text" autocomplete="off"></div>
         <div class="field"><label data-for="aider-kind">Certificate</label><select data-id="aider-kind" name="aider-kind"><option value="intermediate">Intermediate (Standard)</option><option value="basic">Basic (Emergency)</option></select></div>
-        <div class="field"><label data-for="aider-expiry">Expires</label><input data-id="aider-expiry" name="aider-expiry" type="month"></div>
+        <div class="field"><label data-for="aider-expiry">Expires</label><input data-id="aider-expiry" name="aider-expiry" type="date"></div>
         <button class="planner__remove" type="button" data-remove aria-label="Remove this first aider">Remove</button>
         <fieldset class="choices planner__chips"><legend class="small">Works on</legend><div class="choices__opts" data-aider-shifts></div></fieldset>
       </div>

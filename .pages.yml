@@ -112,6 +112,10 @@ content:
           - name: label
             label: What it means
             type: string
+      - name: stats_note
+        label: Where the numbers come from
+        type: text
+        description: Small print under the track record numbers. Leave empty to hide it.
       - name: clients_title
         label: Clients section heading
         type: string
@@ -337,6 +341,10 @@ content:
         label: Basic First Aid
         type: object
         fields:
+          - name: price
+            label: Lowest price
+            type: string
+            description: The lowest price among the providers, for example from $95. Updates the course and location pages. The search descriptions (Search titles & descriptions screen) and llms.txt repeat the prices, so change those too.
           - name: summary
             label: One-line summary (course list near the top)
             type: text
@@ -359,6 +367,10 @@ content:
         label: Intermediate First Aid
         type: object
         fields:
+          - name: price
+            label: Lowest price
+            type: string
+            description: The lowest price among the providers, for example from $95. Updates the course and location pages. The search descriptions (Search titles & descriptions screen) and llms.txt repeat the prices, so change those too.
           - name: summary
             label: One-line summary (course list near the top)
             type: text
@@ -384,6 +396,10 @@ content:
         label: CPR & AED
         type: object
         fields:
+          - name: price
+            label: Lowest price
+            type: string
+            description: The lowest price among the providers, for example from $95. Updates the course and location pages. The search descriptions (Search titles & descriptions screen) and llms.txt repeat the prices, so change those too.
           - name: summary
             label: One-line summary (course list near the top)
             type: text
@@ -551,6 +567,10 @@ content:
         label: Website
         type: string
         description: Full link, starting with http:// or https://
+      - name: note
+        label: Note for visitors
+        type: text
+        description: Shown on this provider's page as "Before you go", for example a change of venue. Leave empty for none.
       - name: booking
         label: Booking links
         type: object

@@ -46,7 +46,7 @@
     },
     {
       "source": "/blank",
-      "destination": "/contact#policies",
+      "destination": "/policies",
       "permanent": true
     },
     {

@@ -1,7 +1,7 @@
 {
   "title": "First aid rules for Ontario child care",
   "lead": "Who needs which certificate under Ontario’s child care regulation, in plain words.",
-  "checked": "2026-11-29",
+  "checked": "2026-12-29",
   "author": "Jeff Frenette",
   "list_name": "First aid rules for child care",
   "summary": "Who needs what under Ontario’s child care regulation.",
@@ -9,7 +9,7 @@
   "sections": [
     {
       "heading": "Who needs it",
-      "body": "<p>Section 58(2) of O. Reg. 137/15, under the Child Care and Early Years Act, 2014, lists three groups:</p><ol><li>Every supervisor of a child care centre.</li><li>Every employee of a child care centre who may be counted toward the required ratios.</li><li>Every provider of home child care.</li></ol><p>A person is exempt only if the ministry&rsquo;s director is satisfied that a disability prevents them from getting the certification. Section 34 also requires a first aid kit and a first aid manual at every centre and home child care premises.</p>",
+      "body": "<p>Section 58(2) of O. Reg. 137/15, under the Child Care and Early Years Act, 2014, lists three groups:</p><ol><li>Every supervisor of a child care centre.</li><li>Every employee of a child care centre who may be counted toward the required ratios.</li><li>Every provider of home child care.</li></ol><p>A person is exempt if the ministry&rsquo;s director is satisfied that a disability prevents them from getting the certification.</p><p><strong>New hires:</strong> under section 58(4), a centre may employ someone who isn&rsquo;t certified yet for up to three months. The centre must require them to certify as soon as reasonably possible, the time needed to certify must justify it, and a certified person must be close enough to respond whenever the new hire is supervising children. This does not apply to the centre&rsquo;s supervisor.</p><p>Section 34 also requires a first aid kit and a first aid manual at every centre and home child care premises.</p>",
       "table": {
         "columns": [],
         "rows": []
@@ -88,7 +88,7 @@
     },
     {
       "question": "Does every staff member need first aid?",
-      "answer": "The regulation names centre supervisors, every employee who may be counted toward ratios, and every home child care provider."
+      "answer": "The regulation names centre supervisors, every employee who may be counted toward ratios, and every home child care provider. A centre may employ someone who isn’t certified yet for up to three months, on conditions set out in section 58(4). That exception does not cover supervisors."
     },
     {
       "question": "Is Basic First Aid enough for child care?",

@@ -113,7 +113,7 @@ export default function (eleventyConfig) {
       alternateName: "EMT Canada",
       url: SITE,
       logo: SITE + "emt-canada-logo.png",
-      description: "Ontario-wide network of WSIB-approved First Aid, CPR/AED, and Pre-Paramedicine training delivered by working paramedics, nurses, and physicians.",
+      description: "WSIB-approved provider of Basic and Intermediate First Aid in Ontario, with CPR/AED courses and the Preparamedicine program, taught through local affiliate providers.",
       email: site.email,
       telephone: phoneE164(site.phone),
       address: { "@type": "PostalAddress", streetAddress: "116 Reiner Cres", addressLocality: "Wellesley", addressRegion: "ON", postalCode: "N0B 2T0", addressCountry: "CA" },

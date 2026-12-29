@@ -1,0 +1,5 @@
+{#- Until the form address on the Contact details screen is filled in, forms open an
+    email with the answers in it (see "Forms" in site.js). This says so up front. -#}
+{%- if not site.form_endpoint %}
+      <p class="form__help">This opens an email to {{ site.email }} with your answers filled in. Check it, then press send.</p>
+{%- endif %}

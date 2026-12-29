@@ -52,7 +52,7 @@
   <div class="container">
     <div class="head">
       <h2 id="courses-title">{{ home.courses_title | e }}</h2>
-      <p class="lead">{{ home.courses_lead | e }} Not sure which one? <a class="textlink" href="course-finder.html">Answer two questions</a>.</p>
+      <p class="lead">{{ home.courses_lead | e }} Not sure which one? <a class="textlink" href="course-finder.html">Answer a few questions</a>.</p>
     </div>
     <ul class="index">
 {%- for c in home.courses %}
@@ -74,7 +74,9 @@
         <div><dt>{{ st.label | e }}</dt><dd>{{ st.figure | e }}</dd></div>
 {%- endfor %}
       </dl>
-      <img class="wsib-badge" src="images/wsib-approved-training-provider.png" width="512" height="374" alt="WSIB Ontario First Aid Program Approved Training Provider badge, with a QR code to verify EMT Canada's approval" loading="lazy">
+      {% if home.stats_note %}<p class="form__help">{{ home.stats_note | e }}</p>{% endif %}
+      <p><a class="textlink" href="https://wsibcontent.ca/first-aid-new/first-aid-directory-en.html">Find EMT Canada on WSIB’s approved list</a></p>
+      <img class="wsib-badge" src="images/wsib-approved-training-provider.png" width="512" height="374" alt="WSIB Ontario First Aid Program Approved Training Provider badge" loading="lazy">
     </div>
   </div>
 </section>
@@ -86,14 +88,14 @@
       <p class="lead">Check your workplace, pick a course or practise the CPR rhythm. <a class="textlink" href="resources.html">See all guides and tools</a></p>
     </div>
     <ul class="tiles">
-      <li><a class="tile" href="coverage-planner.html"><h3>Shift coverage planner</h3><p>Check every shift against the WSIB first aid rule and spot certificates about to expire.</p><span class="tile__go">Check your shifts</span></a></li>
-      <li><a class="tile" href="course-finder.html"><h3>Course finder</h3><p>Two or three questions, one answer, for work, child care, school or paramedic school.</p><span class="tile__go">Find your course</span></a></li>
+      <li><a class="tile" href="coverage-planner.html"><h3>Shift coverage planner</h3><p>Check every shift against the WSIB first aid rule and spot certificates close to expiry.</p><span class="tile__go">Check your shifts</span></a></li>
+      <li><a class="tile" href="course-finder.html"><h3>Course finder</h3><p>A few quick questions, one answer, for work, child care, school or paramedic school.</p><span class="tile__go">Find your course</span></a></li>
       <li><a class="tile" href="cpr-rhythm-trainer.html"><h3>CPR rhythm trainer</h3><p>Tap along to the adult rate of 100 to 120 compressions a minute.</p><span class="tile__go">Try the rhythm</span></a></li>
     </ul>
   </div>
 </section>
 
-<section class="section section--well" aria-labelledby="clients-title">
+{% if home.clients.length %}<section class="section section--well" aria-labelledby="clients-title">
   <div class="container grid">
     <div class="head span-5">
       <h2 id="clients-title">{{ home.clients_title | e }}</h2>
@@ -105,7 +107,7 @@
 {%- endfor %}
     </ul>
   </div>
-</section>
+</section>{% endif %}
 
 <section class="section section--l" aria-labelledby="team-title">
   <div class="container grid">

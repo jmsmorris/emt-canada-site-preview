@@ -1,6 +1,6 @@
 {
-  "hero_title": "First aid taught by working paramedics",
-  "hero_lead": "WSIB-approved first aid and CPR courses across Ontario.",
+  "hero_title": "First aid from emergency care professionals",
+  "hero_lead": "WSIB-approved first aid courses, with CPR and AED, through local providers in Ontario.",
   "start_title": "Where do you want to start?",
   "doors": [
     {
@@ -11,7 +11,7 @@
     },
     {
       "title": "I’m training a team",
-      "text": "On-site groups, crews and whole workplaces, anywhere in Ontario.",
+      "text": "On-site groups, crews and whole workplaces, with travel in Ontario by request.",
       "link_label": "Get a group quote",
       "link": "corporate-training.html#contact"
     },
@@ -23,7 +23,7 @@
     }
   ],
   "courses_title": "From one-day CPR to paramedic prep",
-  "courses_lead": "Every course is built and taught by paramedics, flight medics and ER nurses.",
+  "courses_lead": "Courses developed by a paramedic and led by people who work in emergency care.",
   "courses": [
     {
       "name": "Basic First Aid & CPR",
@@ -37,12 +37,12 @@
     },
     {
       "name": "Advanced Courses",
-      "description": "For first responders and medical professionals, including wilderness first aid.",
+      "description": "Wilderness first aid and paramedic school preparation, with Advanced First Aid coming soon.",
       "link": "advanced-courses.html"
     },
     {
       "name": "Preparamedicine",
-      "description": "Ontario’s first intensive prep program for paramedic, nursing and medical students.",
+      "description": "A preparatory program for future paramedic, nursing and medical students.",
       "link": "preparamedicine.html"
     },
     {
@@ -68,13 +68,14 @@
     },
     {
       "figure": "100%",
-      "label": "of Preparamedicine graduates since 2020 who started a paramedic program finished it"
+      "label": "of surveyed Preparamedicine graduates since 2020 who started a paramedic program finished it"
     },
     {
       "figure": "WSIB",
-      "label": "Ontario approved first aid training provider"
+      "label": "approved provider of Basic and Intermediate First Aid"
     }
   ],
+  "stats_note": "Learner numbers and years come from EMT Canada’s own records. The graduate figure comes from our student surveys.",
   "clients_title": "Who trains with us",
   "clients_lead": "Universities, school boards, parks and field crews across the province.",
   "clients": [
@@ -95,7 +96,7 @@
     "City of Waterloo"
   ],
   "team_title": "Taught by people who do the job",
-  "team_lead": "Classes are relaxed and hands-on, led by someone from the field, so every skill holds up in a real emergency.",
+  "team_lead": "Classes are relaxed and hands-on, led by someone from the field who can explain why each step matters.",
   "contact_title": "Find a course near you",
   "contact_lead": "A workplace group, a Preparamedicine seat or one CPR refresher: tell us what you need and we will point you to the right course and provider."
 }

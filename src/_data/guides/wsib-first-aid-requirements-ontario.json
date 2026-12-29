@@ -1,7 +1,7 @@
 {
   "title": "WSIB first aid requirements in 2026",
   "lead": "What every Ontario workplace needs since WSIB updated its First Aid Program on June 22, 2026.",
-  "checked": "2026-11-29",
+  "checked": "2026-12-29",
   "author": "Jeff Frenette",
   "list_name": "WSIB first aid requirements in 2026",
   "summary": "What every Ontario workplace needs since the June 22, 2026 update.",
@@ -45,6 +45,15 @@
       "after_table": "<p>There is no fixed ratio of first aiders to staff. You need at least one certified person on site at all times, and WSIB suggests planning so a first aider can reach anyone who is hurt within two minutes. Don&rsquo;t pick someone who is often off site or in closed meetings.</p>"
     },
     {
+      "heading": "What else Regulation 1101 requires",
+      "body": "<ul><li>A first aid station with a first aid box, stocked to the list for your shift size, in the charge of a certified worker who works nearby.</li><li>WSIB&rsquo;s Form 82 poster, plus the certificates of the first aiders on duty, on display.</li><li>First aid boxes inspected at least every three months, with each inspection dated and signed.</li><li>A written record of every accident and the first aid given.</li><li>A stretcher and two blankets for 16 to 199 workers on a shift, and a first aid room for 200 or more.</li></ul>",
+      "table": {
+        "columns": [],
+        "rows": []
+      },
+      "after_table": ""
+    },
+    {
       "heading": "Who pays for the training",
       "body": "<p>The employer pays for the training of designated first aiders, including their wages while they train. If you make a first aid certificate a condition of hiring, the applicant pays.</p>",
       "table": {
@@ -55,7 +64,7 @@
     },
     {
       "heading": "Choosing a provider",
-      "body": "<p>WSIB asks you to confirm a provider is on its approved list before you pay, and notes that some approved providers work through affiliated providers. EMT Canada delivers Basic and Intermediate First Aid across Ontario through its network of local training providers, blended (theory online, skills in person) or fully in person.</p>",
+      "body": "<p>WSIB asks you to confirm a provider is on its approved list before you pay, and notes that some approved providers work through affiliated providers. EMT Canada delivers Basic and Intermediate First Aid through local training providers in Kitchener, Mississauga and Toronto. Check for EMT Canada on <a href=\"https://wsibcontent.ca/first-aid-new/first-aid-directory-en.html\">WSIB&rsquo;s approved provider list</a>. Classes are blended (theory online, skills in person), or fully in person.</p>",
       "table": {
         "columns": [],
         "rows": []

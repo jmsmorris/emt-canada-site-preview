@@ -15,5 +15,5 @@
 {%- endfor %}
   </ul>
 {%- endif %}
-  <p class="book__else">{% if rows.length %}Not near any of these, or want us to find a date?{% else %}Our providers book {{ bookName }} by request.{% endif %} <a class="textlink" href="#request" data-seat="{{ bookName | e }}">Request a seat</a></p>
+  <p class="book__else">{% if rows.length %}Not near any of these, or want us to find a date?{% else %}All our providers offer {{ bookName }}. Ask us for dates.{% endif %} <a class="textlink" href="#request" data-seat="{{ bookName | e }}">Request a seat</a></p>
 </div>

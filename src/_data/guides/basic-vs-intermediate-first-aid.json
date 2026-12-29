@@ -1,7 +1,7 @@
 {
   "title": "Basic or Intermediate First Aid?",
   "lead": "The two workplace levels in Ontario, side by side, with the CPR level each one includes.",
-  "checked": "2026-11-29",
+  "checked": "2026-12-29",
   "author": "Jeff Frenette",
   "list_name": "Basic or Intermediate First Aid?",
   "summary": "The difference in hours, content and who needs which.",
@@ -65,7 +65,7 @@
     },
     {
       "heading": "What Intermediate adds",
-      "body": "<p>Intermediate First Aid goes further into trauma, environmental emergencies and sudden illness. It is the level most larger Ontario workplaces need, and the level Ontario&rsquo;s child care regulation requires.</p>",
+      "body": "<p>Intermediate First Aid goes further into trauma, environmental emergencies and sudden illness. It is the level WSIB requires at least one person to hold on shifts of 6 or more, and the level Ontario&rsquo;s child care regulation requires.</p>",
       "table": {
         "columns": [],
         "rows": []
@@ -74,7 +74,7 @@
     },
     {
       "heading": "Which CPR level comes with it",
-      "body": "<ul><li><strong>Level A:</strong> adults only.</li><li><strong>Level C:</strong> adults, children and infants. Choose this for child care, schools and parents.</li><li><strong>CPR-BLS:</strong> what healthcare providers typically need.</li></ul><p>Not sure? The <a href=\"course-finder.html\">course finder</a> asks two questions and names the right course.</p>",
+      "body": "<ul><li><strong>Level A:</strong> adults only.</li><li><strong>Level C:</strong> adults, children and infants. Choose this for child care, schools and parents.</li><li><strong>CPR-BLS:</strong> what healthcare providers typically need.</li></ul><p>Not sure? The <a href=\"course-finder.html\">course finder</a> asks a few quick questions and names the right course.</p>",
       "table": {
         "columns": [],
         "rows": []

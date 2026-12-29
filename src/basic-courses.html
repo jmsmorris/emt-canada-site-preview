@@ -14,7 +14,7 @@
 <link rel="icon" type="image/png" href="emt-canada-logo.png">
 {% include "org-schema.njk" %}
 <script type="application/ld+json">
-[{{ { name: "Basic First Aid", alternateName: "Emergency First Aid", description: "WSIB-approved Basic First Aid (formerly Emergency First Aid) and CPR/AED for workplaces, schools and individuals across Ontario, taught by working paramedics.", path: "basic-courses", duration: "PT8H" } | courseSchema(providers) | safe }}, {{ firstaid.faq | faqSchema | safe }}]
+[{{ { name: "Basic First Aid", alternateName: "Emergency First Aid", description: "WSIB-approved Basic First Aid (formerly Emergency First Aid) and CPR/AED for workplaces, schools and individuals in Ontario, taught by paramedics, nurses and experienced instructors.", path: "basic-courses", duration: "PT8H" } | courseSchema(providers) | safe }}, {{ firstaid.faq | faqSchema | safe }}]
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -51,8 +51,9 @@
         <div><dt>Courses</dt><dd>Basic First Aid (formerly Emergency First Aid), Intermediate First Aid (formerly Standard First Aid), and CPR &amp; AED at Level A, Level C or BLS</dd></div>
         <div><dt>Basic First Aid</dt><dd>{{ firstaid.basic.online }} online, then {{ firstaid.basic.blended_in_person }} in person; or {{ firstaid.basic.in_person }} fully in person</dd></div>
         <div><dt>Intermediate First Aid</dt><dd>{{ firstaid.intermediate.online }} online, then {{ firstaid.intermediate.blended_in_person }} in person; or {{ firstaid.intermediate.in_person }} fully in person</dd></div>
+        <div><dt>Prices</dt><dd>Basic {{ firstaid.basic.price }}, Intermediate {{ firstaid.intermediate.price }}, CPR on its own {{ firstaid.cpr.price }}. Each provider sets its own prices, so check when you book.</dd></div>
         <div><dt>Which one</dt><dd>Basic for workplaces with 5 or fewer people per shift; Intermediate for 6 or more, and for Ontario child care staff. <a class="textlink" href="course-finder.html">Course finder</a></dd></div>
-        <div><dt>Taught by</dt><dd>Paramedic instructors, through local training providers across Ontario</dd></div>
+        <div><dt>Taught by</dt><dd>Paramedics, nurses and experienced instructors, through local training providers</dd></div>
         <div><dt>Book</dt><dd>Directly with a local provider: <a class="textlink" href="#book-basic">Basic</a>, <a class="textlink" href="#book-intermediate">Intermediate</a> or <a class="textlink" href="#book-cpr">CPR</a></dd></div>
     </dl>
   </div>
@@ -75,16 +76,16 @@
   <div class="container">
     <div class="head">
       <h2 id="delivery-title">Blended Learning or Fully In-Person</h2>
-      <p class="lead">You choose the delivery that works best for your schedule.</p>
+      <p class="lead">All our providers offer both. For fully in-person dates, <a class="textlink" href="#request">ask us</a>.</p>
     </div>
     <div class="grid delivery">
       <div class="span-6">
         <h3>Blended Learning</h3>
-        <p><strong>Our most popular option.</strong> Complete the theory online at your own pace through our learning management system portal. Once done, attend an in-person skills consolidation at one of our Approved Training Providers to learn and demonstrate skills.</p>
+        <p>Complete the theory online at your own pace through our learning management system portal. Once done, attend an in-person skills consolidation with one of our affiliate training providers to learn and demonstrate skills.</p>
       </div>
       <div class="start-7">
         <h3>Fully In-Person</h3>
-        <p>Ideally suited for those who prefer to learn both the theory and practical portions of the course fully in-person with one of our Paramedic Instructors in a single sitting.</p>
+        <p>Ideally suited for those who prefer to learn both the theory and practical portions of the course fully in-person with one of our instructors. All our providers offer it: ask for dates.</p>
       </div>
       <div class="span-12 table-wrap">
         <table class="plain">
@@ -173,20 +174,20 @@
   <div class="container">
     <div class="head providers__head">
       <h2 id="providers-title">EMT Canada Affiliate Training Providers</h2>
-      <p class="lead">Our WSIB-authorized affiliate training providers deliver high-quality courses led by experienced paramedic instructors: the same curriculum and standards you expect from EMT Canada directly.</p>
+      <p class="lead">EMT Canada is the WSIB-approved provider and issues your certificate. These local affiliates teach the course.</p>
     </div>
     <ul class="providers">
 {%- for p in providers %}
       <li>
         <h3>{{ p.name | e }}</h3>
         <p><a class="textlink" href="{{ p | areaSlug }}.html">Courses in {{ p.city | e }}</a></p>
-        <p class="providers__addr">{{ p.street }}, {{ p.city }}, ON {{ p.postal_code }}</p>
+        <p class="providers__addr">{{ p.street }}, {{ p.city }}, ON {{ p.postal_code }}</p>{% if p.note %}
+        <p>{{ p.note | e }}</p>{% endif %}
         <p>{{ p.area | e }}</p>
         <p class="providers__contact"><strong>{{ p.phone }}</strong>{% if p.website %}<br><a class="textlink" href="{{ p.website }}">{{ p.website | hostname }}</a>{% endif %}</p>
       </li>
 {%- endfor %}
     </ul>
-    <p class="providers__note">New affiliate agency listing coming to the EMT Family: <a class="textlink" href="contact.html">contact us</a> to stay updated.</p>
   </div>
 </section>
 

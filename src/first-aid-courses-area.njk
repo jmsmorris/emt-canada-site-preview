@@ -10,7 +10,7 @@ permalink: "{{ p | areaSlug }}.html"
     so a new provider gets its own page as soon as it is added. -#}
 {%- set slug = p | areaSlug -%}
 {%- set title = "First Aid Courses in " + p.city + " | EMT Canada" -%}
-{%- set description = "WSIB-approved Basic and Intermediate First Aid and CPR in " + p.city + ", taught by paramedic instructors at " + p.name + ", " + p.street + ". Blended or fully in person." -%}
+{%- set description = "WSIB-approved Basic and Intermediate First Aid in " + p.city + ", with CPR and AED, from " + p.name + ", an EMT Canada affiliate at " + p.street + "." -%}
 {%- set nearby = towns | townsServed(p, providers) -%}
 <!DOCTYPE html>
 <html lang="en-CA">
@@ -44,7 +44,7 @@ permalink: "{{ p | areaSlug }}.html"
   <div class="container grid">
     <h1 id="hero-title" class="span-7">First aid courses in {{ p.city | e }}</h1>
     <div class="start-8">
-      <p class="lead">WSIB-approved Basic and Intermediate First Aid and CPR, taught by paramedic instructors at {{ p.name | e }}.</p>
+      <p class="lead">WSIB-approved Basic and Intermediate First Aid, with CPR and AED, from {{ p.name | e }}.</p>
       <div class="actions"><a class="btn" href="#courses">Book a course</a><a class="btn btn--quiet" href="tel:{{ p.phone | digits }}">Call {{ p.phone }}</a></div>
     </div>
   </div>
@@ -56,9 +56,12 @@ permalink: "{{ p | areaSlug }}.html"
   <div class="container grid">
     <h2 class="span-4" id="where-title">Where and who</h2>
     <dl class="facts start-5 span-8">
-        <div><dt>Provider</dt><dd>{{ p.name | e }}, an EMT Canada affiliate training provider</dd></div>
+        <div><dt>Provider</dt><dd>{{ p.name | e }}, an EMT Canada affiliate. EMT Canada holds the WSIB approval and issues your certificate</dd></div>
         <div><dt>Address</dt><dd>{{ p.street }}, {{ p.city }}, ON {{ p.postal_code }}. <a class="textlink" href="https://www.google.com/maps/search/?api=1&amp;query={{ (p.name + ', ' + p.street + ', ' + p.city + ', ON ' + p.postal_code) | urlencode }}">Directions</a></dd></div>
         <div><dt>Phone</dt><dd><a class="textlink" href="tel:{{ p.phone | digits }}">{{ p.phone }}</a></dd></div>
+{%- if p.note %}
+        <div><dt>Before you go</dt><dd>{{ p.note | e }}</dd></div>
+{%- endif %}
 {%- if p.website %}
         <div><dt>Website</dt><dd><a class="textlink" href="{{ p.website }}">{{ p.website | hostname }}</a></dd></div>
 {%- endif %}
@@ -73,7 +76,7 @@ permalink: "{{ p | areaSlug }}.html"
   <div class="container">
     <div class="head">
       <h2 id="courses-title">Courses in {{ p.city | e }}</h2>
-      <p class="lead">Book directly with {{ p.name | e }}. Dates and prices are on their booking pages.</p>
+      <p class="lead">{% if p.website %}Book directly with {{ p.name | e }}. Dates and prices are on their website.{% else %}Call {{ p.name | e }} for dates and prices, or ask us to find you a seat.{% endif %} Across our providers, Basic starts {{ firstaid.basic.price }}, Intermediate {{ firstaid.intermediate.price }} and CPR on its own {{ firstaid.cpr.price }}.</p>
     </div>
     <div class="table-wrap">
       <table class="plain area-courses">
@@ -93,7 +96,7 @@ permalink: "{{ p | areaSlug }}.html"
             <td data-label="Blended Learning">{{ r.times.online }} online, then {{ r.times.blended_in_person }} in person</td>
             <td data-label="Fully In-Person">{{ r.times.in_person }}</td>
 {%- else %}
-            <td colspan="2" data-label="Levels">Level A, Level C or BLS, with first aid or on its own</td>
+            <td colspan="2" data-label="Levels">{% if p.website %}Level C or BLS, with first aid or on its own. Ask about Level A{% else %}Ask about Level A, Level C and BLS{% endif %}</td>
 {%- endif %}
             <td>{% if url %}<a class="btn btn--quiet" href="{{ url }}" data-track="Book with provider" data-provider="{{ p.name | e }}" data-course="{{ r.name }}">{{ "See dates and book" if direct else "Book on their website" }}<span class="visually-hidden">, {{ r.name }}</span></a>{% else %}<a class="textlink" href="#request" data-seat="{{ r.name }}">Request a seat</a>{% endif %}</td>
           </tr>
@@ -101,7 +104,7 @@ permalink: "{{ p | areaSlug }}.html"
         </tbody>
       </table>
     </div>
-    <p class="tool-links">Not sure which one? <a class="textlink" href="course-finder.html">Answer two questions</a>. Training a team on site? <a class="textlink" href="corporate-training.html#contact">Get a group quote</a>.</p>
+    <p class="tool-links">Not sure which one? <a class="textlink" href="course-finder.html">Answer a few questions</a>. Training a team on site? <a class="textlink" href="corporate-training.html#contact">Get a group quote</a>.</p>
   </div>
 </section>
 
@@ -128,7 +131,7 @@ permalink: "{{ p | areaSlug }}.html"
 {% include "request-seat.njk" %}
 
 </main>
-{%- set bar = { label: "Book a course", href: "#courses" } %}
+{%- set bar = { label: "Book a course", href: "#courses", phone: p.phone } %}
 {% include "action-bar.njk" %}
 {% include "footer.njk" %}
 <script src="site.js" defer></script>

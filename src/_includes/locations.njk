@@ -9,7 +9,8 @@
 {%- for p in providers %}{% if p.name != skipLocation %}
       <li>
         <h3><a class="textlink" href="{{ p | areaSlug }}.html">First aid in {{ p.city | e }}</a></h3>
-        <p class="providers__addr">{{ p.name | e }}<br>{{ p.street }}, {{ p.city }}, ON {{ p.postal_code }}</p>
+        <p class="providers__addr">{{ p.name | e }}<br>{{ p.street }}, {{ p.city }}, ON {{ p.postal_code }}</p>{% if p.note %}
+        <p>{{ p.note | e }}</p>{% endif %}
         <p>{{ p.area | e }}</p>
         <p class="providers__contact"><a class="textlink" href="tel:{{ p.phone | digits }}">{{ p.phone }}</a></p>
       </li>
